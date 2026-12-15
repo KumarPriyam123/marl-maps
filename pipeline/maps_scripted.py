@@ -22,10 +22,15 @@ from memory.sgwm import SGWM
 def run_maps(question: str, retriever, q_agent, j_agent, a_agent,
              top_k: int = 3, max_rounds: int = 3,
              max_chunks: int = 20) -> Dict[str, Any]:
+    if top_k <= 0:
+        raise ValueError("top_k must be positive")
+    if max_chunks < 0:
+        raise ValueError("max_chunks cannot be negative")
     sgwm = SGWM(question=question)
 
     # --- Eq. 8: seed the query pool with the raw question ------------------- #
-    chunks = retriever.retrieve(question, k=top_k)
+    seed_k = min(top_k, max_chunks)
+    chunks = retriever.retrieve(question, k=seed_k) if seed_k > 0 else []
     sgwm.add_query(question, chunks)
     sgwm.log("retriever", "initial_retrieve", {"query": question,
                                                "n": len(chunks)})
@@ -43,13 +48,14 @@ def run_maps(question: str, retriever, q_agent, j_agent, a_agent,
             break
         sgwm.log("judge", "insufficient", None)
 
-        if sgwm.Gamma_ops["n_chunks"] >= max_chunks:
+        remaining = max_chunks - sgwm.Gamma_ops["n_chunks"]
+        if remaining <= 0:
             sgwm.log("pipeline", "chunk_cap_reached", max_chunks)
             break
 
         # --- Eq. 9: extend query, retrieve, append ------------------------- #
         new_q = q_agent.run(question, sgwm.query_pool)
-        new_chunks = retriever.retrieve(new_q, k=top_k)
+        new_chunks = retriever.retrieve(new_q, k=min(top_k, remaining))
         sgwm.add_query(new_q, new_chunks)
         sgwm.log("query_agent", "new_query", {"query": new_q,
                                               "n": len(new_chunks)})
