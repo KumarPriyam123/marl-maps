@@ -105,6 +105,8 @@ def build_corpus(dataset: List[Dict]) -> List[Dict]:
 
 
 def get_retriever(dataset: List[Dict], kind: str = "bm25"):
+    if kind not in ("bm25", "dense"):
+        raise ValueError(f"Unknown retriever '{kind}'. Use 'bm25' or 'dense'.")
     corpus = build_corpus(dataset)
     if kind == "dense":
         import config
