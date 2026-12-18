@@ -1,0 +1,63 @@
+"""Synthetic checks of the harness's statistics and controllers (no result files needed).
+
+    python -m pytest research/tests -q
+"""
+import numpy as np
+import pandas as pd
+
+from research.mapslab import controllers as C
+from research.mapslab import stats
+
+
+def _traj(n=40, tmax=3, seed=0):
+    rng = np.random.default_rng(seed)
+    rows = []
+    for i in range(n):
+        f = np.clip(np.cumsum(rng.normal(0.1, 0.2, tmax + 1)), 0, 1)
+        for t in range(tmax + 1):
+            rows.append({"id": f"q{i:03d}", "t": float(t), "f1": f[t], "em": float(f[t] > .5),
+                         "conf_logit": rng.normal(), "verdict": float(rng.random() < .3)})
+    d = pd.DataFrame(rows)
+    d["R"] = d.f1 - 0.05 * d.t
+    d["best_later"] = d.groupby("id").R.transform(lambda r: r[::-1].cummax()[::-1].shift(-1))
+    d["y"] = (d.R >= d.best_later.fillna(-np.inf)).astype(int)
+    return d
+
+
+def test_paired_zero_and_shift():
+    a = pd.DataFrame({"id": list("abcd"), "f1": [.1, .2, .3, .4]})
+    assert stats.paired(a, a)["mean"] == 0
+    b = a.assign(f1=a.f1 + .1)
+    r = stats.paired(a, b)
+    assert r["mean"] == 10.0 and r["ci95"] == [10.0, 10.0] and r["p_le_0"] == 0
+
+
+def test_tost():
+    a = pd.DataFrame({"id": range(200), "f1": np.random.default_rng(1).random(200)})
+    assert stats.tost(a, a, 1.0)["equivalent"]
+    assert not stats.tost(a, a.assign(f1=a.f1 + .05), 2.0)["equivalent"]
+
+
+def test_allocate_matches_budget_and_order():
+    d = _traj()
+    budget = np.array([3] * 5 + [1] * 10 + [0] * 25)
+    need = d[d.t == 0].set_index("id").conf_logit
+    picks = C.allocate(d, need, budget)
+    assert len(picks) == 40 and picks.t.sum() == budget.sum()
+    top = need.sort_values(ascending=False).index[:5]
+    assert (picks.set_index("id").loc[top].t == 3).all()
+
+
+def test_random_matched_keeps_budget():
+    d = _traj()
+    budget = np.array([2] * 20 + [0] * 20)
+    r = C.random_matched(d, budget, n_seeds=20)
+    assert len(r) == 40 and abs(r.t.sum() - budget.sum()) < 1e-9
+
+
+def test_oracle_is_upper_bound_on_reward():
+    d = _traj()
+    o = C.oracle(d)
+    for k in range(4):
+        f = C.fixed(d, k)
+        assert (o.f1 - .05 * o.t).mean() >= (f.f1 - .05 * f.t).mean() - 1e-12

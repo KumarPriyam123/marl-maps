@@ -1,0 +1,796 @@
+{
+ "commit": "6a85f11",
+ "lambda": 0.05,
+ "n_test_questions": 200,
+ "P0": {
+  "grpo_vs_base_at_fixed1": {
+   "mean": 16.39,
+   "ci95": [
+    10.31,
+    22.65
+   ],
+   "p_le_0": 0.0,
+   "n": 200
+  },
+  "grpo_vs_base_learned": {
+   "mean": 19.61,
+   "ci95": [
+    13.82,
+    25.44
+   ],
+   "p_le_0": 0.0,
+   "n": 200
+  },
+  "grpo_vs_7B_learned": {
+   "mean": -0.58,
+   "ci95": [
+    -5.65,
+    4.41
+   ],
+   "p_le_0": 0.5819,
+   "n": 200
+  },
+  "grpo_vs_7B_equivalence": {
+   "2.0": {
+    "margin": 2.0,
+    "ci90": [
+     -4.83,
+     3.65
+    ],
+    "equivalent": false,
+    "smallest_margin_shown": 4.83
+   },
+   "5.0": {
+    "margin": 5.0,
+    "ci90": [
+     -4.83,
+     3.65
+    ],
+    "equivalent": true,
+    "smallest_margin_shown": 4.83
+   }
+  },
+  "7B_learned_vs_judge_searches": {
+   "fewer_extra_searches_pct": 31.6,
+   "fewer_total_retrievals_pct": 17.3
+  },
+  "compute_ratio_7B_over_grpo": 5.21,
+  "scores": {
+   "1.5B_base": {
+    "learned": {
+     "F1": 36.78,
+     "EM": 26.0,
+     "avg_extra_retrievals": 0.145,
+     "llm_calls": 2.29,
+     "reward": 0.3605,
+     "total_extra_searches": 29,
+     "llm_calls_x_params_B": 3.53
+    },
+    "fixed1": {
+     "F1": 40.25,
+     "EM": 27.5,
+     "avg_extra_retrievals": 1.0,
+     "llm_calls": 4.0,
+     "reward": 0.3525,
+     "total_extra_searches": 200,
+     "llm_calls_x_params_B": 6.16
+    },
+    "judge": {
+     "F1": 39.42,
+     "EM": 27.5,
+     "avg_extra_retrievals": 2.62,
+     "llm_calls": 7.24,
+     "reward": 0.2632,
+     "total_extra_searches": 524,
+     "llm_calls_x_params_B": 11.15
+    },
+    "full": {
+     "F1": 40.86,
+     "EM": 28.5,
+     "avg_extra_retrievals": 3.0,
+     "llm_calls": 8.0,
+     "reward": 0.2586,
+     "total_extra_searches": 600,
+     "llm_calls_x_params_B": 12.32
+    }
+   },
+   "1.5B_grpo": {
+    "learned": {
+     "F1": 56.39,
+     "EM": 46.0,
+     "avg_extra_retrievals": 0.745,
+     "llm_calls": 3.49,
+     "reward": 0.5266,
+     "total_extra_searches": 149,
+     "llm_calls_x_params_B": 5.37
+    },
+    "fixed1": {
+     "F1": 56.65,
+     "EM": 45.0,
+     "avg_extra_retrievals": 1.0,
+     "llm_calls": 4.0,
+     "reward": 0.5165,
+     "total_extra_searches": 200,
+     "llm_calls_x_params_B": 6.16
+    },
+    "judge": {
+     "F1": 56.02,
+     "EM": 42.0,
+     "avg_extra_retrievals": 2.56,
+     "llm_calls": 7.12,
+     "reward": 0.4322,
+     "total_extra_searches": 512,
+     "llm_calls_x_params_B": 10.96
+    },
+    "full": {
+     "F1": 56.47,
+     "EM": 41.5,
+     "avg_extra_retrievals": 3.0,
+     "llm_calls": 8.0,
+     "reward": 0.4147,
+     "total_extra_searches": 600,
+     "llm_calls_x_params_B": 12.32
+    }
+   },
+   "7B": {
+    "learned": {
+     "F1": 56.97,
+     "EM": 44.0,
+     "avg_extra_retrievals": 0.835,
+     "llm_calls": 3.67,
+     "reward": 0.5279,
+     "total_extra_searches": 167,
+     "llm_calls_x_params_B": 27.97
+    },
+    "fixed1": {
+     "F1": 56.89,
+     "EM": 44.0,
+     "avg_extra_retrievals": 1.0,
+     "llm_calls": 4.0,
+     "reward": 0.5189,
+     "total_extra_searches": 200,
+     "llm_calls_x_params_B": 30.48
+    },
+    "judge": {
+     "F1": 55.82,
+     "EM": 42.0,
+     "avg_extra_retrievals": 1.22,
+     "llm_calls": 4.44,
+     "reward": 0.4972,
+     "total_extra_searches": 244,
+     "llm_calls_x_params_B": 33.83
+    },
+    "full": {
+     "F1": 60.45,
+     "EM": 45.5,
+     "avg_extra_retrievals": 3.0,
+     "llm_calls": 8.0,
+     "reward": 0.4545,
+     "total_extra_searches": 600,
+     "llm_calls_x_params_B": 60.96
+    }
+   }
+  }
+ },
+ "P2": {
+  "1.5B_base": {
+   "by_t": [
+    {
+     "t": 0.0,
+     "coverage": 34.5,
+     "f1": 35.48,
+     "answer_changed": 100.0
+    },
+    {
+     "t": 1.0,
+     "coverage": 52.0,
+     "f1": 40.25,
+     "answer_changed": 39.5
+    },
+    {
+     "t": 2.0,
+     "coverage": 54.0,
+     "f1": 40.86,
+     "answer_changed": 27.5
+    },
+    {
+     "t": 3.0,
+     "coverage": 56.5,
+     "f1": 40.86,
+     "answer_changed": 25.0
+    }
+   ],
+   "covered_after_1": {
+    "n_covered_after_1": 104,
+    "worse_by_t_max": 12,
+    "better_by_t_max": 9,
+    "mean_f1_change_pts": 0.96
+   },
+   "f1_by_coverage": [
+    {
+     "t": 0.0,
+     "f1_not_covered": 30.0,
+     "f1_covered": 45.89
+    },
+    {
+     "t": 1.0,
+     "f1_not_covered": 30.2,
+     "f1_covered": 49.53
+    },
+    {
+     "t": 2.0,
+     "f1_not_covered": 29.51,
+     "f1_covered": 50.53
+    },
+    {
+     "t": 3.0,
+     "f1_not_covered": 29.35,
+     "f1_covered": 49.73
+    }
+   ]
+  },
+  "1.5B_grpo": {
+   "by_t": [
+    {
+     "t": 0.0,
+     "coverage": 34.5,
+     "f1": 43.25,
+     "answer_changed": 100.0
+    },
+    {
+     "t": 1.0,
+     "coverage": 66.5,
+     "f1": 56.65,
+     "answer_changed": 34.0
+    },
+    {
+     "t": 2.0,
+     "coverage": 76.0,
+     "f1": 56.39,
+     "answer_changed": 22.0
+    },
+    {
+     "t": 3.0,
+     "coverage": 82.5,
+     "f1": 56.47,
+     "answer_changed": 20.5
+    }
+   ],
+   "covered_after_1": {
+    "n_covered_after_1": 133,
+    "worse_by_t_max": 18,
+    "better_by_t_max": 9,
+    "mean_f1_change_pts": -5.8
+   },
+   "f1_by_coverage": [
+    {
+     "t": 0.0,
+     "f1_not_covered": 30.5,
+     "f1_covered": 67.46
+    },
+    {
+     "t": 1.0,
+     "f1_not_covered": 30.09,
+     "f1_covered": 70.03
+    },
+    {
+     "t": 2.0,
+     "f1_not_covered": 26.87,
+     "f1_covered": 65.71
+    },
+    {
+     "t": 3.0,
+     "f1_not_covered": 27.32,
+     "f1_covered": 62.66
+    }
+   ]
+  },
+  "7B": {
+   "by_t": [
+    {
+     "t": 0.0,
+     "coverage": 34.5,
+     "f1": 44.08,
+     "answer_changed": 100.0
+    },
+    {
+     "t": 1.0,
+     "coverage": 67.5,
+     "f1": 56.89,
+     "answer_changed": 40.0
+    },
+    {
+     "t": 2.0,
+     "coverage": 74.5,
+     "f1": 58.42,
+     "answer_changed": 22.5
+    },
+    {
+     "t": 3.0,
+     "coverage": 78.5,
+     "f1": 60.45,
+     "answer_changed": 22.0
+    }
+   ],
+   "covered_after_1": {
+    "n_covered_after_1": 135,
+    "worse_by_t_max": 16,
+    "better_by_t_max": 11,
+    "mean_f1_change_pts": -1.1
+   },
+   "f1_by_coverage": [
+    {
+     "t": 0.0,
+     "f1_not_covered": 29.0,
+     "f1_covered": 72.72
+    },
+    {
+     "t": 1.0,
+     "f1_not_covered": 27.59,
+     "f1_covered": 71.0
+    },
+    {
+     "t": 2.0,
+     "f1_not_covered": 25.36,
+     "f1_covered": 69.74
+    },
+    {
+     "t": 3.0,
+     "f1_not_covered": 22.56,
+     "f1_covered": 70.83
+    }
+   ]
+  }
+ },
+ "P3": {
+  "1.5B_base": {
+   "random, matched budget": {
+    "F1": 36.26,
+    "EM": 25.47,
+    "total_extra_searches": 29,
+    "vs_learned_f1": {
+     "mean": -0.52,
+     "ci95": [
+      -2.25,
+      1.13
+     ],
+     "p_le_0": 0.7248,
+     "n": 200
+    }
+   },
+   "judge confidence, matched budget": {
+    "F1": 36.12,
+    "EM": 25.5,
+    "total_extra_searches": 29,
+    "vs_learned_f1": {
+     "mean": -0.66,
+     "ci95": [
+      -2.68,
+      1.26
+     ],
+     "p_le_0": 0.7504,
+     "n": 200
+    }
+   },
+   "best fixed budget (chosen on train)": {
+    "F1": 35.48,
+    "EM": 25.0,
+    "total_extra_searches": 0,
+    "vs_learned_f1": {
+     "mean": -1.3,
+     "ci95": [
+      -3.25,
+      0.5
+     ],
+     "p_le_0": 0.927,
+     "n": 200
+    }
+   },
+   "logreg, 3 features": {
+    "F1": 35.48,
+    "EM": 25.0,
+    "total_extra_searches": 0,
+    "vs_learned_f1": {
+     "mean": -1.3,
+     "ci95": [
+      -3.25,
+      0.5
+     ],
+     "p_le_0": 0.927,
+     "n": 200
+    }
+   },
+   "logreg, 9 features (trained here)": {
+    "F1": 36.78,
+    "EM": 26.0,
+    "total_extra_searches": 29,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "value regression (Stop-RAG style)": {
+    "F1": 39.33,
+    "EM": 28.0,
+    "total_extra_searches": 238,
+    "vs_learned_f1": {
+     "mean": 2.56,
+     "ci95": [
+      -0.78,
+      5.96
+     ],
+     "p_le_0": 0.0637,
+     "n": 200
+    }
+   },
+   "reported learned policy": {
+    "F1": 36.78,
+    "EM": 26.0,
+    "total_extra_searches": 29,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "judge stop": {
+    "F1": 39.42,
+    "EM": 27.5,
+    "total_extra_searches": 524,
+    "vs_learned_f1": {
+     "mean": 2.64,
+     "ci95": [
+      -1.51,
+      6.77
+     ],
+     "p_le_0": 0.1067,
+     "n": 200
+    }
+   },
+   "always 1 extra search": {
+    "F1": 40.25,
+    "EM": 27.5,
+    "total_extra_searches": 200,
+    "vs_learned_f1": {
+     "mean": 3.47,
+     "ci95": [
+      -0.2,
+      7.26
+     ],
+     "p_le_0": 0.0332,
+     "n": 200
+    }
+   },
+   "oracle (upper bound)": {
+    "F1": 48.01,
+    "EM": 34.0,
+    "total_extra_searches": 55,
+    "vs_learned_f1": {
+     "mean": 11.23,
+     "ci95": [
+      7.53,
+      15.19
+     ],
+     "p_le_0": 0.0,
+     "n": 200
+    }
+   }
+  },
+  "1.5B_grpo": {
+   "random, matched budget": {
+    "F1": 52.22,
+    "EM": 41.34,
+    "total_extra_searches": 149,
+    "vs_learned_f1": {
+     "mean": -4.17,
+     "ci95": [
+      -6.72,
+      -1.67
+     ],
+     "p_le_0": 0.9995,
+     "n": 200
+    }
+   },
+   "judge confidence, matched budget": {
+    "F1": 55.92,
+    "EM": 45.5,
+    "total_extra_searches": 149,
+    "vs_learned_f1": {
+     "mean": -0.47,
+     "ci95": [
+      -2.47,
+      1.37
+     ],
+     "p_le_0": 0.6819,
+     "n": 200
+    }
+   },
+   "best fixed budget (chosen on train)": {
+    "F1": 56.65,
+    "EM": 45.0,
+    "total_extra_searches": 200,
+    "vs_learned_f1": {
+     "mean": 0.26,
+     "ci95": [
+      -2.55,
+      3.01
+     ],
+     "p_le_0": 0.4315,
+     "n": 200
+    }
+   },
+   "logreg, 3 features": {
+    "F1": 56.39,
+    "EM": 47.0,
+    "total_extra_searches": 151,
+    "vs_learned_f1": {
+     "mean": -0.0,
+     "ci95": [
+      -0.83,
+      0.67
+     ],
+     "p_le_0": 0.558,
+     "n": 200
+    }
+   },
+   "logreg, 9 features (trained here)": {
+    "F1": 56.39,
+    "EM": 46.0,
+    "total_extra_searches": 149,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "value regression (Stop-RAG style)": {
+    "F1": 54.84,
+    "EM": 43.0,
+    "total_extra_searches": 278,
+    "vs_learned_f1": {
+     "mean": -1.55,
+     "ci95": [
+      -5.77,
+      2.48
+     ],
+     "p_le_0": 0.7727,
+     "n": 200
+    }
+   },
+   "reported learned policy": {
+    "F1": 56.39,
+    "EM": 46.0,
+    "total_extra_searches": 149,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "judge stop": {
+    "F1": 56.02,
+    "EM": 42.0,
+    "total_extra_searches": 512,
+    "vs_learned_f1": {
+     "mean": -0.37,
+     "ci95": [
+      -5.21,
+      4.37
+     ],
+     "p_le_0": 0.5704,
+     "n": 200
+    }
+   },
+   "always 1 extra search": {
+    "F1": 56.65,
+    "EM": 45.0,
+    "total_extra_searches": 200,
+    "vs_learned_f1": {
+     "mean": 0.26,
+     "ci95": [
+      -2.55,
+      3.01
+     ],
+     "p_le_0": 0.4315,
+     "n": 200
+    }
+   },
+   "oracle (upper bound)": {
+    "F1": 66.47,
+    "EM": 52.5,
+    "total_extra_searches": 83,
+    "vs_learned_f1": {
+     "mean": 10.08,
+     "ci95": [
+      6.51,
+      14.02
+     ],
+     "p_le_0": 0.0,
+     "n": 200
+    }
+   }
+  },
+  "7B": {
+   "random, matched budget": {
+    "F1": 53.5,
+    "EM": 41.52,
+    "total_extra_searches": 167,
+    "vs_learned_f1": {
+     "mean": -3.46,
+     "ci95": [
+      -5.84,
+      -1.1
+     ],
+     "p_le_0": 0.998,
+     "n": 200
+    }
+   },
+   "judge confidence, matched budget": {
+    "F1": 57.6,
+    "EM": 45.0,
+    "total_extra_searches": 167,
+    "vs_learned_f1": {
+     "mean": 0.63,
+     "ci95": [
+      -0.98,
+      2.48
+     ],
+     "p_le_0": 0.2143,
+     "n": 200
+    }
+   },
+   "best fixed budget (chosen on train)": {
+    "F1": 56.89,
+    "EM": 44.0,
+    "total_extra_searches": 200,
+    "vs_learned_f1": {
+     "mean": -0.08,
+     "ci95": [
+      -2.44,
+      2.4
+     ],
+     "p_le_0": 0.526,
+     "n": 200
+    }
+   },
+   "logreg, 3 features": {
+    "F1": 58.34,
+    "EM": 45.0,
+    "total_extra_searches": 174,
+    "vs_learned_f1": {
+     "mean": 1.37,
+     "ci95": [
+      -0.51,
+      3.67
+     ],
+     "p_le_0": 0.0942,
+     "n": 200
+    }
+   },
+   "logreg, 9 features (trained here)": {
+    "F1": 56.97,
+    "EM": 44.0,
+    "total_extra_searches": 167,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "value regression (Stop-RAG style)": {
+    "F1": 55.6,
+    "EM": 42.5,
+    "total_extra_searches": 183,
+    "vs_learned_f1": {
+     "mean": -1.37,
+     "ci95": [
+      -4.17,
+      1.12
+     ],
+     "p_le_0": 0.8467,
+     "n": 200
+    }
+   },
+   "reported learned policy": {
+    "F1": 56.97,
+    "EM": 44.0,
+    "total_extra_searches": 167,
+    "vs_learned_f1": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 1.0,
+     "n": 200
+    }
+   },
+   "judge stop": {
+    "F1": 55.82,
+    "EM": 42.0,
+    "total_extra_searches": 244,
+    "vs_learned_f1": {
+     "mean": -1.15,
+     "ci95": [
+      -5.01,
+      2.65
+     ],
+     "p_le_0": 0.7241,
+     "n": 200
+    }
+   },
+   "always 1 extra search": {
+    "F1": 56.89,
+    "EM": 44.0,
+    "total_extra_searches": 200,
+    "vs_learned_f1": {
+     "mean": -0.08,
+     "ci95": [
+      -2.44,
+      2.4
+     ],
+     "p_le_0": 0.526,
+     "n": 200
+    }
+   },
+   "oracle (upper bound)": {
+    "F1": 67.39,
+    "EM": 54.5,
+    "total_extra_searches": 88,
+    "vs_learned_f1": {
+     "mean": 10.43,
+     "ci95": [
+      6.71,
+      14.43
+     ],
+     "p_le_0": 0.0,
+     "n": 200
+    }
+   }
+  }
+ },
+ "P5": {
+  "7B_mean_step_latency_s_by_t": {
+   "0": 2.188,
+   "1": 2.43,
+   "2": 3.063,
+   "3": 2.063
+  },
+  "measured_columns_available": []
+ },
+ "NEW": {
+  "P1": {
+   "status": "no data yet",
+   "expects": "p1_{arm}_test_steps.csv"
+  },
+  "P2b": {
+   "status": "no data yet",
+   "expects": "p2_reader_{arm}_test_steps.csv"
+  },
+  "P4": {
+   "status": "no data yet",
+   "expects": "p4_{arm}_test_steps.csv"
+  }
+ }
+}

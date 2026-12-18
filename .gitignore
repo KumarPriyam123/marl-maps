@@ -20,3 +20,7 @@ data/index/
 .DS_Store
 Thumbs.db
 Claude outputs/
+
+# research harness
+research/runs/*/run.lock
+__pycache__/
