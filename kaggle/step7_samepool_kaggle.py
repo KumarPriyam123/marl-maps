@@ -19,8 +19,8 @@
 # Questions 800-999 (held out). Greedy decoding, the pipeline's answer prompt.
 # Also logs prompt_tokens and per-batch latency (closes part of research Phase 5).
 #
-# Kaggle: GPU T4 x2 (one used) | Internet ON | secret GITHUB_TOKEN attached.
-# Smoke: SMOKE = True (10 questions) -> checks PASS -> SMOKE = False (~40-70 min).
+# Kaggle: GPU T4 x2 (one used) | Internet ON | secret GITHUB_TOKEN optional (only to push results).
+# Run from the CLI: research/kaggle_run.md. Smoke: SMOKE = True (10 questions) -> checks PASS -> SMOKE = False (~40-70 min).
 # Output: results/step7_samepool_eval.csv + results/step7_samepool_summary.json,
 #         analysed by `python -m research.mapslab.run` (section P2c).
 # Split at the "# %% CELL" markers to make notebook cells.
@@ -41,7 +41,7 @@ os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 import re, json, time, string, random, collections, io
 import numpy as np, pandas as pd, faiss
 
-SMOKE = True
+SMOKE = os.environ.get("STEP7_SMOKE", "1") == "1"   # the CLI runner rewrites this line for the full run
 RUN_TAG = "step7_samepool"
 MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
 EMBED_MODEL = "all-MiniLM-L6-v2"
@@ -104,11 +104,16 @@ def retrieve_unseen(qvec, seen, k=TOP_K):
     _, idx = index.search(qvec[None, :], SEARCH_DEPTH)
     return [int(i) for i in idx[0] if i >= 0 and int(i) not in seen][:k]
 
-token = UserSecretsClient().get_secret("GITHUB_TOKEN")      # never print this
-GH = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
-RAW = {**GH, "Accept": "application/vnd.github.raw+json"}
+# The repo is public, so inputs come from raw.githubusercontent.com with no token. The
+# GITHUB_TOKEN secret is only needed to push results back (CELL 9); a run started with the
+# Kaggle CLI has no secret attached and leaves its results in the notebook Output instead.
+try:
+    token = UserSecretsClient().get_secret("GITHUB_TOKEN")  # never print this
+except Exception:  # noqa: BLE001 - no secret attached (CLI run)
+    token = None
+GH = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"} if token else {}
 def fetch(path):
-    r = requests.get(f"https://api.github.com/repos/{REPO}/contents/{path}", headers=RAW)
+    r = requests.get(f"https://raw.githubusercontent.com/{REPO}/main/{path}")
     assert r.status_code == 200, f"could not fetch {path}: {r.status_code}"
     return r.content
 
@@ -321,6 +326,10 @@ def push(local, remote):
     print(remote, "->", r.status_code)
     assert r.status_code in (200, 201), r.text[:300]
 
-push(f"{OUT}/{TAG}_summary.json", f"results/{TAG}_summary.json")
-push(f"{OUT}/{TAG}_eval.csv", f"results/{TAG}_eval.csv")
-print(f"pushed to github.com/{REPO}")
+if token:
+    push(f"{OUT}/{TAG}_summary.json", f"results/{TAG}_summary.json")
+    push(f"{OUT}/{TAG}_eval.csv", f"results/{TAG}_eval.csv")
+    print(f"pushed to github.com/{REPO}")
+else:
+    print("no GITHUB_TOKEN secret: results stay in the notebook Output "
+          f"({TAG}_eval.csv, {TAG}_summary.json); download them with `kaggle kernels output`")

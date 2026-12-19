@@ -1,0 +1,24 @@
+# Running a Kaggle step from the CLI
+
+Needs the Kaggle CLI signed in (`python -m kaggle config view`, credentials in `~/.kaggle/kaggle.json`).
+A CLI run has no secret attached, so the script reads its inputs from the public repo and leaves its
+results in the notebook Output; download them and commit them to `results/`.
+
+```powershell
+mkdir $env:TEMP\step7; cd $env:TEMP\step7
+copy C:\Projects\marl-maps\kaggle\step7_samepool_kaggle.py .
+# kernel-metadata.json (replace USER with your Kaggle user name):
+@'
+{"id": "USER/marl-maps-step7-samepool", "title": "marl-maps step7 samepool",
+ "code_file": "step7_samepool_kaggle.py", "language": "python", "kernel_type": "script",
+ "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+'@ | Set-Content kernel-metadata.json
+python -m kaggle kernels push -p .                       # smoke run (SMOKE defaults to on)
+python -m kaggle kernels status USER/marl-maps-step7-samepool
+python -m kaggle kernels output USER/marl-maps-step7-samepool -p out
+```
+
+For the full run, change the `SMOKE = ...` line to `SMOKE = False`, push again, wait, download, then copy
+`step7_samepool_eval.csv` and `step7_samepool_summary.json` from `out/` into `results/` and run
+`python -m research.mapslab.run`.
