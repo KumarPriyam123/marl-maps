@@ -1,5 +1,5 @@
 {
- "commit": "6a85f11",
+ "commit": "abc0f30",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -340,6 +340,38 @@
      "f1_covered": 70.83
     }
    ]
+  }
+ },
+ "P2c": {
+  "pools_7b": {
+   "n": 135,
+   "1.5B_untrained": {
+    "mean": 3.07,
+    "ci95": [
+     -1.49,
+     7.73
+    ],
+    "worse": 6,
+    "better": 14
+   },
+   "1.5B_grpo": {
+    "mean": -1.29,
+    "ci95": [
+     -6.62,
+     4.01
+    ],
+    "worse": 10,
+    "better": 11
+   },
+   "difference_in_differences": {
+    "mean": -4.36,
+    "ci95": [
+     -11.23,
+     2.21
+    ],
+    "rules_out_min_effect": false,
+    "shows_min_effect": false
+   }
   }
  },
  "P3": {

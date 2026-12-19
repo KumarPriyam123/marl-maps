@@ -160,3 +160,85 @@ def p5_efficiency(pipes):
                "per step on one serving stack (see PROTOCOL.md); this section then fills itself in." if not have
            else f"Measured columns found: {have}.", ""]
     return out, md
+
+
+# --- P2c: same-pool reader test (research plan step 1) -------------------------------
+
+MIN_EFFECT = 3.0   # F1 points; the debate's smallest effect that matters
+
+
+def _did(w, ids, a, b, hi, lo):
+    """(b_hi - b_lo) - (a_hi - a_lo) on ids, plus each reader's own change."""
+    da = (w[(a, hi)] - w[(a, lo)]).loc[ids]
+    db = (w[(b, hi)] - w[(b, lo)]).loc[ids]
+    def boot(d):
+        bo = stats.boot_means(d.values.astype(float))
+        return {"mean": round(100 * d.mean(), 2),
+                "ci95": [round(100 * np.percentile(bo, 2.5), 2), round(100 * np.percentile(bo, 97.5), 2)]}
+    did = boot(db - da)
+    did["rules_out_min_effect"] = bool(did["ci95"][0] > -MIN_EFFECT)
+    did["shows_min_effect"] = bool(did["ci95"][1] < -MIN_EFFECT)
+    return {"n": int(len(ids)), a: {**boot(da), "worse": int((da < -1e-9).sum()), "better": int((da > 1e-9).sum())},
+            b: {**boot(db), "worse": int((db < -1e-9).sum()), "better": int((db > 1e-9).sum())},
+            "difference_in_differences": did}
+
+
+def samepool_frames():
+    """Long frame: set, id, t, k, reader, f1, gold_covered. 7B-query pools come from Step 6a."""
+    frames = []
+    e = pd.read_csv(data.path("step6a_eval.csv"))
+    e = e[e.set == "E2"].rename(columns={"model": "reader"})
+    s5 = pd.read_csv(data.path("step5_n200_steps.csv"), keep_default_na=False, na_values=[""])
+    cov = s5.assign(gold_covered=s5.gold_covered.astype(str).str.lower().eq("true"))[["id", "t", "gold_covered"]]
+    e = e.merge(cov, on=["id", "t"], how="left").assign(set="pools_7b", k=np.nan)
+    frames.append(e[["set", "id", "t", "k", "reader", "f1", "gold_covered"]])
+    if data.exists("step7_samepool_eval.csv"):
+        s7 = pd.read_csv(data.path("step7_samepool_eval.csv"), keep_default_na=False, na_values=[""])
+        s7["gold_covered"] = s7.gold_covered.astype(str).str.lower().eq("true")
+        frames.append(s7[["set", "id", "t", "k", "reader", "f1", "gold_covered"]])
+    return pd.concat(frames, ignore_index=True)
+
+
+def p2c_samepool(df=None, a="1.5B_untrained", b="1.5B_grpo"):
+    df = samepool_frames() if df is None else df
+    out, md = {}, ["## P2c · Same-pool reader test (plan step 1)", "",
+                   f"Both 1.5B readers read identical evidence. Questions = those whose supporting evidence is "
+                   f"already in the pool after one extra search, under that pool source. The idea is killed if the "
+                   f"95% CI of the difference-in-differences rules out an extra loss of {MIN_EFFECT:.0f} F1.", "",
+                   "| Pool source | n | untrained t1→t3 | trained t1→t3 | trained − untrained (95% CI) | Verdict |",
+                   "|---|---|---|---|---|---|"]
+    for src, d in df[df.set != "controlled"].groupby("set"):
+        w = d.pivot_table(index="id", columns=["reader", "t"], values="f1")
+        c1 = d[(d.t == 1) & d.gold_covered.astype(bool)].id.unique()
+        ids = [i for i in c1 if i in w.index]
+        hi = 3 if (a, 3) in w else int(d.t.max())
+        r = _did(w, ids, a, b, hi, 1)
+        out[src] = r
+        v = r["difference_in_differences"]
+        verdict = ("extra loss shown" if v["shows_min_effect"] else
+                   "≥3 F1 extra loss ruled out" if v["rules_out_min_effect"] else "inconclusive")
+        md.append(f"| {src} | {r['n']} | {r[a]['mean']:+.2f} ({r[a]['worse']}↓/{r[a]['better']}↑) | "
+                  f"{r[b]['mean']:+.2f} ({r[b]['worse']}↓/{r[b]['better']}↑) | {v['mean']:+.2f} "
+                  f"[{v['ci95'][0]:+.2f}, {v['ci95'][1]:+.2f}] | {verdict} |")
+    c = df[df.set == "controlled"]
+    if len(c):
+        w = c.pivot_table(index="id", columns=["reader", "k"], values="f1")
+        ks = sorted(c.k.dropna().astype(int).unique())
+        out["controlled"] = {"by_k_F1": {rd: {int(k): round(100 * c[(c.reader == rd) & (c.k == k)].f1.mean(), 2)
+                                              for k in ks} for rd in (a, b)}}
+        md += ["", "Controlled pools (all gold paragraphs + k distractors), F1:", "",
+               "| Reader | " + " | ".join(f"k={k}" for k in ks) + " |", "|---|" + "---|" * len(ks)]
+        for rd in (a, b):
+            md.append(f"| {rd} | " + " | ".join(f"{out['controlled']['by_k_F1'][rd][k]:.2f}" for k in ks) + " |")
+        ids = list(w.index)
+        for hi in [k for k in ks if k > 0]:
+            r = _did(w, ids, a, b, hi, ks[0])
+            out["controlled"][f"k{ks[0]}_to_k{hi}"] = r
+        top = out["controlled"][f"k{ks[0]}_to_k{ks[-1]}"]["difference_in_differences"]
+        md.append(f"\nTrained − untrained change from k={ks[0]} to k={ks[-1]}: {top['mean']:+.2f} "
+                  f"[{top['ci95'][0]:+.2f}, {top['ci95'][1]:+.2f}].")
+    else:
+        md += ["", "Natural pools from the 1.5B query agents and the controlled pools need "
+                   "`results/step7_samepool_eval.csv` (run `kaggle/step7_samepool_kaggle.py`)."]
+    md.append("")
+    return out, md

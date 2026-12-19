@@ -1,7 +1,7 @@
 """Run the research harness and write research/out/results.json and research/out/REPORT.md.
 
     python -m research.mapslab.run            # everything
-    python -m research.mapslab.run --only P2  # one phase (P0 P2 P3 P5 NEW)
+    python -m research.mapslab.run --only P2  # one phase (P0 P2 P2c P3 P5 NEW)
 """
 from __future__ import annotations
 
@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P3 P5 NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P3", "P5", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -46,6 +46,9 @@ def main(argv=None):
         md += md0
     if "P2" in want:
         res["P2"], m = phases.p2_evidence(pipes)
+        md += m
+    if "P2c" in want:
+        res["P2c"], m = phases.p2c_samepool()
         md += m
     if "P3" in want:
         res["P3"], m = phases.p3_controller(pipes, picks)

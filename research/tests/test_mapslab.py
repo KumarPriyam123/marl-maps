@@ -61,3 +61,25 @@ def test_oracle_is_upper_bound_on_reward():
     for k in range(4):
         f = C.fixed(d, k)
         assert (o.f1 - .05 * o.t).mean() >= (f.f1 - .05 * f.t).mean() - 1e-12
+
+
+def test_p2c_on_synthetic_step7_output():
+    """Dry run of the analysis on data shaped like kaggle/step7_samepool_kaggle.py output."""
+    from research.mapslab import phases
+    rng = np.random.default_rng(3)
+    rows = []
+    for i in range(60):
+        for rd, drop in (("1.5B_untrained", 0.0), ("1.5B_grpo", 0.1)):
+            for t in range(4):
+                rows.append({"set": "pools_grpo", "id": f"q{i}", "t": t, "k": np.nan, "reader": rd,
+                             "f1": float(np.clip(0.7 - drop * (t >= 2) + rng.normal(0, .05), 0, 1)),
+                             "gold_covered": t >= 1})
+            for k in (0, 2, 4, 7, 10):
+                rows.append({"set": "controlled", "id": f"q{i}", "t": np.nan, "k": k, "reader": rd,
+                             "f1": float(np.clip(0.8 - drop * k / 10 + rng.normal(0, .05), 0, 1)),
+                             "gold_covered": True})
+    out, md = phases.p2c_samepool(pd.DataFrame(rows))
+    did = out["pools_grpo"]["difference_in_differences"]
+    assert out["pools_grpo"]["n"] == 60 and did["mean"] < -5 and did["shows_min_effect"]
+    assert out["controlled"]["k0_to_k10"]["difference_in_differences"]["mean"] < -5
+    assert any("Controlled pools" in line for line in md)
