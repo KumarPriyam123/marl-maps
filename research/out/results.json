@@ -1,5 +1,5 @@
 {
- "commit": "8bc92e5",
+ "commit": "d17f11e",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -431,6 +431,84 @@
     ],
     "rules_out_min_effect": false,
     "shows_min_effect": false
+   }
+  },
+  "pools_grpo_noquery": {
+   "n": 133,
+   "1.5B_untrained": {
+    "mean": 2.55,
+    "ci95": [
+     -2.45,
+     7.71
+    ],
+    "worse": 9,
+    "better": 14
+   },
+   "1.5B_grpo": {
+    "mean": 1.21,
+    "ci95": [
+     -3.86,
+     6.4
+    ],
+    "worse": 12,
+    "better": 12
+   },
+   "difference_in_differences": {
+    "mean": -1.33,
+    "ci95": [
+     -7.92,
+     5.15
+    ],
+    "rules_out_min_effect": false,
+    "shows_min_effect": false
+   }
+  },
+  "pools_grpo_rerun": {
+   "n": 133,
+   "1.5B_untrained": {
+    "mean": 1.92,
+    "ci95": [
+     -2.3,
+     6.18
+    ],
+    "worse": 12,
+    "better": 12
+   },
+   "1.5B_grpo": {
+    "mean": -6.95,
+    "ci95": [
+     -12.42,
+     -1.97
+    ],
+    "worse": 19,
+    "better": 6
+   },
+   "difference_in_differences": {
+    "mean": -8.87,
+    "ci95": [
+     -15.2,
+     -2.75
+    ],
+    "rules_out_min_effect": false,
+    "shows_min_effect": false
+   }
+  },
+  "query_text_effect": {
+   "1.5B_grpo": {
+    "n": 133,
+    "mean": 8.16,
+    "ci95": [
+     0.83,
+     15.9
+    ]
+   },
+   "1.5B_untrained": {
+    "n": 133,
+    "mean": 0.63,
+    "ci95": [
+     -5.73,
+     7.08
+    ]
    }
   },
   "controlled": {
