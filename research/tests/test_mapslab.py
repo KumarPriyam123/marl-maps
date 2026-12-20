@@ -83,3 +83,19 @@ def test_p2c_on_synthetic_step7_output():
     assert out["pools_grpo"]["n"] == 60 and did["mean"] < -5 and did["shows_min_effect"]
     assert out["controlled"]["k0_to_k10"]["difference_in_differences"]["mean"] < -5
     assert any("Controlled pools" in line for line in md)
+
+
+def test_query_effect_on_synthetic_noquery_output():
+    from research.mapslab import phases
+    rng = np.random.default_rng(5)
+    rows = []
+    for i in range(50):
+        for rd in ("1.5B_untrained", "1.5B_grpo"):
+            for s, harm in (("pools_grpo_rerun", 0.15 if rd == "1.5B_grpo" else 0), ("pools_grpo_noquery", 0)):
+                for t in range(4):
+                    rows.append({"set": s, "id": f"q{i}", "t": t, "k": np.nan, "reader": rd,
+                                 "f1": float(np.clip(0.7 - harm * (t == 3) + rng.normal(0, .03), 0, 1)),
+                                 "gold_covered": t >= 1})
+    out, md = phases.p2c_samepool(pd.DataFrame(rows))
+    qe = out["query_text_effect"]
+    assert qe["1.5B_grpo"]["mean"] > 10 and abs(qe["1.5B_untrained"]["mean"]) < 3

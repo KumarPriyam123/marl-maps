@@ -196,7 +196,27 @@ def samepool_frames():
         s7 = pd.read_csv(data.path("step7_samepool_eval.csv"), keep_default_na=False, na_values=[""])
         s7["gold_covered"] = s7.gold_covered.astype(str).str.lower().eq("true")
         frames.append(s7[["set", "id", "t", "k", "reader", "f1", "gold_covered"]])
+    if data.exists("step7_noquery_eval.csv"):
+        nq = pd.read_csv(data.path("step7_noquery_eval.csv"), keep_default_na=False, na_values=[""])
+        nq["gold_covered"] = nq.gold_covered.astype(str).str.lower().eq("true")
+        nq["set"] = nq.set.replace({"pools_grpo": "pools_grpo_rerun"})
+        frames.append(nq[["set", "id", "t", "k", "reader", "f1", "gold_covered"]])
     return pd.concat(frames, ignore_index=True)
+
+
+def _query_effect(df, shown="pools_grpo_rerun", hidden="pools_grpo_noquery"):
+    """Per reader: change t1->t3 with queries hidden minus with queries shown, same pools and questions."""
+    res = {}
+    d = df[df.set.isin([shown, hidden])]
+    c1 = d[(d.set == shown) & (d.t == 1) & d.gold_covered.astype(bool)].id.unique()
+    for rd, g in d.groupby("reader"):
+        w = g.pivot_table(index="id", columns=["set", "t"], values="f1")
+        ids = [i for i in c1 if i in w.index]
+        diff = ((w[(hidden, 3)] - w[(hidden, 1)]) - (w[(shown, 3)] - w[(shown, 1)])).loc[ids].values.astype(float)
+        bo = stats.boot_means(diff)
+        res[rd] = {"n": len(ids), "mean": round(100 * diff.mean(), 2),
+                   "ci95": [round(100 * np.percentile(bo, 2.5), 2), round(100 * np.percentile(bo, 97.5), 2)]}
+    return res
 
 
 def p2c_samepool(df=None, a="1.5B_untrained", b="1.5B_grpo"):
@@ -220,6 +240,12 @@ def p2c_samepool(df=None, a="1.5B_untrained", b="1.5B_grpo"):
         md.append(f"| {src} | {r['n']} | {r[a]['mean']:+.2f} ({r[a]['worse']}↓/{r[a]['better']}↑) | "
                   f"{r[b]['mean']:+.2f} ({r[b]['worse']}↓/{r[b]['better']}↑) | {v['mean']:+.2f} "
                   f"[{v['ci95'][0]:+.2f}, {v['ci95'][1]:+.2f}] | {verdict} |")
+    if {"pools_grpo_rerun", "pools_grpo_noquery"} <= set(df.set):
+        out["query_text_effect"] = qe = _query_effect(df)
+        md += ["", "Hiding the query lines on the trained query agent's pools (passages only): change in the "
+                   "t1→t3 F1 change, hidden minus shown, same questions (positive = hiding the queries helps):", ""]
+        md += [f"- {rd}: {v['mean']:+.2f} [{v['ci95'][0]:+.2f}, {v['ci95'][1]:+.2f}] (n = {v['n']})"
+               for rd, v in qe.items()]
     c = df[df.set == "controlled"]
     if len(c):
         w = c.pivot_table(index="id", columns=["reader", "k"], values="f1")

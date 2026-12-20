@@ -42,7 +42,12 @@ import re, json, time, string, random, collections, io
 import numpy as np, pandas as pd, faiss
 
 SMOKE = os.environ.get("STEP7_SMOKE", "1") == "1"   # the CLI runner rewrites this line for the full run
-RUN_TAG = "step7_samepool"
+# VARIANT "samepool": the Step 7 design. VARIANT "noquery": re-read only the trained query agent's
+# pools twice, once as before and once with the query lines hidden (passages only), to test whether
+# the query text steers the reader (Step 7 error analysis).
+VARIANT = "samepool"
+HIDE_QUERY_SETS = {"pools_grpo_noquery"}
+RUN_TAG = f"step7_{VARIANT}"
 MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
 EMBED_MODEL = "all-MiniLM-L6-v2"
 ANSWER_ADAPTER = "adapters/step6a"
@@ -50,6 +55,10 @@ READERS = {"1.5B_untrained": None, "1.5B_grpo": "answer"}
 POOL_SOURCES = {"pools_grpo": "results/step6c_1.5B_grpo_test_steps.csv",
                 "pools_base": "results/step6c_1.5B_base_test_steps.csv"}
 K_DISTRACTORS = (0, 2, 4, 7, 10)     # with 2 gold paragraphs: 2, 4, 6, 9, 12 passages
+if VARIANT == "noquery":
+    POOL_SOURCES = {"pools_grpo": POOL_SOURCES["pools_grpo"],
+                    "pools_grpo_noquery": POOL_SOURCES["pools_grpo"]}
+    K_DISTRACTORS = ()
 N_QUESTIONS = 10 if SMOKE else 200   # questions 800-999, in Step 6c order
 CORPUS_QUESTIONS = 1000
 TOP_K, SEARCH_DEPTH, MAX_PASSAGE_WORDS = 3, 20, 250
@@ -147,7 +156,7 @@ for src, log in LOGS.items():                        # A. natural pools, replaye
                           "n_passages": len(seen)})
 REBUILD_MATCH = float(np.mean(match))
 
-for n, qid in enumerate(QIDS):                         # B. controlled pools
+for n, qid in enumerate(QIDS if K_DISTRACTORS else []):   # B. controlled pools
     q = val[qid]
     rng = random.Random(SEED + n)
     qv = embed([q["question"]])[0]
@@ -198,10 +207,11 @@ def clip(text, n=MAX_PASSAGE_WORDS):
     w = text.split()
     return text if len(w) <= n else " ".join(w[:n]) + " ..."
 
-def format_pool(pool):
+def format_pool(pool, hide_queries=False):
     lines = []
     for qi, e in enumerate(pool):
-        lines.append(f"Query {qi}: {e['query']}")
+        if not hide_queries:
+            lines.append(f"Query {qi}: {e['query']}")
         lines.append(f"Retrieved Chunks for Query {qi}:")
         for ci, c in enumerate(e["chunks"], 1):
             lines.append(f"({ci}) Title: {c['title']}; Content: {clip(c['text'])}")
@@ -209,7 +219,7 @@ def format_pool(pool):
 
 def prompt(item):
     q = val[item["id"]]["question"]
-    return tok.apply_chat_template([{"role": "system", "content": ANSWER_SYS.format(pool=format_pool(item["pool"]))},
+    return tok.apply_chat_template([{"role": "system", "content": ANSWER_SYS.format(pool=format_pool(item["pool"], item["set"] in HIDE_QUERY_SETS))},
                                     {"role": "user", "content": f"Question: {q}"}],
                                    tokenize=False, add_generation_prompt=True)
 
@@ -291,7 +301,8 @@ for reader, d in allr.groupby("reader"):
         s = d[d.set == src]
         r[src] = {"by_t_F1": {int(t): round(100 * g.f1.mean(), 2) for t, g in s.groupby("t")}}
     c = d[d.set == "controlled"]
-    r["controlled"] = {"by_k_F1": {int(k): round(100 * g.f1.mean(), 2) for k, g in c.groupby("k")}}
+    if len(c):
+        r["controlled"] = {"by_k_F1": {int(k): round(100 * g.f1.mean(), 2) for k, g in c.groupby("k")}}
     r["mean_prompt_tokens"] = round(float(d.prompt_tokens.mean()), 1)
     summary["results"][reader] = r
 checks = {
