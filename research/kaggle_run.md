@@ -22,3 +22,12 @@ python -m kaggle kernels output USER/marl-maps-step7-samepool -p out
 For the full run, change the `SMOKE = ...` line to `SMOKE = False`, push again, wait, download, then copy
 `step7_samepool_eval.csv` and `step7_samepool_summary.json` from `out/` into `results/` and run
 `python -m research.mapslab.run`.
+
+## Step 8 (fresh-question confirmation, pre-registered in `research/PREREG_step8.md`)
+
+Same steps with `kaggle/step8_fresh_kaggle.py`, kernel id `USER/marl-maps-step8-fresh`, code_file
+`step8_fresh_kaggle.py`. Smoke run first (12 questions, ~10 min, all checks must PASS), then set
+`SMOKE = False` (questions 1000-2999, about 3-4 h on one T4). Copy `step8_fresh_eval.csv`,
+`step8_fresh_traj.csv` and `step8_fresh_summary.json` into `results/` and run
+`python -m research.mapslab.run` (section P8). Do not change the analysis after seeing the data;
+log any deviation at the end of the pre-registration.

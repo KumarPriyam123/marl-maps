@@ -99,3 +99,34 @@ def test_query_effect_on_synthetic_noquery_output():
     out, md = phases.p2c_samepool(pd.DataFrame(rows))
     qe = out["query_text_effect"]
     assert qe["1.5B_grpo"]["mean"] > 10 and abs(qe["1.5B_untrained"]["mean"]) < 3
+
+
+def _step8_frame(effect=0.10, n=300, seed=1):
+    """Synthetic Step 8 output: hiding adds `effect` to the trained reader's t3 F1 on grpo pools."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for b in (1000, 2000):
+        for i in range(n):
+            cov = {"pools_grpo": rng.random() < .7, "pools_base": rng.random() < .6}
+            base = rng.uniform(0, 1)
+            for src in ("pools_grpo", "pools_base"):
+                for rd in ("1.5B_untrained", "1.5B_grpo"):
+                    for view in ("shown", "hidden"):
+                        for t in (1, 3):
+                            f = base + rng.normal(0, .1)
+                            if src == "pools_grpo" and rd == "1.5B_grpo" and view == "hidden" and t == 3:
+                                f += effect
+                            rows.append({"block": b, "set": src, "view": view, "id": f"q{i}", "t": t,
+                                         "reader": rd, "f1": float(np.clip(f, 0, 1)), "gold_covered": cov[src]})
+    return pd.DataFrame(rows)
+
+
+def test_step8_h1_confirms_and_refutes():
+    from research.mapslab import step8
+    r, md = step8.analyse(_step8_frame(effect=0.10))
+    assert r["H1"]["verdict"] == "confirmed" and r["H1"]["mean"] > 5
+    assert abs(r["S2_untrained_Q"]["mean"]) < 3
+    assert set(r["S7_H1_by_block"]) == {1000, 2000}
+    assert any("H1" in line for line in md)
+    r0, _ = step8.analyse(_step8_frame(effect=0.0))
+    assert r0["H1"]["verdict"] == "refuted"
