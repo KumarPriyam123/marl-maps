@@ -1,5 +1,5 @@
 {
- "commit": "abc0f30",
+ "commit": "8bc92e5",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -372,6 +372,204 @@
     "rules_out_min_effect": false,
     "shows_min_effect": false
    }
+  },
+  "pools_base": {
+   "n": 104,
+   "1.5B_untrained": {
+    "mean": 2.21,
+    "ci95": [
+     -4.44,
+     9.06
+    ],
+    "worse": 14,
+    "better": 12
+   },
+   "1.5B_grpo": {
+    "mean": 1.21,
+    "ci95": [
+     -5.37,
+     7.82
+    ],
+    "worse": 9,
+    "better": 10
+   },
+   "difference_in_differences": {
+    "mean": -1.0,
+    "ci95": [
+     -9.83,
+     7.32
+    ],
+    "rules_out_min_effect": false,
+    "shows_min_effect": false
+   }
+  },
+  "pools_grpo": {
+   "n": 133,
+   "1.5B_untrained": {
+    "mean": 1.92,
+    "ci95": [
+     -2.3,
+     6.18
+    ],
+    "worse": 12,
+    "better": 12
+   },
+   "1.5B_grpo": {
+    "mean": -6.95,
+    "ci95": [
+     -12.42,
+     -1.97
+    ],
+    "worse": 19,
+    "better": 6
+   },
+   "difference_in_differences": {
+    "mean": -8.87,
+    "ci95": [
+     -15.2,
+     -2.75
+    ],
+    "rules_out_min_effect": false,
+    "shows_min_effect": false
+   }
+  },
+  "controlled": {
+   "by_k_F1": {
+    "1.5B_untrained": {
+     "0": 61.18,
+     "2": 50.16,
+     "4": 49.52,
+     "7": 39.87,
+     "10": 38.12
+    },
+    "1.5B_grpo": {
+     "0": 71.75,
+     "2": 66.9,
+     "4": 65.63,
+     "7": 60.98,
+     "10": 57.83
+    }
+   },
+   "k0_to_k2": {
+    "n": 200,
+    "1.5B_untrained": {
+     "mean": -11.03,
+     "ci95": [
+      -15.98,
+      -6.24
+     ],
+     "worse": 41,
+     "better": 11
+    },
+    "1.5B_grpo": {
+     "mean": -4.85,
+     "ci95": [
+      -8.97,
+      -0.89
+     ],
+     "worse": 20,
+     "better": 7
+    },
+    "difference_in_differences": {
+     "mean": 6.18,
+     "ci95": [
+      1.03,
+      11.58
+     ],
+     "rules_out_min_effect": true,
+     "shows_min_effect": false
+    }
+   },
+   "k0_to_k4": {
+    "n": 200,
+    "1.5B_untrained": {
+     "mean": -11.66,
+     "ci95": [
+      -17.37,
+      -6.08
+     ],
+     "worse": 50,
+     "better": 18
+    },
+    "1.5B_grpo": {
+     "mean": -6.13,
+     "ci95": [
+      -11.28,
+      -1.08
+     ],
+     "worse": 26,
+     "better": 13
+    },
+    "difference_in_differences": {
+     "mean": 5.53,
+     "ci95": [
+      -0.81,
+      12.21
+     ],
+     "rules_out_min_effect": true,
+     "shows_min_effect": false
+    }
+   },
+   "k0_to_k7": {
+    "n": 200,
+    "1.5B_untrained": {
+     "mean": -21.31,
+     "ci95": [
+      -27.72,
+      -14.97
+     ],
+     "worse": 73,
+     "better": 16
+    },
+    "1.5B_grpo": {
+     "mean": -10.77,
+     "ci95": [
+      -16.8,
+      -4.95
+     ],
+     "worse": 42,
+     "better": 16
+    },
+    "difference_in_differences": {
+     "mean": 10.54,
+     "ci95": [
+      3.47,
+      17.85
+     ],
+     "rules_out_min_effect": true,
+     "shows_min_effect": false
+    }
+   },
+   "k0_to_k10": {
+    "n": 200,
+    "1.5B_untrained": {
+     "mean": -23.06,
+     "ci95": [
+      -29.0,
+      -17.02
+     ],
+     "worse": 79,
+     "better": 11
+    },
+    "1.5B_grpo": {
+     "mean": -13.92,
+     "ci95": [
+      -19.76,
+      -8.26
+     ],
+     "worse": 45,
+     "better": 15
+    },
+    "difference_in_differences": {
+     "mean": 9.14,
+     "ci95": [
+      2.45,
+      15.85
+     ],
+     "rules_out_min_effect": true,
+     "shows_min_effect": false
+    }
+   }
   }
  },
  "P3": {
@@ -447,16 +645,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 39.33,
-    "EM": 28.0,
-    "total_extra_searches": 238,
+    "F1": 39.99,
+    "EM": 29.0,
+    "total_extra_searches": 244,
     "vs_learned_f1": {
-     "mean": 2.56,
+     "mean": 3.21,
      "ci95": [
-      -0.78,
-      5.96
+      -0.31,
+      6.74
      ],
-     "p_le_0": 0.0637,
+     "p_le_0": 0.035,
      "n": 200
     }
    },
@@ -589,16 +787,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 54.84,
-    "EM": 43.0,
-    "total_extra_searches": 278,
+    "F1": 54.41,
+    "EM": 43.5,
+    "total_extra_searches": 269,
     "vs_learned_f1": {
-     "mean": -1.55,
+     "mean": -1.98,
      "ci95": [
-      -5.77,
-      2.48
+      -6.16,
+      1.99
      ],
-     "p_le_0": 0.7727,
+     "p_le_0": 0.831,
      "n": 200
     }
    },
@@ -731,16 +929,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 55.6,
-    "EM": 42.5,
-    "total_extra_searches": 183,
+    "F1": 56.14,
+    "EM": 43.0,
+    "total_extra_searches": 189,
     "vs_learned_f1": {
-     "mean": -1.37,
+     "mean": -0.82,
      "ci95": [
-      -4.17,
-      1.12
+      -3.38,
+      1.49
      ],
-     "p_le_0": 0.8467,
+     "p_le_0": 0.7454,
      "n": 200
     }
    },
