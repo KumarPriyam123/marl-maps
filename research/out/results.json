@@ -1,5 +1,5 @@
 {
- "commit": "fe1fde8",
+ "commit": "cb53539",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -723,16 +723,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 39.33,
-    "EM": 28.0,
-    "total_extra_searches": 238,
+    "F1": 39.99,
+    "EM": 29.0,
+    "total_extra_searches": 244,
     "vs_learned_f1": {
-     "mean": 2.56,
+     "mean": 3.21,
      "ci95": [
-      -0.78,
-      5.96
+      -0.31,
+      6.74
      ],
-     "p_le_0": 0.0637,
+     "p_le_0": 0.035,
      "n": 200
     }
    },
@@ -865,16 +865,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 54.84,
-    "EM": 43.0,
-    "total_extra_searches": 278,
+    "F1": 54.41,
+    "EM": 43.5,
+    "total_extra_searches": 269,
     "vs_learned_f1": {
-     "mean": -1.55,
+     "mean": -1.98,
      "ci95": [
-      -5.77,
-      2.48
+      -6.16,
+      1.99
      ],
-     "p_le_0": 0.7727,
+     "p_le_0": 0.831,
      "n": 200
     }
    },
@@ -1007,16 +1007,16 @@
     }
    },
    "value regression (Stop-RAG style)": {
-    "F1": 55.6,
-    "EM": 42.5,
-    "total_extra_searches": 183,
+    "F1": 56.14,
+    "EM": 43.0,
+    "total_extra_searches": 189,
     "vs_learned_f1": {
-     "mean": -1.37,
+     "mean": -0.82,
      "ci95": [
-      -4.17,
-      1.12
+      -3.38,
+      1.49
      ],
-     "p_le_0": 0.8467,
+     "p_le_0": 0.7454,
      "n": 200
     }
    },
@@ -2548,7 +2548,151 @@
    ]
   },
   "controller_env": {
-   "sklearn": "1.10.0"
+   "sklearn": "1.7.2"
+  }
+ },
+ "A2": {
+  "reproduction_vs_step7": {
+   "n": 1600,
+   "identical_pct": 99.56
+  },
+  "Q": {
+   "R0/p=1.0": {
+    "1.5B_grpo": {
+     "n": 133,
+     "mean": 8.46,
+     "ci95": [
+      1.93,
+      15.28
+     ]
+    },
+    "1.5B_untrained": {
+     "n": 133,
+     "mean": 0.78,
+     "ci95": [
+      -6.42,
+      7.93
+     ]
+    }
+   },
+   "R0/p=1.1": {
+    "1.5B_grpo": {
+     "n": 133,
+     "mean": 9.04,
+     "ci95": [
+      1.37,
+      16.8
+     ]
+    },
+    "1.5B_untrained": {
+     "n": 133,
+     "mean": 1.38,
+     "ci95": [
+      -5.17,
+      7.79
+     ]
+    }
+   },
+   "R0/p=default": {
+    "1.5B_grpo": {
+     "n": 133,
+     "mean": 9.04,
+     "ci95": [
+      1.37,
+      16.8
+     ]
+    },
+    "1.5B_untrained": {
+     "n": 133,
+     "mean": 1.38,
+     "ci95": [
+      -5.17,
+      7.79
+     ]
+    }
+   },
+   "R1/p=1.0": {
+    "1.5B_grpo": {
+     "n": 133,
+     "mean": 9.79,
+     "ci95": [
+      2.78,
+      16.98
+     ]
+    },
+    "1.5B_untrained": {
+     "n": 133,
+     "mean": 0.47,
+     "ci95": [
+      -7.04,
+      7.73
+     ]
+    }
+   }
+  },
+  "drop_vs_step7_pipeline": {
+   "R0/p=1.0": {
+    "n": 133,
+    "mean": 0.58,
+    "ci95": [
+     -4.05,
+     5.02
+    ],
+    "verdict": "unresolved"
+   },
+   "R0/p=1.1": {
+    "n": 133,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "verdict": "pipeline difference ruled out as a >=4 F1 explanation"
+   },
+   "R1/p=1.0": {
+    "n": 133,
+    "mean": -0.75,
+    "ci95": [
+     -7.05,
+     5.13
+    ],
+    "verdict": "unresolved"
+   }
+  },
+  "eligibility": {
+   "retained": {
+    "n": 133,
+    "mean": 9.79,
+    "ci95": [
+     2.78,
+     16.98
+    ],
+    "source": "R1/p=1.0"
+   },
+   "entrants": {
+    "n": 0,
+    "mean": NaN,
+    "ci95": [
+     NaN,
+     NaN
+    ],
+    "source": "R1/p=1.0"
+   },
+   "leavers": {
+    "n": 0,
+    "mean": NaN,
+    "ci95": [
+     NaN,
+     NaN
+    ],
+    "source": "R0/p=default"
+   }
+  },
+  "subsample_sensitivity": {
+   "draws": 2000,
+   "share_at_or_above_pilot": 0.0105,
+   "p95_estimate": 6.27,
+   "target": 8.16
   }
  },
  "NEW": {
