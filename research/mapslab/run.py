@@ -11,7 +11,7 @@ import os
 import subprocess
 import warnings
 
-from . import data, phases, registry, step8
+from . import audit, data, phases, registry, step8
 
 OUT = os.path.join(data.ROOT, "research", "out")
 
@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -60,6 +60,11 @@ def main(argv=None):
         r8, m = step8.analyse()
         if r8 is not None:
             res["P8"] = r8
+            md += m
+    if "A1" in want:
+        ra, m = audit.run()
+        if ra is not None:
+            res["A1"] = ra
             md += m
     if "NEW" in want:
         res["NEW"], m = registry.run_all()

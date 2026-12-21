@@ -130,3 +130,17 @@ def test_step8_h1_confirms_and_refutes():
     assert any("H1" in line for line in md)
     r0, _ = step8.analyse(_step8_frame(effect=0.0))
     assert r0["H1"]["verdict"] == "refuted"
+
+
+def test_audit_contrasts_and_stratified_ci():
+    from research.mapslab import audit
+    df = _step8_frame(effect=0.0)
+    df["gold"] = "paris"
+    df["pred"] = np.where(df.reader == "1.5B_grpo", "paris", "london")
+    df["f1"] = (df.pred == df.gold).astype(float)
+    df["em"] = df.f1
+    r, md = audit.audit_step8(df)
+    sys_ = r["system (trained query + trained reader vs both untrained)"]["shown/t1/f1"]
+    assert sys_["mean"] == 100 and sys_["verdict"] == "large gain"
+    assert r["query agent only, untrained reader"]["shown/t1/f1"]["verdict"] == "no gain"
+    assert any(line.startswith("| system") for line in md)
