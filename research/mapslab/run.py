@@ -11,7 +11,7 @@ import os
 import subprocess
 import warnings
 
-from . import audit, data, phases, registry, replay, step8
+from . import audit, data, phases, registry, replay, step8, terse
 
 OUT = os.path.join(data.ROOT, "research", "out")
 
@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -70,6 +70,11 @@ def main(argv=None):
         rr, m = replay.analyse()
         if rr is not None:
             res["A2"] = rr
+            md += m
+    if "A3" in want:
+        rt, m = terse.analyse()
+        if rt is not None:
+            res["A3"] = rt
             md += m
     if "NEW" in want:
         res["NEW"], m = registry.run_all()

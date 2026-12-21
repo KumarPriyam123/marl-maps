@@ -38,3 +38,9 @@ Same steps with `kaggle/step9_replay_kaggle.py`, kernel id `USER/marl-maps-step9
 (12 questions), then `SMOKE = False` (200 questions, under 1 h on one T4). Copy `step9_replay_eval.csv`,
 `step9_replay_traj.csv` and `step9_replay_summary.json` into `results/`, run `python -m research.mapslab.run`
 (section A2).
+
+## Step 10 (short-answer prompt control, workshop plan step 3)
+
+Same steps with `kaggle/step10_terse_kaggle.py`, kernel id `USER/marl-maps-step10-terse`. Smoke first,
+then `SMOKE = False` (2 blocks, about 1.5-2 h on one T4). Copy `step10_terse_eval.csv` and
+`step10_terse_summary.json` into `results/` and run `python -m research.mapslab.run` (section A3).

@@ -164,3 +164,16 @@ def test_replay_drop_rule():
     r, md = replay.analyse(pd.DataFrame(rows), pilot=pd.DataFrame(columns=["set", "id", "t", "reader", "pred"]))
     assert r["drop_vs_step7_pipeline"]["R0/p=1.0"]["verdict"] == "pipeline difference is a leading explanation"
     assert set(r["eligibility"]) == {"retained", "entrants", "leavers"}
+
+
+def test_terse_gap_closure_and_kappa():
+    from research.mapslab import terse
+    rng = np.random.default_rng(5)
+    n = 400
+    w = pd.DataFrame({"block": np.repeat([1000, 2000], n // 2),
+                      "f1_1.5B_untrained": rng.uniform(0, .6, n)})
+    w["f1_1.5B_grpo"] = w["f1_1.5B_untrained"] + .2
+    w["f1_1.5B_terse"] = w["f1_1.5B_untrained"] + .15
+    r = terse.gap_closure(w)
+    assert abs(r["share_of_gap_closed"]["mean"] - .75) < 1e-6
+    assert terse._kappa([1, 0, 1, 1], [1, 0, 1, 1]) == 1.0
