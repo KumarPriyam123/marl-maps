@@ -144,3 +144,23 @@ def test_audit_contrasts_and_stratified_ci():
     assert sys_["mean"] == 100 and sys_["verdict"] == "large gain"
     assert r["query agent only, untrained reader"]["shown/t1/f1"]["verdict"] == "no gain"
     assert any(line.startswith("| system") for line in md)
+
+
+def test_replay_drop_rule():
+    from research.mapslab import replay
+    rng = np.random.default_rng(3)
+    rows = []
+    for i in range(300):
+        cov = rng.random() < .7
+        for arm, pen in (("R0", "default"), ("R0", "1.0"), ("R1", "1.0")):
+            for rd in ("1.5B_untrained", "1.5B_grpo"):
+                for view in ("shown", "hidden"):
+                    for t in (1, 3):
+                        f = .5 + rng.normal(0, .05)
+                        if arm == "R0" and pen == "default" and rd == "1.5B_grpo" and view == "hidden" and t == 3:
+                            f += .10   # the pilot's hiding effect exists only in the Step 7 pipeline
+                        rows.append({"arm": arm, "penalty": pen, "view": view, "id": f"q{i}", "t": t, "reader": rd,
+                                     "pred": "x", "f1": f, "gold_covered": cov})
+    r, md = replay.analyse(pd.DataFrame(rows), pilot=pd.DataFrame(columns=["set", "id", "t", "reader", "pred"]))
+    assert r["drop_vs_step7_pipeline"]["R0/p=1.0"]["verdict"] == "pipeline difference is a leading explanation"
+    assert set(r["eligibility"]) == {"retained", "entrants", "leavers"}

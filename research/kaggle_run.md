@@ -31,3 +31,10 @@ Same steps with `kaggle/step8_fresh_kaggle.py`, kernel id `USER/marl-maps-step8-
 `step8_fresh_traj.csv` and `step8_fresh_summary.json` into `results/` and run
 `python -m research.mapslab.run` (section P8). Do not change the analysis after seeing the data;
 log any deviation at the end of the pre-registration.
+
+## Step 9 (replay of questions 800-999, workshop plan step 2)
+
+Same steps with `kaggle/step9_replay_kaggle.py`, kernel id `USER/marl-maps-step9-replay`. Smoke first
+(12 questions), then `SMOKE = False` (200 questions, under 1 h on one T4). Copy `step9_replay_eval.csv`,
+`step9_replay_traj.csv` and `step9_replay_summary.json` into `results/`, run `python -m research.mapslab.run`
+(section A2).
