@@ -1,5 +1,5 @@
 {
- "commit": "cb53539",
+ "commit": "9e85fc0",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -2694,6 +2694,126 @@
    "p95_estimate": 6.27,
    "target": 8.16
   }
+ },
+ "A3": {
+  "validation_vs_step8": {
+   "n": 2000,
+   "identical_pct": 99.95
+  },
+  "cells": {
+   "pools_base/hidden": {
+    "n": 2000,
+    "F1_original": 40.49,
+    "F1_terse": 42.55,
+    "F1_grpo": 47.34,
+    "terse_minus_original": {
+     "mean": 2.06,
+     "ci95": [
+      0.55,
+      3.57
+     ]
+    },
+    "grpo_minus_terse": {
+     "mean": 4.79,
+     "ci95": [
+      3.29,
+      6.4
+     ]
+    },
+    "share_of_gap_closed": {
+     "mean": 0.301,
+     "ci95": [
+      0.088,
+      0.495
+     ]
+    }
+   },
+   "pools_base/shown": {
+    "n": 2000,
+    "F1_original": 38.8,
+    "F1_terse": 39.55,
+    "F1_grpo": 47.63,
+    "terse_minus_original": {
+     "mean": 0.76,
+     "ci95": [
+      -0.82,
+      2.37
+     ]
+    },
+    "grpo_minus_terse": {
+     "mean": 8.07,
+     "ci95": [
+      6.35,
+      9.79
+     ]
+    },
+    "share_of_gap_closed": {
+     "mean": 0.086,
+     "ci95": [
+      -0.101,
+      0.254
+     ]
+    }
+   },
+   "pools_grpo/hidden": {
+    "n": 2000,
+    "F1_original": 47.43,
+    "F1_terse": 48.65,
+    "F1_grpo": 55.14,
+    "terse_minus_original": {
+     "mean": 1.22,
+     "ci95": [
+      -0.34,
+      2.79
+     ]
+    },
+    "grpo_minus_terse": {
+     "mean": 6.49,
+     "ci95": [
+      4.9,
+      8.14
+     ]
+    },
+    "share_of_gap_closed": {
+     "mean": 0.158,
+     "ci95": [
+      -0.049,
+      0.341
+     ]
+    }
+   },
+   "pools_grpo/shown": {
+    "n": 2000,
+    "F1_original": 43.59,
+    "F1_terse": 43.89,
+    "F1_grpo": 54.26,
+    "terse_minus_original": {
+     "mean": 0.31,
+     "ci95": [
+      -1.29,
+      1.95
+     ]
+    },
+    "grpo_minus_terse": {
+     "mean": 10.37,
+     "ci95": [
+      8.56,
+      12.2
+     ]
+    },
+    "share_of_gap_closed": {
+     "mean": 0.029,
+     "ci95": [
+      -0.127,
+      0.175
+     ]
+    }
+   }
+  },
+  "semantic": {
+   "status": "labels incomplete: 0/700 filled"
+  },
+  "verdict": "F1 part: terse prompt does not close \u22652/3 of the gap in both views; semantic labels pending"
  },
  "NEW": {
   "P1": {

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "run_tag": "step10_terse",
+    "smoke": false,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapters": {
+      "answer": "adapters/step6a"
+    },
+    "blocks": [
+      1000,
+      2000
+    ],
+    "n_eval_per_block": 1000,
+    "n_valid_per_block": 125,
+    "read_ts": [
+      1
+    ],
+    "format_examples": [
+      [
+        "Which magazine was started first Arthur's Magazine or First for Women?",
+        "Arthur's Magazine"
+      ],
+      [
+        "The Oberoi family is part of a hotel company that has a head office in what city?",
+        "Delhi"
+      ],
+      [
+        "Were Pavel Urysohn and Leonid Levin known for the same type of work?",
+        "no"
+      ]
+    ],
+    "terse_system_prompt": "Answer the question based on the given document. Output only the final answer with no explanations or additional text. Give the shortest exact answer span (usually 1-5 words): a name, date, number, or yes/no; never a full sentence.\nExamples of the answer format:\n{examples}\nQuery Pool:\n{pool}",
+    "rebuild_match": 1.0,
+    "checks": {
+      "pools rebuilt faithfully (>=95%)": true,
+      "terse reader read every item": true,
+      "validation readers read the subset": true,
+      "no empty answers (<5%)": true,
+      "terse answers shorter than original untrained": true,
+      "no prompt truncated (<32k tokens)": true
+    }
+  },
+  "results": {
+    "1.5B_grpo/pools_base/hidden": {
+      "F1": 46.55,
+      "EM": 35.2,
+      "words": 2.33,
+      "n": 250
+    },
+    "1.5B_grpo/pools_base/shown": {
+      "F1": 51.29,
+      "EM": 40.8,
+      "words": 2.13,
+      "n": 250
+    },
+    "1.5B_grpo/pools_grpo/hidden": {
+      "F1": 52.39,
+      "EM": 41.6,
+      "words": 2.26,
+      "n": 250
+    },
+    "1.5B_grpo/pools_grpo/shown": {
+      "F1": 52.12,
+      "EM": 41.6,
+      "words": 2.19,
+      "n": 250
+    },
+    "1.5B_terse/pools_base/hidden": {
+      "F1": 42.55,
+      "EM": 33.2,
+      "words": 2.1,
+      "n": 2000
+    },
+    "1.5B_terse/pools_base/shown": {
+      "F1": 39.55,
+      "EM": 30.0,
+      "words": 2.22,
+      "n": 2000
+    },
+    "1.5B_terse/pools_grpo/hidden": {
+      "F1": 48.65,
+      "EM": 37.95,
+      "words": 2.09,
+      "n": 2000
+    },
+    "1.5B_terse/pools_grpo/shown": {
+      "F1": 43.89,
+      "EM": 33.25,
+      "words": 2.2,
+      "n": 2000
+    },
+    "1.5B_untrained/pools_base/hidden": {
+      "F1": 41.25,
+      "EM": 30.0,
+      "words": 3.59,
+      "n": 250
+    },
+    "1.5B_untrained/pools_base/shown": {
+      "F1": 39.81,
+      "EM": 28.8,
+      "words": 4.31,
+      "n": 250
+    },
+    "1.5B_untrained/pools_grpo/hidden": {
+      "F1": 46.86,
+      "EM": 34.8,
+      "words": 3.42,
+      "n": 250
+    },
+    "1.5B_untrained/pools_grpo/shown": {
+      "F1": 43.3,
+      "EM": 30.4,
+      "words": 4.22,
+      "n": 250
+    }
+  }
+}
