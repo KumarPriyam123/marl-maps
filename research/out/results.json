@@ -1,5 +1,5 @@
 {
- "commit": "d17f11e",
+ "commit": "9d92e8a",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -1086,6 +1086,163 @@
    "3": 2.063
   },
   "measured_columns_available": []
+ },
+ "P8": {
+  "H1": {
+   "n": 1382,
+   "mean": 1.35,
+   "ci95": [
+    -0.68,
+    3.33
+   ],
+   "verdict": "inconclusive"
+  },
+  "S1_shown_trained_minus_untrained": {
+   "n": 1382,
+   "mean": -2.71,
+   "ci95": [
+    -4.62,
+    -0.83
+   ]
+  },
+  "S2_untrained_Q": {
+   "n": 1382,
+   "mean": 0.44,
+   "ci95": [
+    -1.55,
+    2.41
+   ]
+  },
+  "S3_Q_trained_minus_untrained": {
+   "n": 1382,
+   "mean": 0.91,
+   "ci95": [
+    -1.76,
+    3.61
+   ]
+  },
+  "S4_base_pools_Q": {
+   "1.5B_grpo": {
+    "n": 1022,
+    "mean": 2.46,
+    "ci95": [
+     0.17,
+     4.78
+    ]
+   },
+   "1.5B_untrained": {
+    "n": 1022,
+    "mean": -1.12,
+    "ci95": [
+     -3.53,
+     1.26
+    ]
+   }
+  },
+  "S5_hidden_minus_shown": {
+   "t1": {
+    "n": 1382,
+    "mean": 0.73,
+    "ci95": [
+     -1.21,
+     2.72
+    ]
+   },
+   "t3": {
+    "n": 1382,
+    "mean": 2.08,
+    "ci95": [
+     -0.06,
+     4.23
+    ]
+   }
+  },
+  "S6_all_questions_t3_hidden_minus_shown": {
+   "pools_grpo/1.5B_grpo": {
+    "n": 2000,
+    "mean": 1.96,
+    "ci95": [
+     0.22,
+     3.7
+    ]
+   },
+   "pools_grpo/1.5B_untrained": {
+    "n": 2000,
+    "mean": 4.9,
+    "ci95": [
+     3.25,
+     6.6
+    ]
+   },
+   "pools_base/1.5B_grpo": {
+    "n": 2000,
+    "mean": 0.87,
+    "ci95": [
+     -0.81,
+     2.56
+    ]
+   },
+   "pools_base/1.5B_untrained": {
+    "n": 2000,
+    "mean": 1.87,
+    "ci95": [
+     0.26,
+     3.51
+    ]
+   }
+  },
+  "S7_H1_by_block": {
+   "1000": {
+    "n": 681,
+    "mean": 1.3,
+    "ci95": [
+     -1.52,
+     4.14
+    ]
+   },
+   "2000": {
+    "n": 701,
+    "mean": 1.41,
+    "ci95": [
+     -1.49,
+     4.27
+    ]
+   }
+  },
+  "descriptive_F1": {
+   "pools_base/1.5B_grpo/hidden": {
+    "1": 47.34,
+    "3": 49.53
+   },
+   "pools_base/1.5B_grpo/shown": {
+    "1": 47.63,
+    "3": 48.66
+   },
+   "pools_base/1.5B_untrained/hidden": {
+    "1": 40.49,
+    "3": 42.59
+   },
+   "pools_base/1.5B_untrained/shown": {
+    "1": 38.8,
+    "3": 40.72
+   },
+   "pools_grpo/1.5B_grpo/hidden": {
+    "1": 55.14,
+    "3": 58.47
+   },
+   "pools_grpo/1.5B_grpo/shown": {
+    "1": 54.26,
+    "3": 56.51
+   },
+   "pools_grpo/1.5B_untrained/hidden": {
+    "1": 47.43,
+    "3": 50.89
+   },
+   "pools_grpo/1.5B_untrained/shown": {
+    "1": 43.59,
+    "3": 45.99
+   }
+  }
  },
  "NEW": {
   "P1": {
