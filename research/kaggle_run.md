@@ -44,3 +44,12 @@ Same steps with `kaggle/step9_replay_kaggle.py`, kernel id `USER/marl-maps-step9
 Same steps with `kaggle/step10_terse_kaggle.py`, kernel id `USER/marl-maps-step10-terse`. Smoke first,
 then `SMOKE = False` (2 blocks, about 1.5-2 h on one T4). Copy `step10_terse_eval.csv` and
 `step10_terse_summary.json` into `results/` and run `python -m research.mapslab.run` (section A3).
+
+## Step 11 (SFT reader baseline, workshop plan step 4)
+
+Same steps with `kaggle/step11_sft_kaggle.py`, kernel id `USER/marl-maps-step11-sft`. Smoke first (5 training
+steps per learning rate, 12 questions, ~20 min), then `SMOKE = False`: three LoRA-SFT runs (learning rates 3e-5,
+1e-4, 3e-4, 250 steps each, matched to Step 6a), the best on the 300 held-out TRAIN questions re-reads the Step 8
+pools at t1 and t3 (2 blocks, about 2.5-3.5 h on one T4 in all). Copy `step11_sft_eval.csv`,
+`step11_sft_train_log.csv` and `step11_sft_summary.json` into `results/` and `step11_sft_adapter/` into
+`adapters/step11_sft/`, then run `python -m research.mapslab.run` (section A4).

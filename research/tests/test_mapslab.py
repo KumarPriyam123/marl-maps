@@ -177,3 +177,32 @@ def test_terse_gap_closure_and_kappa():
     r = terse.gap_closure(w)
     assert abs(r["share_of_gap_closed"]["mean"] - .75) < 1e-6
     assert terse._kappa([1, 0, 1, 1], [1, 0, 1, 1]) == 1.0
+
+
+def test_sft_contrasts_and_verdicts():
+    from research.mapslab import sft
+    rng = np.random.default_rng(7)
+    rows = []
+    for blk in (1000, 2000):
+        for i in range(300):
+            base = rng.uniform(0, .6)
+            cov = bool(i % 2)
+            for src in ("pools_grpo", "pools_base"):
+                for view in ("shown", "hidden"):
+                    for t in (1, 3):
+                        for rd, add in ((sft.U, 0), (sft.G, .20), (sft.S, .195), (sft.TERSE, .02)):
+                            if rd == sft.TERSE and t == 3:
+                                continue
+                            f = min(1.0, base + add + rng.normal(0, .02) - (.05 if (rd == sft.G and t == 3) else 0))
+                            rows.append({"block": blk, "set": src, "view": view, "id": f"q{blk}_{i}", "t": t,
+                                         "reader": rd, "pred": "x", "pred_words": 2, "f1": f, "gold_covered": cov})
+    d = pd.DataFrame(rows)
+    s8, s11, s10 = (d[d.reader.isin([sft.U, sft.G])], d[d.reader == sft.S], d[d.reader == sft.TERSE])
+    r, md = sft.analyse(s8, s11, s10)
+    c = r["cells"]["pools_grpo/shown"]
+    assert abs(c["grpo_minus_sft"]["mean"]) < 1.5 and c["grpo_minus_terse"]["ci95"][0] > 0
+    assert r["verdict"].startswith("GRPO and SFT practically equivalent")
+    assert r["extra_evidence_covered_t1"]["pools_grpo/shown"]["grpo_minus_sft"]["mean"] < -3
+    assert sft.verdict({"grpo_minus_sft": {"ci95": [1, 5], "ci90": [1.5, 4.5]},
+                        "grpo_minus_terse": {"ci95": [2, 6]}}).startswith("GRPO-specific")
+    assert sft.verdict({"grpo_minus_sft": {"ci95": [-6, -1], "ci90": [-5.5, -1.5]}}) == "SFT beats GRPO"
