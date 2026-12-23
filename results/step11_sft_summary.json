@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "run_tag": "step11_sft",
+    "smoke": false,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "n_steps": 250,
+    "prompts_per_step": 8,
+    "lora": [
+      16,
+      32
+    ],
+    "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+    ],
+    "chosen_lr": 0.0001,
+    "trainable_params": 4358144,
+    "n_train_q": 4000,
+    "n_e1": 300,
+    "blocks": [
+      1000,
+      2000
+    ],
+    "n_eval_per_block": 1000,
+    "n_valid_per_block": 125,
+    "read_ts": [
+      1,
+      3
+    ],
+    "rebuild_match": 1.0,
+    "checks": {
+      "SFT trained every step at every LR": true,
+      "no NaN in training loss": true,
+      "loss falls at the chosen LR": true,
+      "reloaded adapter reproduces its E1 (\u00b10.5)": true,
+      "pools rebuilt faithfully (>=95%)": true,
+      "SFT reader read every item": true,
+      "validation readers read the subset": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true
+    }
+  },
+  "E1": {
+    "untrained": {
+      "F1": 54.9,
+      "EM": 45.0,
+      "words": 3.46
+    },
+    "grpo": {
+      "F1": 67.93,
+      "EM": 60.0,
+      "words": 2.11
+    },
+    "sft": {
+      "3e-05": {
+        "F1": 68.41,
+        "EM": 60.0,
+        "words": 2.17
+      },
+      "0.0001": {
+        "F1": 71.53,
+        "EM": 63.33,
+        "words": 2.22
+      },
+      "0.0003": {
+        "F1": 71.25,
+        "EM": 63.0,
+        "words": 2.15
+      }
+    },
+    "sft_chosen_reloaded": {
+      "F1": 71.53,
+      "EM": 63.33,
+      "words": 2.22
+    }
+  },
+  "train": {
+    "3e-05": {
+      "loss_first25": 0.8782,
+      "loss_last25": 0.5546,
+      "sec_per_step": 9.17
+    },
+    "0.0001": {
+      "loss_first25": 0.7339,
+      "loss_last25": 0.5153,
+      "sec_per_step": 9.21
+    },
+    "0.0003": {
+      "loss_first25": 0.6793,
+      "loss_last25": 0.4957,
+      "sec_per_step": 9.2
+    }
+  },
+  "results": {
+    "1.5B_grpo/pools_base/hidden/t1": {
+      "F1": 46.55,
+      "EM": 35.2,
+      "words": 2.33,
+      "n": 250
+    },
+    "1.5B_grpo/pools_base/shown/t1": {
+      "F1": 51.29,
+      "EM": 40.8,
+      "words": 2.13,
+      "n": 250
+    },
+    "1.5B_grpo/pools_grpo/hidden/t1": {
+      "F1": 52.39,
+      "EM": 41.6,
+      "words": 2.26,
+      "n": 250
+    },
+    "1.5B_grpo/pools_grpo/shown/t1": {
+      "F1": 52.12,
+      "EM": 41.6,
+      "words": 2.19,
+      "n": 250
+    },
+    "1.5B_sft/pools_base/hidden/t1": {
+      "F1": 48.97,
+      "EM": 39.1,
+      "words": 2.24,
+      "n": 2000
+    },
+    "1.5B_sft/pools_base/hidden/t3": {
+      "F1": 50.36,
+      "EM": 40.5,
+      "words": 2.23,
+      "n": 2000
+    },
+    "1.5B_sft/pools_base/shown/t1": {
+      "F1": 49.71,
+      "EM": 39.2,
+      "words": 2.25,
+      "n": 2000
+    },
+    "1.5B_sft/pools_base/shown/t3": {
+      "F1": 51.16,
+      "EM": 40.9,
+      "words": 2.24,
+      "n": 2000
+    },
+    "1.5B_sft/pools_grpo/hidden/t1": {
+      "F1": 56.95,
+      "EM": 45.75,
+      "words": 2.21,
+      "n": 2000
+    },
+    "1.5B_sft/pools_grpo/hidden/t3": {
+      "F1": 61.37,
+      "EM": 49.75,
+      "words": 2.25,
+      "n": 2000
+    },
+    "1.5B_sft/pools_grpo/shown/t1": {
+      "F1": 57.92,
+      "EM": 46.6,
+      "words": 2.25,
+      "n": 2000
+    },
+    "1.5B_sft/pools_grpo/shown/t3": {
+      "F1": 60.53,
+      "EM": 48.85,
+      "words": 2.24,
+      "n": 2000
+    },
+    "1.5B_untrained/pools_base/hidden/t1": {
+      "F1": 41.25,
+      "EM": 30.0,
+      "words": 3.59,
+      "n": 250
+    },
+    "1.5B_untrained/pools_base/shown/t1": {
+      "F1": 39.81,
+      "EM": 28.8,
+      "words": 4.31,
+      "n": 250
+    },
+    "1.5B_untrained/pools_grpo/hidden/t1": {
+      "F1": 46.86,
+      "EM": 34.8,
+      "words": 3.42,
+      "n": 250
+    },
+    "1.5B_untrained/pools_grpo/shown/t1": {
+      "F1": 43.3,
+      "EM": 30.4,
+      "words": 4.22,
+      "n": 250
+    }
+  }
+}
