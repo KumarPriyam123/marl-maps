@@ -464,11 +464,12 @@ for (reader, src, view, t), d in allr.groupby(["reader", "set", "view", "t"]):
     summary["results"][f"{reader}/{src}/{view}/t{t}"] = {"F1": round(100 * d.f1.mean(), 2),
                                                          "EM": round(100 * d.em.mean(), 2),
                                                          "words": round(float(d.pred_words.mean()), 2), "n": int(len(d))}
+K_LOSS = max(1, min(25, N_STEPS // 2))                  # first vs last steps, never overlapping
 n_sft = len(SOURCES) * len(VIEWS) * len(READ_TS) * N_EVAL * len(BLOCKS)
 checks = {
     "SFT trained every step at every LR": all(int((TL.lr == lr).sum()) == N_STEPS for lr in LRS),
     "no NaN in training loss": bool(np.isfinite(TL.loss.values).all()),
-    "loss falls at the chosen LR": bool(TL[TL.lr == BEST_LR].loss.tail(5).mean() < TL[TL.lr == BEST_LR].loss.head(5).mean()),
+    "loss falls at the chosen LR": bool(TL[TL.lr == BEST_LR].loss.tail(K_LOSS).mean() < TL[TL.lr == BEST_LR].loss.head(K_LOSS).mean()),
     "reloaded adapter reproduces its E1 (±0.5)": abs(E1_CHECK["F1"] - sweep[BEST_LR]["E1"]["F1"]) <= 0.5,
     "pools rebuilt faithfully (>=95%)": REBUILD_MATCH >= 0.95,
     "SFT reader read every item": int((allr.reader == "1.5B_sft").sum()) == n_sft,
