@@ -62,3 +62,11 @@ pools at t1 and t3 (2 blocks, about 2.5-3.5 h on one T4 in all). Copy `step11_sf
 16 questions), then `SMOKE = False` (200 GRPO steps, about 2 h, then the fresh questions at t1, about 1 h).
 Copy `step12_qseed{S}_{eval,traj,valid,train_log,ckpt_e1}.csv` and `_summary.json` into `results/` and
 `step12_qseed{S}_adapter/` into `adapters/step12_qseed{S}/`, then run `python -m research.mapslab.run` (section A5).
+
+## Step 13 (GRPO reader learning-rate sweep, closeout step 2 of the 2026-12-24 panel)
+
+`kaggle/step13_grpo_lr_kaggle.py`, kernel id `USER/marl-maps-step13-grpo-lr`. Smoke first (3 GRPO steps per new
+learning rate, 12 questions), then `SMOKE = False`: two new GRPO reader runs (1e-5, 1e-4; 3e-5 reuses
+`adapters/step6a`), about 3.5 h; if a new rate wins on E1, its reader re-reads the Step 8 pools (about 2.5 h).
+Copy `step13_grpo_lr_summary.json`, `_train_log.csv` and, if present, `_eval.csv` into `results/` and, if present,
+`step13_grpo_lr_adapter/` into `adapters/step13_grpo_lr/`; run `python -m research.mapslab.run` (A6, A7).

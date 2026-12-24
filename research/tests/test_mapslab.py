@@ -226,3 +226,20 @@ def test_qseed_bars_and_verdicts():
     assert qseed.verdict({0: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 1}},
                           1: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 0}},
                           2: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 5}}}).startswith("fixed-reader F1")
+
+
+def test_grpo_lr_verdicts():
+    from research.mapslab import grpo_lr
+    summ = {"E1": {"untrained": {"F1": 54.9, "EM": 45}, "grpo": {"1e-05": {"F1": 60, "EM": 50}, "3e-05": {"F1": 67.93, "EM": 60},
+                                                                   "0.0001": {"F1": 66, "EM": 58}}},
+            "meta": {"chosen_lr": 3e-5, "new_run_wins": False}}
+    r, md = grpo_lr.analyse(summ)
+    assert r["verdict"].startswith("original learning rate")
+    rng = np.random.default_rng(2)
+    rows = [{"block": b, "set": "pools_grpo", "view": "shown", "id": f"q{b}{i}", "t": t, "reader": rd,
+             "f1": float(rng.uniform()) + (0.0 if rd == grpo_lr.GT else 0.1)}
+            for b in (1000, 2000) for i in range(300) for t in (1, 3) for rd in (grpo_lr.S, grpo_lr.GT)]
+    d = pd.DataFrame(rows)
+    summ["meta"] = {"chosen_lr": 1e-4, "new_run_wins": True}
+    r, md = grpo_lr.analyse(summ, d[d.reader == grpo_lr.S], d[d.reader == grpo_lr.GT])
+    assert r["verdict"] == "SFT lead persists against the tuned GRPO reader"
