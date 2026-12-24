@@ -1,0 +1,193 @@
+id,query,dup_last,n_new_last,pool_size,gold_covered_t0,gold_covered,query_s8,gold_covered_s8,block
+5ab55b0c554299488d4d995e,Kansas Jayhawks,False,3,6,False,True,Kansas Jayhawks,True,1000
+5ae4a1875542995ad6573dd2,FC Goa,False,3,6,False,False,FC Goa,False,1000
+5abae3205542996cc5e49edc,Kazuo Ishiguro won the Booker Prize in 1989,False,3,6,False,False,Kazuo Ishiguro won the Booker Prize in 1989,False,1000
+5ab5a4555542997d4ad1f19c,AMC Entertainment Inc,False,3,6,True,True,AMC Entertainment Inc,True,1000
+5abbd85a5542993f40c73be1,Ross William Ulbricht,False,3,6,False,True,Ross William Ulbricht,True,1000
+5abe731255429965af743f0e,Matt Thiessen and George Thorogood both have professions,False,3,6,False,False,Matt Thiessen and George Thorogood both have professions,False,1000
+5a77bef05542992a6e59dfaf,Katherine Harris,False,3,6,False,True,Katherine Harris,True,1000
+5a9064d05542990a9849360f,Aamir Khan,False,3,6,False,False,Aamir Khan,False,1000
+5a8c30f6554299240d9c20d1,The Bomb and Rolling Papers were released in,False,3,6,True,True,The Bomb and Rolling Papers were released in,True,1000
+5ae5ffbb5542996de7b71ad4,Juan Mart n del Potro,False,3,6,True,True,Juan Mart n del Potro,True,1000
+5ae213de5542997283cd23b9,Le Figaro,False,3,6,False,False,Le Figaro,False,1000
+5a81cb2c5542990a1d231ec4,John McCormick Wilfried Zaha,False,3,6,True,True,John McCormick Wilfried Zaha,True,1000
+5a7605f85542994ccc91868d,Battle of H rtgen Forest,False,3,6,True,True,Battle of H rtgen Forest,True,1000
+5ae07b0155429945ae95935d,David Guterson,False,3,6,False,True,David Guterson,True,1000
+5abcf17655429959677d6b5c,University of the District of Columbia,False,3,6,False,True,University of the District of Columbia,True,1000
+5ae1b1aa5542997283cd223f,Lamar Odom,False,3,6,False,True,Lamar Odom,True,1000
+5ab9587d55429970cfb8ea7e,Reinhard Heydrich,False,3,6,False,True,Reinhard Heydrich,True,1000
+5ab81cd955429916710eaff7,Plasma weapon energy mechanism,False,3,6,True,True,Plasma weapon energy mechanism,True,1000
+5a77a9df55429967ab10521c,C S Lewis,False,3,6,False,True,C S Lewis,True,1000
+5a85a2845542997175ce1fe1,Are Aloinopsis and Eriogonum succulent plants,False,3,6,True,True,Are Aloinopsis and Eriogonum succulent plants,True,1000
+5a800ca555429969796c1bac,Sun Tzu,False,3,6,True,True,Sun Tzu,True,1000
+5a73c958554299623ed4ac5c,CF Fuenlabrada,False,3,6,False,True,CF Fuenlabrada,True,1000
+5ae528ed5542993aec5ec16e,Anastasia,False,3,6,True,True,Anastasia,True,1000
+5a8aee2c55429970aeb70338,George Duran Ara Babajian,False,3,6,True,True,George Duran Ara Babajian,True,1000
+5ae7ef625542994a481bbe40,Umina Beach,False,3,6,False,True,Umina Beach,True,1000
+5ae2cda55542992decbdcdb7,Bryan White,False,3,6,False,True,Bryan White,True,1000
+5a7af1a955429931da12c98f,Distaghil Sar or The Crown,False,3,6,True,True,Distaghil Sar or The Crown,True,1000
+5a8b017155429949d91db463,Shanghai Greenland Shenhua Obafemi Martins,False,3,6,False,False,Shanghai Greenland Shenhua Obafemi Martins,False,1000
+5abe535055429976d4830aea,Talbot transportation company headquarters,False,3,6,False,False,Talbot transportation company headquarters,False,1000
+5ae3f2d25542995ad6573ccc,U S Bancorp,False,3,6,False,True,U S Bancorp,True,1000
+5a74122f55429929fddd83da,Two Is Better Than One,False,3,6,False,True,Two Is Better Than One,True,1000
+5ae803915542994a481bbe80,Dubai International Cricket Stadium,False,3,6,True,True,Dubai International Cricket Stadium,True,1000
+5a734e6d5542994cef4bc528,Beaver and Erie Canal Dismal Swamp Canal,False,3,6,True,True,Beaver and Erie Canal Dismal Swamp Canal,True,1000
+5ae3bb0d5542992f92d82357,Peter Tchernyshev,False,3,6,True,True,Peter Tchernyshev,True,1000
+5a7624b85542992db947372c,Lucian Smith,False,3,6,True,True,Lucian Smith,True,1000
+5a8091515542996402f6a563,Sound Team formed in 2000 Dead by Sunrise,False,3,6,True,True,Sound Team formed in 2000 Dead by Sunrise,True,1000
+5a7a1b165542996c55b2dd10,Margaret Landon or Connie Willis,False,3,6,False,False,Margaret Landon or Connie Willis,False,1000
+5ac38bf355429939154137ba,William McGrath was a loyalist from Northern Ireland,True,3,6,False,False,William McGrath was a loyalist from Northern Ireland,False,1000
+5a7502715542996c70cfae74,Brandon Jennings,False,3,6,False,False,Brandon Jennings,False,1000
+5a724ba25542990c210a40c7,Marmakhel Tribe,False,3,6,False,False,Marmakhel Tribe,False,1000
+5abd0b6b5542996e802b46b4,Finally includes the song Finally on the US,False,3,6,False,True,Finally includes the song Finally on the US,True,1000
+5ac00f795542996f0d89cb16,Mickey's Christmas Carol,False,3,6,False,False,Mickey's Christmas Carol,False,1000
+5ac3af895542995ef918c1f0,Museum of Modern Art Amsterdam,False,3,6,True,True,Museum of Modern Art Amsterdam,True,1000
+5ac3bab155429939154138fb,Kingdom of Hanover,False,3,6,False,True,Kingdom of Hanover,True,1000
+5ab1f13e554299449642c81c,PBS stations,False,3,6,True,True,PBS stations,True,1000
+5a7652435542992d0ec060a5,Alessandro Scarlatti,False,3,6,False,True,Alessandro Scarlatti,True,1000
+5ade881f5542992fa25da7af,Richard Bevan Braithwaite,False,3,6,True,True,Richard Bevan Braithwaite,True,1000
+5a83e98e5542992ef85e2387,J D Martinez,False,3,6,False,False,J D Martinez,False,1000
+5a7b60605542995eb53be931,2003,False,3,6,True,True,2003,True,1000
+5a8df1a65542995085b3735f,Saint Petersburg,False,3,6,True,True,Saint Petersburg,True,1000
+5a7e0c045542995f4f4023c5,Doug Liman,False,3,6,False,True,Doug Liman,True,1000
+5a81711455429938b614233e,Are Cooking Light and Vibe food magazines,False,3,6,True,True,Are Cooking Light and Vibe food magazines,True,1000
+5ac275f155429921a00aaf82,Hanoi served as the capital of French Indochina,False,3,6,True,True,Hanoi served as the capital of French Indochina,True,1000
+5a7ed5af5542994959419a84,Kitchens of Distinction,False,3,6,False,True,Kitchens of Distinction,True,1000
+5a83ed9b55429933447460b8,Cistus and Stapelianthus are both forms of flowering,False,3,6,True,True,Cistus and Stapelianthus are both forms of flowering,True,1000
+5ae648b955429929b0807b1d,I Rabi flop,False,3,6,True,True,I Rabi flop,True,1000
+5a8f24cc55429924144829e7,Borodino,False,3,6,False,False,Borodino,False,1000
+5addda9b5542992200553b5b,Isla Grande de Tierra del Fuego,False,3,6,False,True,Isla Grande de Tierra del Fuego,True,1000
+5a77c4fe55429967ab10527b,Bubba Sparxxx featured in Oops,False,3,6,True,True,Bubba Sparxxx featured in Oops,True,1000
+5adce36e5542990d50227d55,Harvard University,False,3,6,False,False,Harvard University,False,1000
+5a8f155e554299458435d54c,William Lyon Mackenzie King,False,3,6,False,True,William Lyon Mackenzie King,True,1000
+5ac532335542994611c8b41c,Marktown,False,3,6,False,True,Marktown,True,1000
+5a77ba6c55429967ab10524c,Pamela Koffler,False,3,6,False,False,Pamela Koffler,False,1000
+5ac3b0885542995ef918c1f8,U2 debut album Boy released on what date,False,3,6,True,True,U2 debut album Boy released on what date,True,1000
+5ab6006a554299110f2199b5,The Wachowskis,False,3,6,False,False,The Wachowskis,False,1000
+5ab53ad6554299488d4d9917,Johnny Carson played with Shep Meyers during his,False,3,6,True,True,Johnny Carson played with Shep Meyers during his,True,1000
+5a844fd35542990548d0b274,Nicholas Christopher also worked as a film critic,False,3,6,True,True,Nicholas Christopher also worked as a film critic,True,1000
+5ab2d1c45542992953946877,Campbell Soup Company,False,3,6,True,True,Campbell Soup Company,True,1000
+5a71674f5542994082a3e819,Retro Gamer magazine,False,3,6,False,True,Retro Gamer magazine,True,1000
+5a8f38fa55429924144829f5,Rampokan on Java involves Javan leopards,False,3,6,False,True,Rampokan on Java involves Javan leopards,True,1000
+5a7a651b5542990783324f40,Donald Henkel,False,3,6,False,False,Donald Henkel,False,1000
+5a76a0005542993569682c64,Rick Ray,False,3,6,False,True,Rick Ray,True,1000
+5a8747915542994775f607bb,Eileen Atkins Tom Bell Karl Johnson,False,3,6,False,True,Eileen Atkins Tom Bell Karl Johnson,True,1000
+5ae66b055542995703ce8b61,Thomas Cameron McIntyre,False,3,6,True,True,Thomas Cameron McIntyre,True,1000
+5ab5dc44554299494045f089,Kansas and Nebraska territories were created by the,False,3,6,True,True,Kansas and Nebraska territories were created by the,True,1000
+5ae0d9c555429924de1b719a,Richard DeVos,False,3,6,False,False,Richard DeVos,False,1000
+5a7ec95b55429934daa2fc67,Gregory La Cava was an actor,False,3,6,False,True,Gregory La Cava was an actor,True,1000
+5ac4ec9955429924173fb4da,What genre was the movie Fifteen and Pregnant,False,3,6,False,False,What genre was the movie Fifteen and Pregnant,False,1000
+5ac097b05542996f0d89cc18,Ruggero Deodato Alejandro Springall film directors,False,3,6,True,True,Ruggero Deodato Alejandro Springall film directors,True,1000
+5ac270025542990b17b15390,Disney's Hollywood Studios,False,3,6,False,False,Disney's Hollywood Studios,False,1000
+5a863d2d5542991e771815d2,3M,False,3,6,False,False,3M,False,1000
+5ab1e76c554299449642c800,Dupont Plaza Hotel San Juan Puerto Rico fire,False,3,6,True,True,Dupont Plaza Hotel San Juan Puerto Rico fire,True,1000
+5a8a9bc15542996c9b8d5f36,A Chorus Line,False,3,6,False,True,A Chorus Line,True,1000
+5a84f5195542994c784dda9d,Ron Dermer,False,3,6,False,True,Ron Dermer,True,1000
+5a8b515e55429971feec46bb,Grand Theft Auto V,False,3,6,True,True,Grand Theft Auto V,True,1000
+5ab44ab25542991779162c58,Camel Up board game Outrage factor public policy,False,3,6,False,True,Camel Up board game Outrage factor public policy,True,1000
+5ab701395542991d3222373a,Sarcobatus Flat Amargosa River,False,3,6,False,False,Sarcobatus Flat Amargosa River,False,1000
+5ae5305b5542990ba0bbb1f5,WWE 2K18,False,3,6,True,True,WWE 2K18,True,1000
+5ae0b60655429945ae959437,Borough of Cumbria,False,3,6,False,True,Borough of Cumbria,True,1000
+5a8fc0065542997ba9cb3318,Me and You and Everyone We Know was,False,3,6,True,True,Me and You and Everyone We Know was,True,1000
+5ac036b95542992a796deccd,Dungeons Dragons,False,3,6,False,False,Dungeons Dragons,False,1000
+5ac1a2f755429964131be258,Stormzy,False,3,6,False,True,Stormzy,True,1000
+5ac41379554299204fd21ef1,Czes aw Mi osz and Nathalie Sarraute nationality,False,3,6,False,False,Czes aw Mi osz and Nathalie Sarraute nationality,False,1000
+5ac2ba4855429921a00ab048,Magnus Carlsen,False,3,6,False,True,Magnus Carlsen,True,1000
+5a7119f75542994082a3e58e,Terry Riley composer of Persian Surgery Dervishes born,False,3,6,False,True,Terry Riley composer of Persian Surgery Dervishes born,True,1000
+5ac55c135542993e66e82345,Bergen,False,3,6,False,True,Bergen,True,1000
+5abc40835542993a06baf8ba,Entropy,False,3,6,False,True,Entropy,True,2000
+5a883afc5542994846c1ce48,Styx,False,3,6,False,True,Styx,True,2000
+5ae0b68e55429906c02daafb,Floyd Mutrux and Colin Escott,False,3,6,True,True,Floyd Mutrux and Colin Escott,True,2000
+5a7dacff5542991319bc93e0,Pietro Colonna Galatino is sometimes referred to as,False,3,6,False,False,Pietro Colonna Galatino is sometimes referred to as,False,2000
+5adf6f075542993344016c91,High Rollers Casino,False,3,6,False,True,High Rollers Casino,True,2000
+5a7be1ab5542997c3ec972a9,Charles Hoy Fort's work inspired the term Fortean,False,3,6,True,True,Charles Hoy Fort's work inspired the term Fortean,True,2000
+5a8753d95542994846c1cd63,John Updike vs Tom Clancy How many bestselling,False,3,6,True,True,John Updike vs Tom Clancy How many bestselling,True,2000
+5a794f8155429970f5fffe95,Martin Degville,False,3,6,False,True,Martin Degville,True,2000
+5ab53bee554299637185c526,Christopher Hitchens was made a journalist,False,3,6,False,True,Christopher Hitchens was made a journalist,True,2000
+5ac1a5b45542991316484b8b,Are both Odds and Supergrass alternative rock bands,True,3,6,True,True,Are both Odds and Supergrass alternative rock bands,True,2000
+5a79edfe5542990198eaf006,Jeremih,False,3,6,False,False,Jeremih,False,2000
+5a72a3c45542994cef4bc3ac,Harriet Tubman,False,3,6,False,True,Harriet Tubman,True,2000
+5abfd3d65542994516f4550b,Are Don Giovanni and Cardillac operas,False,3,6,True,True,Are Don Giovanni and Cardillac operas,True,2000
+5ae39fb85542990afbd1e197,Changle District East China Sea,False,3,6,True,True,Changle District East China Sea,True,2000
+5a7e1a2955429965cec5ea5d,Ninja Tune,False,3,6,False,True,Ninja Tune,True,2000
+5ab7bf3f5542991d322237a8,A S Roma,False,3,6,False,True,A S Roma,True,2000
+5a837121554299123d8c2128,Kirat Chuli,False,3,6,False,True,Kirat Chuli,True,2000
+5ae616ce5542992663a4f259,The Guard Brothers,False,3,6,False,True,The Guard Brothers,True,2000
+5ae375955542990afbd1e15d,Two Episodes of Mash,False,3,6,True,True,Two Episodes of Mash,True,2000
+5abcff225542993a06baf9ea,Tyronn Lue,False,3,6,False,True,Tyronn Lue,True,2000
+5a74f5155542993748c89750,Royal Oak Mines operated the Kemess Mine from,False,3,6,True,True,Royal Oak Mines operated the Kemess Mine from,True,2000
+5ab5c31b554299488d4d9a19,Aroma scope in Spy Kids 4 is reminiscent,False,3,6,True,True,Aroma scope in Spy Kids 4 is reminiscent,True,2000
+5ab7f3285542992aa3b8c88f,Toussaint Louverture,False,3,6,False,True,Toussaint Louverture,True,2000
+5a7f53ff5542992097ad2f17,Arlequin,False,3,6,True,True,Arlequin,True,2000
+5a7b88165542997c3ec971fe,Ned Flanders,False,3,6,False,False,Ned Flanders,False,2000
+5a7b3ec95542995eb53be8d3,U S Department of Labor,False,3,6,True,True,U S Department of Labor,True,2000
+5ae4843455429970de88d997,Southport,False,3,6,False,False,Southport,False,2000
+5a73d951554299623ed4ac77,What does a holdout allow cheats to receive,False,3,6,True,True,What does a holdout allow cheats to receive,True,2000
+5adce22c5542990d50227d51,Manchester City FC,False,3,6,True,True,Manchester City FC,True,2000
+5ab412da5542996a3a969f15,Scorpiones,False,3,6,True,True,Scorpiones,True,2000
+5a762cf0554299109176e6a4,Bertalan Farkas or Hans Schlegel,False,3,6,True,True,Bertalan Farkas or Hans Schlegel,True,2000
+5a7ddd565542997cc2c474b2,Harriet Patience Dame along with Florence Nightingale in,False,3,6,False,True,Harriet Patience Dame along with Florence Nightingale in,True,2000
+5a7b4073554299042af8f733,Process Joel Embiid NBA draft 77th season,False,3,6,False,True,Process Joel Embiid NBA draft 77th season,True,2000
+5a873b0d5542994775f607ad,St Paul's School built in 1883 at Garden,False,3,6,False,True,St Paul's School built in 1883 at Garden,True,2000
+5a778cae55429949eeb29eeb,Robbie Gould or Chris Gould,False,3,6,True,True,Robbie Gould or Chris Gould,True,2000
+5a7c00a55542996dd594b87e,San Jose Secondary Educational Center located on the,False,3,6,False,False,San Jose Secondary Educational Center located on the,False,2000
+5a8f68795542992414482ab5,EXO member Xiumin stars in The Underdog,False,3,6,False,False,EXO member Xiumin stars in The Underdog,False,2000
+5a8b6f9a5542995d1e6f138f,Martin Boonzaayer,False,3,6,False,False,Martin Boonzaayer,False,2000
+5add98ef5542997545bbbd82,Willis Sears Tower,False,3,6,False,True,Willis Sears Tower,True,2000
+5a7a5cc955429941d65f25d6,Sharyn McCrumb,False,3,6,False,True,Sharyn McCrumb,True,2000
+5adc9d145542994d58a2f67d,Father Coughlin started the Social Justice antisemitic American,False,3,6,False,False,Father Coughlin started the Social Justice antisemitic American,False,2000
+5a8af05d55429950cd6afc1a,Manchester United,False,3,6,False,True,Manchester United,True,2000
+5ae8164d5542994a481bbeb6,Into the Badlands,False,3,6,False,True,Into the Badlands,True,2000
+5a8fdb955542990a98493572,Social Affairs Unit,False,3,6,False,False,Social Affairs Unit,False,2000
+5abc6c2655429959677d6aac,Naval Air Station Cecil Field Florida,False,3,6,False,True,Naval Air Station Cecil Field Florida,True,2000
+5a81a4615542995ce29dcc1e,Hippopotamus,False,3,6,True,True,Hippopotamus,True,2000
+5a827ce155429940e5e1a8d7,Kevin Ullyett or Billie Jean King,False,3,6,True,True,Kevin Ullyett or Billie Jean King,True,2000
+5a81f49c5542995ce29dcc9a,Sheldon Glashow,False,3,6,False,False,Sheldon Glashow,False,2000
+5a82bdd655429940e5e1a92a,The URL with Phred Show ended in 2002,False,3,6,True,True,The URL with Phred Show ended in 2002,True,2000
+5a8457835542990548d0b28a,Dave Filoni Genndy Tartakovsky,False,3,6,False,False,Dave Filoni Genndy Tartakovsky,False,2000
+5ae00a27554299025d62a3bb,AVIC Chengdu Aircraft Industry Group,False,3,6,False,False,AVIC Chengdu Aircraft Industry Group,False,2000
+5ae4aba25542995ad6573e12,Wi niowiec family connection,False,3,6,True,True,Wi niowiec family connection,True,2000
+5ade99ad554299728e26c75d,1876 Rita Sangalli Paris Opera Ballet premieres Sylvia,False,3,6,True,True,1876 Rita Sangalli Paris Opera Ballet premieres Sylvia,True,2000
+5ab3c470554299233954ffa1,South Melbourne Football Club vs Carlton Football Club,False,3,6,False,False,South Melbourne Football Club vs Carlton Football Club,False,2000
+5abca1a55542993a06baf937,Tivoli Gardens opened on 15 August 1843,False,3,6,True,True,Tivoli Gardens opened on 15 August 1843,True,2000
+5ab56db7554299494045efc6,Alfred Maine is in York County,False,3,6,True,True,Alfred Maine is in York County,True,2000
+5a905f2a55429933b8a204fb,Kathy Jordan Sergi Bruguera,False,3,6,True,True,Kathy Jordan Sergi Bruguera,True,2000
+5ab9379a554299753720f79d,University of New South Wales,False,3,6,True,True,University of New South Wales,True,2000
+5adc861c5542994d58a2f62c,LATAM Chile,False,3,6,True,True,LATAM Chile,True,2000
+5ae5e62455429929b0807a07,Verdi Italian,False,3,6,False,True,Verdi Italian,True,2000
+5ae64b1d55429929b0807b24,Idaho National Laboratory,False,3,6,True,True,Idaho National Laboratory,True,2000
+5a71299e5542994082a3e5fe,Drisheen is a blood pudding made in Ireland,False,3,6,False,True,Drisheen is a blood pudding made in Ireland,True,2000
+5aba7bb4554299232ef4a2ee,Normandy landings,False,3,6,False,True,Normandy landings,True,2000
+5a71446b5542994082a3e72a,Adoption 2002 Initiative,False,3,6,True,True,Adoption 2002 Initiative,True,2000
+5a78fe8155429970f5fffe11,Steve Hogarth or Donnie Munro,False,3,6,True,True,Steve Hogarth or Donnie Munro,True,2000
+5adddb415542992200553b61,Leap The Dips is made of wood Jack,False,3,6,False,True,Leap The Dips is made of wood Jack,True,2000
+5a7545605542993748c89807,Samuel Beckett,False,3,6,True,True,Samuel Beckett,True,2000
+5a90bdea55429916514e754b,Tim McIntire starred in Sacred Ground,False,3,6,False,False,Tim McIntire starred in Sacred Ground,False,2000
+5abde4ed5542991f66106097,Sophie Monk,False,3,6,False,True,Sophie Monk,True,2000
+5a7b4fee554299042af8f748,Johnny Tremain Magic Kingdom,False,3,6,False,False,Johnny Tremain Magic Kingdom,False,2000
+5ab527205542996a3a96a03d,Iron Wine,False,3,6,True,True,Iron Wine,True,2000
+5adf5cd25542992d7e9f9320,Cebu City,False,3,6,False,False,Cebu City,False,2000
+5a77d5e655429967ab1052cc,Club,False,3,6,True,True,Club,True,2000
+5a7bb16f554299294a54aa9f,Lakshmibai,False,3,6,True,True,Lakshmibai,True,2000
+5abebb8f5542994516f4540a,Marianne Faithfull,False,3,6,False,True,Marianne Faithfull,True,2000
+5adfa451554299025d62a319,United States v Cruikshank,False,3,6,False,True,United States v Cruikshank,True,2000
+5ab34a76554299233954ff3f,Dr Robert Parkes,False,3,6,False,False,Dr Robert Parkes,False,2000
+5ae178a155429901ffe4ae92,Dream High 2011,False,3,6,False,False,Dream High 2011,False,2000
+5a823f61554299676cceb234,Ken Kwapis and John Woo both working on,False,3,6,False,False,Ken Kwapis and John Woo both working on,False,2000
+5abefa5b5542997ec76fd3a3,Kendal named after a lake linked by rail,False,3,6,False,False,Kendal named after a lake linked by rail,False,2000
+5abe80a855429976d4830b43,Asiana Airlines,False,3,6,False,True,Asiana Airlines,True,2000
+5a7698c2554299373536010d,Car and Driver,False,3,6,False,True,Car and Driver,True,2000
+5abd85375542993062266cba,Dreikaiserbund,False,3,6,True,True,Dreikaiserbund,True,2000
+5a8de7c65542995085b37353,Vauxhall,False,3,6,False,False,Vauxhall,False,2000
+5a734f4455429901807dafba,Edith Cavell,False,3,6,True,True,Edith Cavell,True,2000
+5a7647505542992d0ec06089,Deftones Chino Moreno Kim Wilson,False,3,6,True,True,Deftones Chino Moreno Kim Wilson,True,2000
+5a8f9c3f554299458435d69a,Glen Campbell hosted a variety show from 1969,False,3,6,False,True,Glen Campbell hosted a variety show from 1969,True,2000
+5ae0aefe554299603e418437,Air Go Airlines,False,3,6,False,False,Air Go Airlines,False,2000
+5ab93841554299131ca422cb,Mitchells Bustlers manages pubs bars and restaurants in,False,3,6,True,True,Mitchells Bustlers manages pubs bars and restaurants in,True,2000
+5a749af055429979e28829b7,Something Wicked This Way Comes,False,3,6,False,True,Something Wicked This Way Comes,True,2000
+5ab587ad5542992aa134a34b,Neil Gaiman,False,3,6,False,False,Neil Gaiman,False,2000
+5a8d9e0f554299441c6ba015,Gutthi on Comedy nights with Kapil Show also,False,3,6,False,False,Gutthi on Comedy nights with Kapil Show also,False,2000
+5ae0039555429942ec259be1,MetroSource,False,3,6,True,True,MetroSource,True,2000
+5ae4758b5542995dadf24342,Jos Echegaray or Graham Swift,False,3,6,True,True,Jos Echegaray or Graham Swift,True,2000
+5a7280105542994cef4bc2e4,Jumpship developed Somerville a puzzle platform video game,False,3,6,False,True,Jumpship developed Somerville a puzzle platform video game,True,2000
+5a8b922e55429949d91db5e6,Orkworld and John Wick both are fantasy role,False,3,6,True,True,Orkworld and John Wick both are fantasy role,True,2000

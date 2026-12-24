@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "run_tag": "step12_qseed2",
+    "smoke": false,
+    "cfg": {
+      "smoke": false,
+      "train_seed": 2,
+      "data_seed": 1,
+      "n_train_q": 2000,
+      "prompts": 8,
+      "G": 8,
+      "lr": 3e-05,
+      "kl_beta": 0.04,
+      "lora": [
+        16,
+        32
+      ]
+    },
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "blocks": [
+      1000,
+      2000
+    ],
+    "n_eval_per_block": 1000,
+    "n_valid_per_block": 96,
+    "n_train_states": 1358,
+    "seed0_query_match": 1.0,
+    "seed0_coverage_match": 1.0,
+    "checks": {
+      "training ran all steps": true,
+      "no NaN in log": true,
+      "groups carry signal (>=40% live)": true,
+      "queries not empty": true,
+      "seed-0 agent reproduces Step 8 queries (>=95%)": true,
+      "seed-0 agent reproduces Step 8 coverage (>=95%)": true,
+      "both readers read every item": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true
+    }
+  },
+  "train": {
+    "reward_first": 0.1704,
+    "reward_last": 0.4741,
+    "gain_first": 0.1784,
+    "gain_last": 0.4769,
+    "live_group_rate": 0.6244,
+    "zero_signal_steps": 1,
+    "kl_last": 0.34087,
+    "sec_per_step": 41.3
+  },
+  "e1_checkpoints": [
+    {
+      "step": 0,
+      "adapter": "untrained",
+      "covered_pct": 23.91,
+      "gain": 0.2536
+    },
+    {
+      "step": "seed0",
+      "adapter": "query0",
+      "covered_pct": 53.62,
+      "gain": 0.5652
+    },
+    {
+      "step": 50,
+      "adapter": "qnew",
+      "covered_pct": 27.54,
+      "gain": 0.2899
+    },
+    {
+      "step": 100,
+      "adapter": "qnew",
+      "covered_pct": 36.23,
+      "gain": 0.3877
+    },
+    {
+      "step": 150,
+      "adapter": "qnew",
+      "covered_pct": 47.83,
+      "gain": 0.5109
+    },
+    {
+      "step": 200,
+      "adapter": "qnew",
+      "covered_pct": 50.72,
+      "gain": 0.529
+    }
+  ],
+  "fresh": {
+    "coverage_t0": 37.05,
+    "coverage_t1": 68.55,
+    "dup_pct": 2.7,
+    "F1_t1_shown": {
+      "1.5B_grpo": 55.5,
+      "1.5B_untrained": 44.71
+    }
+  }
+}

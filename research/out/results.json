@@ -1,5 +1,5 @@
 {
- "commit": "1569f9a",
+ "commit": "2d4d6c0",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -3228,6 +3228,213 @@
    }
   },
   "chosen_lr": 0.0001
+ },
+ "A5": {
+  "per_seed": {
+   "0": {
+    "n": 2000,
+    "coverage_gain": {
+     "mean": 18.0,
+     "ci95": [
+      15.9,
+      20.05
+     ]
+    },
+    "f1_gain_base_reader": {
+     "mean": 4.79,
+     "ci95": [
+      3.29,
+      6.28
+     ]
+    },
+    "f1_gain_grpo_reader": {
+     "mean": 6.64,
+     "ci95": [
+      4.91,
+      8.29
+     ]
+    },
+    "coverage_t1": 69.1,
+    "clears_bars": true
+   },
+   "1": {
+    "n": 2000,
+    "coverage_gain": {
+     "mean": 15.9,
+     "ci95": [
+      13.95,
+      17.9
+     ]
+    },
+    "f1_gain_base_reader": {
+     "mean": 6.31,
+     "ci95": [
+      4.85,
+      7.78
+     ]
+    },
+    "f1_gain_grpo_reader": {
+     "mean": 7.78,
+     "ci95": [
+      6.18,
+      9.39
+     ]
+    },
+    "coverage_t1": 67.0,
+    "clears_bars": true
+   },
+   "2": {
+    "n": 2000,
+    "coverage_gain": {
+     "mean": 17.45,
+     "ci95": [
+      15.45,
+      19.45
+     ]
+    },
+    "f1_gain_base_reader": {
+     "mean": 5.91,
+     "ci95": [
+      4.49,
+      7.34
+     ]
+    },
+    "f1_gain_grpo_reader": {
+     "mean": 7.88,
+     "ci95": [
+      6.24,
+      9.53
+     ]
+    },
+    "coverage_t1": 68.55,
+    "clears_bars": true
+   }
+  },
+  "seeds_present": [
+   0,
+   1,
+   2
+  ],
+  "complete": true,
+  "verdict": "stable: all 3 seeds clear +5 coverage and +2 F1 (fixed base reader)",
+  "across_seeds": {
+   "coverage_gain_mean": 17.12,
+   "coverage_gain_sd": 1.09,
+   "f1_gain_mean": 5.67,
+   "f1_gain_sd": 0.79
+  },
+  "training": {
+   "1": {
+    "live_group_rate": 0.6162,
+    "zero_signal_steps": 0,
+    "kl_last": 0.32529,
+    "e1_checkpoints": [
+     {
+      "step": 0,
+      "adapter": "untrained",
+      "covered_pct": 23.91,
+      "gain": 0.2536
+     },
+     {
+      "step": "seed0",
+      "adapter": "query0",
+      "covered_pct": 53.62,
+      "gain": 0.5652
+     },
+     {
+      "step": 50,
+      "adapter": "qnew",
+      "covered_pct": 26.81,
+      "gain": 0.2826
+     },
+     {
+      "step": 100,
+      "adapter": "qnew",
+      "covered_pct": 34.78,
+      "gain": 0.3696
+     },
+     {
+      "step": 150,
+      "adapter": "qnew",
+      "covered_pct": 49.28,
+      "gain": 0.5145
+     },
+     {
+      "step": 200,
+      "adapter": "qnew",
+      "covered_pct": 54.35,
+      "gain": 0.5725
+     }
+    ],
+    "seed0_query_match": 1.0,
+    "checks": {
+     "training ran all steps": true,
+     "no NaN in log": true,
+     "groups carry signal (>=40% live)": true,
+     "queries not empty": true,
+     "seed-0 agent reproduces Step 8 queries (>=95%)": true,
+     "seed-0 agent reproduces Step 8 coverage (>=95%)": true,
+     "both readers read every item": true,
+     "no empty answers (<5%)": true,
+     "no prompt truncated (<32k tokens)": true
+    }
+   },
+   "2": {
+    "live_group_rate": 0.6244,
+    "zero_signal_steps": 1,
+    "kl_last": 0.34087,
+    "e1_checkpoints": [
+     {
+      "step": 0,
+      "adapter": "untrained",
+      "covered_pct": 23.91,
+      "gain": 0.2536
+     },
+     {
+      "step": "seed0",
+      "adapter": "query0",
+      "covered_pct": 53.62,
+      "gain": 0.5652
+     },
+     {
+      "step": 50,
+      "adapter": "qnew",
+      "covered_pct": 27.54,
+      "gain": 0.2899
+     },
+     {
+      "step": 100,
+      "adapter": "qnew",
+      "covered_pct": 36.23,
+      "gain": 0.3877
+     },
+     {
+      "step": 150,
+      "adapter": "qnew",
+      "covered_pct": 47.83,
+      "gain": 0.5109
+     },
+     {
+      "step": 200,
+      "adapter": "qnew",
+      "covered_pct": 50.72,
+      "gain": 0.529
+     }
+    ],
+    "seed0_query_match": 1.0,
+    "checks": {
+     "training ran all steps": true,
+     "no NaN in log": true,
+     "groups carry signal (>=40% live)": true,
+     "queries not empty": true,
+     "seed-0 agent reproduces Step 8 queries (>=95%)": true,
+     "seed-0 agent reproduces Step 8 coverage (>=95%)": true,
+     "both readers read every item": true,
+     "no empty answers (<5%)": true,
+     "no prompt truncated (<32k tokens)": true
+    }
+   }
+  }
  },
  "NEW": {
   "P1": {

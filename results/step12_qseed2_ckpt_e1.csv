@@ -1,0 +1,7 @@
+step,adapter,covered_pct,gain
+0,untrained,23.91,0.2536
+seed0,query0,53.62,0.5652
+50,qnew,27.54,0.2899
+100,qnew,36.23,0.3877
+150,qnew,47.83,0.5109
+200,qnew,50.72,0.529
