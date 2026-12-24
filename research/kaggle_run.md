@@ -53,3 +53,12 @@ steps per learning rate, 12 questions, ~20 min), then `SMOKE = False`: three LoR
 pools at t1 and t3 (2 blocks, about 2.5-3.5 h on one T4 in all). Copy `step11_sft_eval.csv`,
 `step11_sft_train_log.csv` and `step11_sft_summary.json` into `results/` and `step11_sft_adapter/` into
 `adapters/step11_sft/`, then run `python -m research.mapslab.run` (section A4).
+
+## Step 12 (query-agent seed replication, workshop plan step 5)
+
+`kaggle/step12_qseed_kaggle.py`, one kernel per training seed, which can run side by side:
+`USER/marl-maps-step12-qseed1` and `USER/marl-maps-step12-qseed2`. In each temp copy set the line
+`TRAIN_SEED = int(os.environ.get("STEP12_SEED", "1"))` to the seed (1 or 2). Smoke first (4 GRPO steps,
+16 questions), then `SMOKE = False` (200 GRPO steps, about 2 h, then the fresh questions at t1, about 1 h).
+Copy `step12_qseed{S}_{eval,traj,valid,train_log,ckpt_e1}.csv` and `_summary.json` into `results/` and
+`step12_qseed{S}_adapter/` into `adapters/step12_qseed{S}/`, then run `python -m research.mapslab.run` (section A5).

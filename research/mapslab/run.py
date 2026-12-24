@@ -11,7 +11,7 @@ import os
 import subprocess
 import warnings
 
-from . import audit, data, phases, registry, replay, sft, step8, terse
+from . import audit, data, phases, qseed, registry, replay, sft, step8, terse
 
 OUT = os.path.join(data.ROOT, "research", "out")
 
@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 A5 NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "A5", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -80,6 +80,11 @@ def main(argv=None):
         rs, m = sft.analyse()
         if rs is not None:
             res["A4"] = rs
+            md += m
+    if "A5" in want:
+        rq, m = qseed.analyse()
+        if rq is not None:
+            res["A5"] = rq
             md += m
     if "NEW" in want:
         res["NEW"], m = registry.run_all()

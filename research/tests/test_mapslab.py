@@ -206,3 +206,23 @@ def test_sft_contrasts_and_verdicts():
     assert sft.verdict({"grpo_minus_sft": {"ci95": [1, 5], "ci90": [1.5, 4.5]},
                         "grpo_minus_terse": {"ci95": [2, 6]}}).startswith("GRPO-specific")
     assert sft.verdict({"grpo_minus_sft": {"ci95": [-6, -1], "ci90": [-5.5, -1.5]}}) == "SFT beats GRPO"
+
+
+def test_qseed_bars_and_verdicts():
+    from research.mapslab import qseed
+    rng = np.random.default_rng(3)
+    ids = [(b, f"q{b}_{i}") for b in (1000, 2000) for i in range(400)]
+    def traj(src, p):
+        return pd.DataFrame([{"block": b, "id": i, "set": src, "t": 1, "gold_covered": bool(rng.random() < p)} for b, i in ids])
+    def ev(src, add):
+        return pd.DataFrame([{"block": b, "id": i, "set": src, "t": 1, "view": "shown", "reader": r,
+                              "f1": float(np.clip(rng.uniform(0, .8) + add, 0, 1))} for b, i in ids for r in (qseed.U, qseed.G)])
+    s8t = pd.concat([traj("pools_base", .5), traj("pools_grpo", .7)])
+    s8e = pd.concat([ev("pools_base", 0), ev("pools_grpo", .08)])
+    new = {1: (traj("pools_seed1", .7), ev("pools_seed1", .08)), 2: (traj("pools_seed2", .52), ev("pools_seed2", 0))}
+    r, md = qseed.analyse(s8t, s8e, new)
+    assert r["complete"] and r["per_seed"][0]["clears_bars"] and not r["per_seed"][2]["clears_bars"]
+    assert r["verdict"].startswith("stability claim defeated")
+    assert qseed.verdict({0: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 1}},
+                          1: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 0}},
+                          2: {"coverage_gain": {"mean": 9}, "f1_gain_base_reader": {"mean": 5}}}).startswith("fixed-reader F1")
