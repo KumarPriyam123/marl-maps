@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "run_tag": "step13_grpo_lr",
+    "smoke": false,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "n_steps": 250,
+    "prompts_per_step": 8,
+    "G": 4,
+    "kl_beta": 0.02,
+    "lora": [
+      16,
+      32
+    ],
+    "lrs": [
+      1e-05,
+      3e-05,
+      0.0001
+    ],
+    "original_lr_reused": 3e-05,
+    "chosen_lr": 3e-05,
+    "new_run_wins": false,
+    "n_train_q": 4000,
+    "n_e1": 300,
+    "blocks": [],
+    "read_ts": [
+      1,
+      3
+    ],
+    "rebuild_match": null,
+    "checks": {
+      "GRPO trained every step at each new LR": true,
+      "no NaN in training log": true,
+      "original adapter reproduces its Step 11 E1 (67.93 \u00b10.5)": true
+    }
+  },
+  "E1": {
+    "untrained": {
+      "F1": 54.9,
+      "EM": 45.0,
+      "words": 3.46
+    },
+    "grpo": {
+      "1e-05": {
+        "F1": 62.55,
+        "EM": 54.67,
+        "words": 2.22
+      },
+      "3e-05": {
+        "F1": 67.93,
+        "EM": 60.0,
+        "words": 2.11
+      },
+      "0.0001": {
+        "F1": 64.54,
+        "EM": 57.0,
+        "words": 2.26
+      }
+    },
+    "grpo_chosen_reloaded": null
+  },
+  "train": {
+    "1e-05": {
+      "reward_first25": 0.8004,
+      "reward_last25": 0.8709,
+      "live_group_rate": 0.269,
+      "kl_last25": 0.19941,
+      "sec_per_step": 24.09
+    },
+    "0.0001": {
+      "reward_first25": 0.8544,
+      "reward_last25": 0.9411,
+      "live_group_rate": 0.2025,
+      "kl_last25": 0.16517,
+      "sec_per_step": 21.0
+    }
+  },
+  "results": {}
+}
