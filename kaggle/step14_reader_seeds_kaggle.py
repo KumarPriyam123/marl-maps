@@ -508,7 +508,7 @@ checks = {
     "seeds differ from each other": done[SEEDS[0]]["E1"] != done[SEEDS[1]]["E1"] or SMOKE,
 }
 if METHOD == "sft":
-    checks["loss falls"] = all(TL[TL.seed == s].loss.tail(k).mean() < TL[TL.seed == s].loss.head(k).mean() for s in SEEDS)
+    checks["loss falls (full run only)"] = SMOKE or all(TL[TL.seed == s].loss.tail(k).mean() < TL[TL.seed == s].loss.head(k).mean() for s in SEEDS)
 checks = {a: bool(b) for a, b in checks.items()}
 summary["meta"]["checks"] = checks
 for a, ok in checks.items():
