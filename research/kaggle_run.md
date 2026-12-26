@@ -70,3 +70,16 @@ learning rate, 12 questions), then `SMOKE = False`: two new GRPO reader runs (1e
 `adapters/step6a`), about 3.5 h; if a new rate wins on E1, its reader re-reads the Step 8 pools (about 2.5 h).
 Copy `step13_grpo_lr_summary.json`, `_train_log.csv` and, if present, `_eval.csv` into `results/` and, if present,
 `step13_grpo_lr_adapter/` into `adapters/step13_grpo_lr/`; run `python -m research.mapslab.run` (A6, A7).
+
+## Steps 14-15 (reader seeds + confirmation, closeout step 3; pre-registered in `research/PREREG_closeout.md`)
+
+Step 14, `kaggle/step14_reader_seeds_kaggle.py`, two kernels side by side: `USER/marl-maps-step14-sft` and
+`USER/marl-maps-step14-grpo`; in each temp copy set `METHOD = "sft"` or `METHOD = "grpo"` on the METHOD line.
+Smoke first (3 steps per seed), then `SMOKE = False` (SFT about 1.5 h, GRPO about 3.5-4 h). Copy
+`step14_{method}_summary.json` and `_train_log.csv` into `results/` and each `step14_{method}_seed{S}_adapter/`
+into `adapters/step14_{method}_seed{S}/`, commit and push (Step 15 fetches the adapters from main).
+
+Step 15, `kaggle/step15_confirm_kaggle.py`, kernel `USER/marl-maps-step15-confirm`, only after Step 14 is on main.
+Smoke (12 questions of block 3000), then `SMOKE = False` (questions 3000-4999, about 5 h). Copy
+`step15_confirm_eval.csv`, `_traj.csv`, `_summary.json` into `results/`, run `python -m research.mapslab.run` (A8).
+Do not change `research/mapslab/confirm.py` after seeing the data; log deviations in the pre-registration.

@@ -11,7 +11,7 @@ import os
 import subprocess
 import warnings
 
-from . import audit, data, grpo_lr, phases, qseed, reconcile, registry, replay, sft, step8, terse
+from . import audit, confirm, data, grpo_lr, phases, qseed, reconcile, registry, replay, sft, step8, terse
 
 OUT = os.path.join(data.ROOT, "research", "out")
 
@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 A5 A6 A7 NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 A5 A6 A7 A8 NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -95,6 +95,11 @@ def main(argv=None):
         rg, m = grpo_lr.analyse()
         if rg is not None:
             res["A7"] = rg
+            md += m
+    if "A8" in want:
+        rf, m = confirm.analyse()
+        if rf is not None:
+            res["A8"] = rf
             md += m
     if "NEW" in want:
         res["NEW"], m = registry.run_all()

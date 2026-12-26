@@ -243,3 +243,22 @@ def test_grpo_lr_verdicts():
     summ["meta"] = {"chosen_lr": 1e-4, "new_run_wins": True}
     r, md = grpo_lr.analyse(summ, d[d.reader == grpo_lr.S], d[d.reader == grpo_lr.GT])
     assert r["verdict"] == "SFT lead persists against the tuned GRPO reader"
+
+
+def test_confirm_rules():
+    from research.mapslab import confirm
+    rng = np.random.default_rng(4)
+    rows = []
+    for b in (3000, 4000):
+        for i in range(400):
+            base, cov = rng.uniform(0, .7), bool(i % 3)
+            for t in (1, 3):
+                for r in [confirm.U] + confirm.SFT + confirm.GRPO:
+                    add = .0 if r == confirm.U else (.15 if "sft" in r else .12)
+                    add += (.03 if t == 3 and not cov else 0) - (.02 if t == 3 and cov and r != confirm.U else 0)
+                    rows.append({"block": b, "id": f"q{b}_{i}", "t": t, "view": "shown", "reader": r,
+                                 "f1": float(np.clip(base + add + rng.normal(0, .03), 0, 1)), "gold_covered": cov})
+    r, md = confirm.analyse(pd.DataFrame(rows))
+    assert r["C1"]["kept"] and r["C1"]["verdict"].endswith("KEPT")
+    assert r["C3_sft_covered_t3_minus_t1"]["verdict"] == "replicated loss"
+    assert confirm.c2_verdict({"ci95": [-.5, .5], "ci90": [-.4, .4], "by_block": {3000: .1, 4000: -.1}}) == "negligible change"
