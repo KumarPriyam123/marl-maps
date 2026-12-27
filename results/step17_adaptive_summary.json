@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "run_tag": "step17_adaptive",
+    "smoke": false,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapters": {
+      "query": "adapters/step6b/query",
+      "sft": "adapters/step11_sft"
+    },
+    "policy": {
+      "name": "legacy 3-feature stop policy (P3 'logreg, 3 features', 1.5B_grpo pipeline)",
+      "fit_on": "results/step6c_1.5B_grpo_train_steps.csv (questions 400-799, GRPO reader, untrained judge)",
+      "features": [
+        "t",
+        "conf_logit",
+        "n_new_last"
+      ],
+      "lambda": 0.05,
+      "theta": 0.8,
+      "mean": [
+        1.0,
+        -1.860404,
+        3.0
+      ],
+      "scale": [
+        0.816497,
+        1.120276,
+        1.0
+      ],
+      "coef": [
+        0.692967,
+        0.450596,
+        0.0
+      ],
+      "intercept": 1.988298,
+      "sklearn": "1.10.0",
+      "rule": "stop at the first t with sigmoid(((x-mean)/scale)@coef+intercept) >= theta; always stop at t=3",
+      "check_p3_test": {
+        "F1": 56.39,
+        "total_extra_searches": 151,
+        "n": 200
+      }
+    },
+    "blocks": [
+      3000,
+      4000
+    ],
+    "block_size": 1000,
+    "n_eval_per_block": 1000,
+    "n_live_per_block": 100,
+    "prereg": "research/PREREG_closeout_steps45.md",
+    "checks": {
+      "every question has 4 steps": true,
+      "judge parseable (>=90%)": true,
+      "judge confidence captured (>=80%)": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true,
+      "Step 15 queries reproduced (>=98% identical)": true,
+      "Step 15 SFT answers reproduced (>=98%, full run only)": true,
+      "live runs complete": true,
+      "live adaptive decisions match offline (>=90%)": true,
+      "questions 3000-4999 only": true
+    }
+  },
+  "F1_by_t": {
+    "0": 45.32,
+    "1": 57.1,
+    "2": 58.11,
+    "3": 58.61
+  },
+  "coverage_by_t": {
+    "0": 36.4,
+    "1": 71.1,
+    "2": 77.6,
+    "3": 81.4
+  },
+  "adaptive_offline": {
+    "F1": 55.61,
+    "EM": 42.4,
+    "mean_extra_searches": 0.71,
+    "stop_t_counts": {
+      "0": 678,
+      "1": 1225,
+      "2": 97
+    }
+  },
+  "judge_said_sufficient_pct": 7.07,
+  "live_mean_seconds": {
+    "adaptive": 1.541,
+    "fixed_t1": 1.241,
+    "fixed_t3": 4.676
+  },
+  "live_F1": {
+    "adaptive": 54.85,
+    "fixed_t1": 57.38,
+    "fixed_t3": 55.5
+  },
+  "live_adaptive_matches_offline_pct": 99.0,
+  "step15_reproduction": {
+    "n_traj_rows": 8000,
+    "query_identical_pct": 100.0,
+    "n_answers": 4000,
+    "sft_answer_identical_pct": 100.0
+  }
+}
