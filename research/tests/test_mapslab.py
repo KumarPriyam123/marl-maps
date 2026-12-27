@@ -262,3 +262,65 @@ def test_confirm_rules():
     assert r["C1"]["kept"] and r["C1"]["verdict"].endswith("KEPT")
     assert r["C3_sft_covered_t3_minus_t1"]["verdict"] == "replicated loss"
     assert confirm.c2_verdict({"ci95": [-.5, .5], "ci90": [-.4, .4], "by_block": {3000: .1, 4000: -.1}}) == "negligible change"
+
+
+def test_qcompat_rules():
+    from research.mapslab import qcompat as Q
+    rng = np.random.default_rng(5)
+    rows11, rows16, g = [], [], {}
+    gain = {"pools_base": 0.0, "pools_grpo": .06, "pools_seed1": .05, "pools_seed2": .07}
+    for b in (1000, 2000):
+        for i in range(300):
+            base = rng.uniform(0, .7)
+            for st, add in gain.items():
+                for t in (1, 3):
+                    r = {"block": b, "id": f"q{b}_{i}", "t": t, "view": "shown", "set": st, "reader": Q.SFT,
+                         "f1": float(np.clip(base + add + .01 * (t == 3) + rng.normal(0, .02), 0, 1)),
+                         "gold_covered": bool(i % 2)}
+                    (rows16 if st.startswith("pools_seed") else rows11).append(r)
+    new, s11 = pd.DataFrame(rows16), pd.DataFrame(rows11)
+    for k, st in ((0, "pools_grpo"), (1, "pools_seed1"), (2, "pools_seed2")):
+        x = Q._col(new if k else s11, st, Q.SFT, 1)
+        g[k] = x - 3.0
+    r, md = Q.analyse(new, s11, g)
+    assert r["verdict"] == "COMPATIBLE"
+    assert r["by_query_seed"][1]["Q1_query_gain_t1"]["mean"] > 3
+    g[2] = Q._col(new, "pools_seed2", Q.SFT, 1) + 3.0          # GRPO beats SFT clearly on seed 2 -> reversal
+    r, _ = Q.analyse(new, s11, g)
+    assert r["verdict"] == "REVERSAL"
+
+
+def _adaptive_data(seed=6, n=300):
+    from research.mapslab import adaptive as A
+    import json
+    from research.mapslab import data as D
+    pol = json.load(open(D.path(A.POLICY)))
+    rng = np.random.default_rng(seed)
+    rows, live = [], []
+    for b in (3000, 4000):
+        for i in range(n):
+            base, conf0 = rng.uniform(0, .8), rng.uniform(.01, .99)
+            for t in range(4):
+                rows.append({"block": b, "id": f"q{b}_{i}", "t": t, "conf": float(np.clip(conf0 + .1 * t, .01, .99)),
+                             "n_new_last": 3, "verdict": conf0 > .5, "f1": float(np.clip(base + .001 * t, 0, 1)),
+                             "em": float(base > .5), "query_tok": 0 if t == 0 else 600, "query_sec": 0 if t == 0 else .02,
+                             "retr_sec": .002, "read_tok": 900 + 200 * t, "read_sec": .03, "judge_tok": 800,
+                             "judge_sec": .01})
+            if i < 20:
+                for s, sec in (("fixed_t1", 1.0), ("fixed_t3", 2.2), ("adaptive", 1.1)):
+                    live.append({"block": b, "id": f"q{b}_{i}", "system": s, "seconds": sec + rng.normal(0, .05),
+                                 "f1": base, "t": 1, "llm_calls": 3, "tokens": 2000})
+    return pd.DataFrame(rows), pd.DataFrame(live), pol
+
+
+def test_adaptive_rules():
+    from research.mapslab import adaptive as A
+    steps, live, pol = _adaptive_data()
+    r, md = A.analyse(steps, live, pol)
+    s = r["systems"]
+    assert s["fixed t3"]["mean_extra_searches"] == 3 and s["fixed t1"]["mean_extra_searches"] == 1
+    assert s["matched random"]["mean_extra_searches"] == s["adaptive"]["mean_extra_searches"]
+    assert r["rules"]["D4 live latency lower than fixed t3"] and r["rules"]["D1 F1 deficit vs t3 <= 0.5"]
+    # F1 here does not depend on which question searches more, so matched random ties adaptive -> not adopted
+    assert not r["rules"]["D5 beats matched random (95% lo > 0)"] and not r["adopted"]
+    assert s["adaptive"]["mean_llm_calls"] > s["adaptive"]["mean_extra_searches"] + 1

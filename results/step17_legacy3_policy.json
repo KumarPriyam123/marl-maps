@@ -1,0 +1,34 @@
+{
+  "name": "legacy 3-feature stop policy (P3 'logreg, 3 features', 1.5B_grpo pipeline)",
+  "fit_on": "results/step6c_1.5B_grpo_train_steps.csv (questions 400-799, GRPO reader, untrained judge)",
+  "features": [
+    "t",
+    "conf_logit",
+    "n_new_last"
+  ],
+  "lambda": 0.05,
+  "theta": 0.8,
+  "mean": [
+    1.0,
+    -1.860404,
+    3.0
+  ],
+  "scale": [
+    0.816497,
+    1.120276,
+    1.0
+  ],
+  "coef": [
+    0.692967,
+    0.450596,
+    0.0
+  ],
+  "intercept": 1.988298,
+  "sklearn": "1.10.0",
+  "rule": "stop at the first t with sigmoid(((x-mean)/scale)@coef+intercept) >= theta; always stop at t=3",
+  "check_p3_test": {
+    "F1": 56.39,
+    "total_extra_searches": 151,
+    "n": 200
+  }
+}

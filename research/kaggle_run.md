@@ -83,3 +83,13 @@ Step 15, `kaggle/step15_confirm_kaggle.py`, kernel `USER/marl-maps-step15-confir
 Smoke (12 questions of block 3000), then `SMOKE = False` (questions 3000-4999, about 5 h). Copy
 `step15_confirm_eval.csv`, `_traj.csv`, `_summary.json` into `results/`, run `python -m research.mapslab.run` (A8).
 Do not change `research/mapslab/confirm.py` after seeing the data; log deviations in the pre-registration.
+
+## Steps 16-17 (query-reader compatibility + adaptive system, closeout steps 4-5; `research/PREREG_closeout_steps45.md`)
+
+Two independent kernels, side by side. Step 16, `kaggle/step16_qcompat_kaggle.py`, kernel `USER/marl-maps-step16-qcompat`:
+smoke (16 questions of block 1000), then `SMOKE = False` (query seeds 1 and 2 to t = 3 on questions 1000-2999, SFT
+reader at t1/t3, about 2.5-3 h). Step 17, `kaggle/step17_adaptive_kaggle.py`, kernel `USER/marl-maps-step17-adaptive`:
+smoke (16 questions of block 3000, 4 live), then `SMOKE = False` (questions 3000-4999 with judge and SFT reader at
+t = 0..3, plus 200 live-timed questions, about 2.5-3.5 h). Copy `step16_qcompat_{eval,traj}.csv` + `_summary.json` and
+`step17_adaptive_{steps,live,traj}.csv` + `_summary.json` into `results/`, run `python -m research.mapslab.run`
+(A9, A10). Do not change `qcompat.py`, `adaptive.py` or the frozen policy after seeing the data.
