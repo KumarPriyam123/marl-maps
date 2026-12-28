@@ -14,3 +14,12 @@ A and B must be different people and must not see each other's labels.
 
 When both are done, put the filled files back here under the same names and run
 `python -m research.mapslab.run` (section A3).
+
+# Stage 0a blind audit (2026-12-28 panel)
+
+`stage0a_audit_sheet.csv`: 200 answers to 100 questions from 3000-4999 (50 where the SFT and GRPO readers disagree
+at t1, 50 where the SFT reader changes its answer between t1 and t3), shuffled, without saying who wrote them.
+Fill `correct` with the same 1/0 rules as above. The `question` column is filled by
+`python scripts/fill_audit_questions.py` (needs Hugging Face access). Do not open `stage0a_audit_key.csv` before
+labelling is done. Panel rule: if fewer than 70% of the disagreements and flips are real factual errors, expand the
+audit before claiming any mechanism.

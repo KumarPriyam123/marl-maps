@@ -1,5 +1,5 @@
 {
- "commit": "a5e4e11",
+ "commit": "9142cda",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -4846,6 +4846,170 @@
   },
   "adopted": false,
   "verdict": "legacy policy RETIRED for the SFT pipeline; fixed t1 stays the cheaper setting"
+ },
+ "S0A": {
+  "answer_form": {
+   "t1": {
+    "1.5B_grpo_s0": {
+     "words": 2.2,
+     "F1": 55.28,
+     "EM": 43.4,
+     "F1_minus_EM": 11.88
+    },
+    "1.5B_grpo_s1": {
+     "words": 2.3,
+     "F1": 55.46,
+     "EM": 43.15,
+     "F1_minus_EM": 12.31
+    },
+    "1.5B_grpo_s2": {
+     "words": 2.31,
+     "F1": 55.37,
+     "EM": 42.75,
+     "F1_minus_EM": 12.62
+    },
+    "1.5B_sft_s0": {
+     "words": 2.25,
+     "F1": 57.1,
+     "EM": 44.1,
+     "F1_minus_EM": 13.0
+    },
+    "1.5B_sft_s1": {
+     "words": 2.19,
+     "F1": 57.52,
+     "EM": 44.4,
+     "F1_minus_EM": 13.12
+    },
+    "1.5B_sft_s2": {
+     "words": 1.99,
+     "F1": 56.87,
+     "EM": 44.5,
+     "F1_minus_EM": 12.37
+    },
+    "1.5B_untrained": {
+     "words": 4.03,
+     "F1": 44.08,
+     "EM": 30.7,
+     "F1_minus_EM": 13.38
+    },
+    "sft0_vs_grpo0": {
+     "n_questions": 2000,
+     "answers_differ_pct": 39.15,
+     "sft_better": 239,
+     "grpo_better": 178,
+     "same_f1": 366
+    }
+   },
+   "t3": {
+    "1.5B_grpo_s0": {
+     "words": 2.17,
+     "F1": 55.74,
+     "EM": 43.2,
+     "F1_minus_EM": 12.54
+    },
+    "1.5B_grpo_s1": {
+     "words": 2.25,
+     "F1": 55.63,
+     "EM": 42.8,
+     "F1_minus_EM": 12.83
+    },
+    "1.5B_grpo_s2": {
+     "words": 2.26,
+     "F1": 55.4,
+     "EM": 42.85,
+     "F1_minus_EM": 12.55
+    },
+    "1.5B_sft_s0": {
+     "words": 2.21,
+     "F1": 58.61,
+     "EM": 45.55,
+     "F1_minus_EM": 13.06
+    },
+    "1.5B_sft_s1": {
+     "words": 2.19,
+     "F1": 59.9,
+     "EM": 46.0,
+     "F1_minus_EM": 13.9
+    },
+    "1.5B_sft_s2": {
+     "words": 1.97,
+     "F1": 57.64,
+     "EM": 44.3,
+     "F1_minus_EM": 13.34
+    },
+    "1.5B_untrained": {
+     "words": 3.63,
+     "F1": 44.73,
+     "EM": 31.2,
+     "F1_minus_EM": 13.53
+    },
+    "sft0_vs_grpo0": {
+     "n_questions": 2000,
+     "answers_differ_pct": 38.6,
+     "sft_better": 253,
+     "grpo_better": 174,
+     "same_f1": 345
+    }
+   }
+  },
+  "sft_flips_t1_to_t3": {
+   "all": {
+    "n": 2000,
+    "f1_better": 168,
+    "f1_worse": 140,
+    "em_right_to_wrong": 86,
+    "em_wrong_to_right": 115,
+    "mean_change_f1": 1.51
+   },
+   "covered_at_t1": {
+    "n": 1422,
+    "f1_better": 62,
+    "f1_worse": 111,
+    "em_right_to_wrong": 71,
+    "em_wrong_to_right": 47,
+    "mean_change_f1": -2.36
+   },
+   "incomplete_at_t1": {
+    "n": 578,
+    "f1_better": 106,
+    "f1_worse": 29,
+    "em_right_to_wrong": 15,
+    "em_wrong_to_right": 68,
+    "mean_change_f1": 11.02
+   }
+  },
+  "oracle_frontier": {
+   "budget_mean_searches": 1.8,
+   "mean_searches": 1.135,
+   "F1_oracle_frontier": 64.35,
+   "F1_fixed_t1": 57.1,
+   "F1_fixed_t3": 58.61,
+   "F1_best_any_t_upper_bound": 66.75,
+   "frontier_minus_t3": {
+    "mean": 5.74,
+    "ci95": [
+     4.87,
+     6.67
+    ]
+   },
+   "stopping_dead": false
+  },
+  "reader_grpo_informative_groups": {
+   "grpo_s0_seed0": {
+    "steps": 250,
+    "informative_group_pct": 23.15
+   },
+   "grpo_s1_s2_seed1": {
+    "steps": 250,
+    "informative_group_pct": 23.3
+   },
+   "grpo_s1_s2_seed2": {
+    "steps": 250,
+    "informative_group_pct": 21.9
+   }
+  },
+  "not_possible_from_logs": "split of zero-variance groups into all-correct / all-wrong (needs a rollout re-run)",
+  "audit_sheet": "research/labels/stage0a_audit_sheet.csv (100 questions, 200 answers; key in stage0a_audit_key.csv)"
  },
  "NEW": {
   "P1": {
