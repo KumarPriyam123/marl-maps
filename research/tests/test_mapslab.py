@@ -352,3 +352,18 @@ def test_stage0b_rules():
     assert r["S0B"]["verdict"] == "REJECT hiding" and r["S0B"]["view_for_0f"] == "shown"
     r, _ = S.analyse(*_s0b_data(0.0))
     assert r["S0B"]["verdict"] == "NOT ADOPTED"
+
+
+def test_stage0f_rules():
+    from research.mapslab import stage0 as S
+    sh, hi = _s0b_data(.01)
+    def real(add, seed=9):
+        rng = np.random.default_rng(seed)
+        r = sh[sh.reader == S.SHOWN[0]].copy()
+        r["reader"] = S.REALPOOL[0]
+        r["f1"] = np.clip(r.f1 + add + rng.normal(0, .02, len(r)), 0, 1)
+        return r
+    r, md = S.analyse_f(sh, hi, real(.04))
+    assert r["S0F"]["control"] == "hidden" and r["S0F"]["verdict"].startswith("CONTRIBUTION")
+    r, _ = S.analyse_f(sh, hi, real(.0))
+    assert r["S0F"]["verdict"] == "NOT A CONTRIBUTION"

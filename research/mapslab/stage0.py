@@ -104,3 +104,58 @@ def analyse(shown=None, hidden=None):
           + f". Words at t3: shown {r['words_t3']['shown']:.2f}, hidden {r['words_t3']['hidden']:.2f}.",
           f"→ **{r['verdict']}**; 0f uses the {r['view_for_0f']} view.", ""]
     return out, md
+
+
+S19 = "step19_realpool_sft_eval.csv"
+REALPOOL = ["1.5B_sft_realpool_s0"]
+CONTRIB_BAR = 1.0
+
+
+def s0f(shown, hidden, real):
+    """real: Step 19 rows (view shown). Control = the better (by mean t3 F1) of the seed-avg shown and hidden readers."""
+    S1, S3 = _w(shown, SHOWN, 1).mean(1), _w(shown, SHOWN, 3).mean(1)
+    H3 = _w(hidden, HIDDEN, 3).mean(1)
+    readers = [r for r in REALPOOL if r in set(real.reader)]
+    R1, R3 = _w(real, readers, 1).mean(1), _w(real, readers, 3).mean(1)
+    idx = S3.index.intersection(H3.index).intersection(R3.index)
+    S1, S3, H3, R1, R3 = S1[idx], S3[idx], H3[idx], R1[idx], R3[idx]
+    ctrl_name, C3 = ("hidden", H3) if H3.mean() > S3.mean() else ("shown", S3)
+    cov = real[(real.t == 1) & (real.reader == readers[0])].set_index(KEY).gold_covered.reindex(idx).astype(bool)
+    out = {"n": int(len(idx)), "real_pool_seeds": readers, "control": ctrl_name,
+           "F1": {"real_t1": round(float(R1.mean()), 2), "real_t3": round(float(R3.mean()), 2),
+                  "shown_t1": round(float(S1.mean()), 2), "shown_t3": round(float(S3.mean()), 2),
+                  "hidden_t3": round(float(H3.mean()), 2)},
+           "F0_real_t3_minus_control_t3": _stat(R3 - C3),
+           "real_t1_minus_shown_t1": _stat(R1 - S1), "real_t3_minus_shown_t3": _stat(R3 - S3),
+           "real_t3_minus_t1": _stat(R3 - R1), "real_covered_t3_minus_t1": _stat((R3 - R1)[cov.values])}
+    f0 = out["F0_real_t3_minus_control_t3"]
+    if f0["mean"] >= CONTRIB_BAR and f0["ci95"][0] > 0:
+        out["verdict"] = "CONTRIBUTION" + ("" if len(readers) >= 3 else " (seed 0 only: run seeds 1, 2 before a claim)")
+    elif f0["ci95"][1] < CONTRIB_BAR:
+        out["verdict"] = "NOT A CONTRIBUTION"
+    else:
+        out["verdict"] = "UNRESOLVED"
+    return out
+
+
+def analyse_f(shown=None, hidden=None, real=None):
+    if shown is None:
+        if not all(data.exists(x) for x in (S15, S18, S19)):
+            return None, []
+        shown, hidden, real = _read(S15), _read(S18), _read(S19)
+    shown = shown[shown.view == "shown"] if "view" in shown else shown
+    hidden = hidden[hidden.view == "hidden"] if "view" in hidden else hidden
+    real = real[real.view == "shown"] if "view" in real else real
+    r = s0f(shown, hidden, real)
+    f = lambda x: f"{x['mean']:+.2f} [{x['ci95'][0]:+.2f}, {x['ci95'][1]:+.2f}] (n = {x['n']})"
+    F = r["F1"]
+    md = ["## S0F · Stage 0f: SFT reader trained on real query-agent pools (Step 19), questions 3000-4999", "",
+          f"Real-pool reader ({', '.join(x.replace('1.5B_', '') for x in r['real_pool_seeds'])}), queries shown, on Step 15's pools. "
+          f"Control = the better visibility reader of 0b at t3 ({r['control']}, seed-avg). Rules in research/PREREG_stage0.md. Exploratory.", "",
+          f"F1: real-pool t1 {F['real_t1']:.2f}, t3 {F['real_t3']:.2f}; shown SFT t1 {F['shown_t1']:.2f}, t3 {F['shown_t3']:.2f}; "
+          f"hidden SFT t3 {F['hidden_t3']:.2f}.",
+          f"**F0** real-pool t3 − control t3: {f(r['F0_real_t3_minus_control_t3'])} (bar ≥ +{CONTRIB_BAR}, lower bound > 0).",
+          f"Real-pool − shown: t1 {f(r['real_t1_minus_shown_t1'])}, t3 {f(r['real_t3_minus_shown_t3'])}. "
+          f"Real-pool t3 − t1: {f(r['real_t3_minus_t1'])}; covered at t1 {f(r['real_covered_t3_minus_t1'])}.",
+          f"→ **{r['verdict']}**.", ""]
+    return {"S0F": r}, md

@@ -103,3 +103,9 @@ about 2 h). Copy `step18_hidden_sft_{eval,traj}.csv`, `_train_log.csv`, `_summar
 `step18_hidden_sft_seed{S}_adapter/` into `adapters/step18_hidden_sft_seed{S}/`, run `python -m research.mapslab.run`
 (S0B). Do not change `research/mapslab/stage0.py` after seeing the data. If Kaggle's GPU quota is used up, run the
 same file on Colab (GPU runtime, split at the `# %% CELL` markers): outputs land in the working folder.
+
+0f, Step 19, `kaggle/step19_realpool_sft_kaggle.py`, kernel `USER/marl-maps-step19-realpool-sft`. Smoke (48 TRAIN
+questions, 3 steps, 12 questions of block 3000), then `SMOKE = False` (real pools for 4,000 TRAIN questions, seed 0
+SFT, Step 15 pools read shown at t1/t3; about 3-4 h). Copy `step19_realpool_sft_{eval,traj,train_traj}.csv`,
+`_train_log.csv`, `_summary.json` into `results/` and `step19_realpool_sft_seed0_adapter/` into
+`adapters/step19_realpool_sft_seed0/`, run `python -m research.mapslab.run` (S0F).

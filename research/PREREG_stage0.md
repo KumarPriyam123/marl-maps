@@ -91,7 +91,18 @@ Do the HotpotQA rankings travel?
 
 ## Amendments
 
-(none yet)
+**2026-12-29, 0f design (before any Step 19 data exists; 0b result S0B = NOT ADOPTED, so the view is shown).**
+Script `kaggle/step19_realpool_sft_kaggle.py`, analysis `research/mapslab/stage0.py` section S0F.
+- Training pools: the 4,000 TRAIN questions of Steps 6a/11 in 4 blocks of 1,000 (in Step 6a's shuffled order); each
+  block's corpus = the gold and distractor paragraphs of its questions; one trajectory per question from the original
+  query agent to t = 3 (Step 15 orchestration: top-3 unseen, duplicate guard 0.92 with one retry, greedy).
+- Training: Step 11 recipe (lr 1e-4, 250 steps x 8 prompts, LoRA r16/a32 q,k,v,o, Step 11's question batches); for
+  each sampled question the pool step t is drawn uniformly from {1, 2, 3}; queries shown; seed 0, fresh LoRA.
+- Read: Step 15's pools on 3000-4999 (>= 98% identical queries), shown, t1 and t3.
+- F0 = real-pool t3 − control t3, control = whichever of the seed-avg shown (Step 15) and hidden (Step 18) SFT readers
+  has the higher mean t3 F1 on these questions (hidden, 59.86 vs 58.72). Verdict: CONTRIBUTION if mean >= +1.0 and
+  95% lower bound > 0 (with seed 0 only, seeds 1 and 2 must run before any claim); NOT A CONTRIBUTION if 95% upper
+  bound < +1.0; otherwise UNRESOLVED. Descriptive: real − shown at t1 and t3, real t3 − t1 (all; covered at t1).
 
 ## Deviations
 
