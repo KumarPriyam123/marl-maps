@@ -93,3 +93,13 @@ smoke (16 questions of block 3000, 4 live), then `SMOKE = False` (questions 3000
 t = 0..3, plus 200 live-timed questions, about 2.5-3.5 h). Copy `step16_qcompat_{eval,traj}.csv` + `_summary.json` and
 `step17_adaptive_{steps,live,traj}.csv` + `_summary.json` into `results/`, run `python -m research.mapslab.run`
 (A9, A10). Do not change `qcompat.py`, `adaptive.py` or the frozen policy after seeing the data.
+
+## Stage 0 (`research/PREREG_stage0.md`)
+
+0b, Step 18, `kaggle/step18_hidden_sft_kaggle.py`, kernel `USER/marl-maps-step18-hidden-sft` (GPU T4, internet on).
+Smoke first (3 steps per seed, 12 questions of block 3000, about 20 min), then `SMOKE = False` (three SFT readers
+trained with query lines hidden, about 1.5-2 h, then Step 15's pools on questions 3000-4999 read hidden at t1/t3,
+about 2 h). Copy `step18_hidden_sft_{eval,traj}.csv`, `_train_log.csv`, `_summary.json` into `results/` and each
+`step18_hidden_sft_seed{S}_adapter/` into `adapters/step18_hidden_sft_seed{S}/`, run `python -m research.mapslab.run`
+(S0B). Do not change `research/mapslab/stage0.py` after seeing the data. If Kaggle's GPU quota is used up, run the
+same file on Colab (GPU runtime, split at the `# %% CELL` markers): outputs land in the working folder.

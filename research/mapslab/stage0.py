@@ -1,0 +1,106 @@
+"""Stage 0 GPU checks (research/PREREG_stage0.md).
+
+S0B: Step 18, SFT readers trained and read with query lines hidden vs Step 15's shown SFT readers, questions
+3000-4999 (seed-averaged over seeds 0-2). Verdict ADOPT / REJECT / NOT ADOPTED by the pre-registered rule.
+"""
+from __future__ import annotations
+
+import json
+
+import numpy as np
+import pandas as pd
+
+from . import data
+from .confirm import _boot, _ci, c2_verdict
+
+S15, S18 = "step15_confirm_eval.csv", "step18_hidden_sft_eval.csv"
+SHOWN = [f"1.5B_sft_s{k}" for k in (0, 1, 2)]
+HIDDEN = [f"1.5B_sft_hidden_s{k}" for k in (0, 1, 2)]
+KEY = ["block", "id"]
+LOSS_BAR = -0.5
+
+
+def _read(name):
+    d = pd.read_csv(data.path(name), keep_default_na=False, na_values=[""], dtype={"id": str})
+    d["gold_covered"] = d.gold_covered.astype(str).str.lower().eq("true")
+    return d
+
+
+def _w(d, readers, t, col="f1"):
+    x = d[(d.t == t) & d.reader.isin(readers)].pivot_table(index=KEY, columns="reader", values=col, aggfunc="first")
+    return x[readers].astype(float) * (100 if col in ("f1", "em") else 1)
+
+
+def _stat(x):
+    x = x.dropna()
+    blocks = x.index.get_level_values("block").values
+    bo = _boot(x.values, blocks)
+    return {"n": int(len(x)), "mean": round(float(x.mean()), 2), "ci95": _ci(bo), "ci90": _ci(bo, 5, 95),
+            "by_block": {int(b): round(float(x[blocks == b].mean()), 2) for b in np.unique(blocks)}}
+
+
+def s0b(shown, hidden):
+    """shown: Step 15 rows (view shown); hidden: Step 18 rows (view hidden). Same pools, same questions."""
+    S1, S3 = _w(shown, SHOWN, 1).mean(1), _w(shown, SHOWN, 3).mean(1)
+    H1, H3 = _w(hidden, HIDDEN, 1).mean(1), _w(hidden, HIDDEN, 3).mean(1)
+    idx = S1.index.intersection(H3.index)
+    S1, S3, H1, H3 = S1[idx], S3[idx], H1[idx], H3[idx]
+    cov = hidden[(hidden.t == 1) & (hidden.reader == HIDDEN[0])].set_index(KEY).gold_covered.reindex(idx).astype(bool)
+    cov15 = shown[(shown.t == 1) & (shown.reader == SHOWN[0])].set_index(KEY).gold_covered.reindex(idx).astype(bool)
+    out = {"n": int(len(idx)), "covered_at_t1_agree_with_step15_pct": round(100 * float((cov == cov15).mean()), 2),
+           "F1": {"shown_t1": round(float(S1.mean()), 2), "shown_t3": round(float(S3.mean()), 2),
+                  "hidden_t1": round(float(H1.mean()), 2), "hidden_t3": round(float(H3.mean()), 2)},
+           "B1_hidden_t3_minus_shown_t3": _stat(H3 - S3),
+           "B2_covered_hidden_t3_minus_shown_t1": _stat((H3 - S1)[cov.values]),
+           "B3_uncovered_hidden_t3_minus_shown_t3": _stat((H3 - S3)[~cov.values]),
+           "hidden_t1_minus_shown_t1": _stat(H1 - S1),
+           "hidden_t3_minus_t1": _stat(H3 - H1), "hidden_covered_t3_minus_t1": _stat((H3 - H1)[cov.values]),
+           "shown_covered_t3_minus_t1": _stat((S3 - S1)[cov.values])}
+    out["hidden_t3_minus_t1"]["verdict"] = c2_verdict(out["hidden_t3_minus_t1"])
+    h3, s3 = _w(hidden, HIDDEN, 3).loc[idx], _w(shown, SHOWN, 3).loc[idx]
+    out["by_seed_t3_hidden_minus_shown"] = {k: round(float((h3[h] - s3[s]).mean()), 2)
+                                            for k, (h, s) in enumerate(zip(HIDDEN, SHOWN))}
+    out["words_t3"] = {"shown": round(float(_w(shown, SHOWN, 3, "pred_words").loc[idx].mean(1).mean()), 2),
+                       "hidden": round(float(_w(hidden, HIDDEN, 3, "pred_words").loc[idx].mean(1).mean()), 2)}
+    b1, b2, b3 = (out[k] for k in ("B1_hidden_t3_minus_shown_t3", "B2_covered_hidden_t3_minus_shown_t1",
+                                    "B3_uncovered_hidden_t3_minus_shown_t3"))
+    if b1["ci95"][0] > 0 and b2["mean"] >= LOSS_BAR and b3["mean"] >= LOSS_BAR:
+        out["verdict"] = "ADOPT hiding"
+    elif b1["ci95"][1] < 0:
+        out["verdict"] = "REJECT hiding"
+    else:
+        out["verdict"] = "NOT ADOPTED"
+    out["view_for_0f"] = "hidden" if out["verdict"] == "ADOPT hiding" else "shown"
+    return out
+
+
+def analyse(shown=None, hidden=None):
+    if shown is None:
+        if not (data.exists(S15) and data.exists(S18)):
+            return None, []
+        shown, hidden = _read(S15), _read(S18)
+    shown = shown[shown.view == "shown"] if "view" in shown else shown
+    hidden = hidden[hidden.view == "hidden"] if "view" in hidden else hidden
+    r = s0b(shown, hidden)
+    out = {"S0B": r}
+    if data.exists("step18_hidden_sft_summary.json"):
+        with open(data.path("step18_hidden_sft_summary.json")) as f:
+            out["S0B"]["E1_hidden"] = json.load(f)["E1_hidden"]
+    f = lambda x: f"{x['mean']:+.2f} [{x['ci95'][0]:+.2f}, {x['ci95'][1]:+.2f}] (n = {x['n']})"
+    F = r["F1"]
+    md = ["## S0B · Stage 0b: SFT reader trained and read with query lines hidden (Step 18), questions 3000-4999", "",
+          "Seed-averaged SFT readers (seeds 0-2) on Step 15's pools. Shown = Step 15 readers (trained and read with "
+          "query lines); hidden = Step 18 readers (trained and read with passages only). Rules in research/PREREG_stage0.md. "
+          "Questions reused from the closeout confirmation: exploratory.", "",
+          "| | t1 | t3 |", "|---|---|---|",
+          f"| shown | {F['shown_t1']:.2f} | {F['shown_t3']:.2f} |", f"| hidden | {F['hidden_t1']:.2f} | {F['hidden_t3']:.2f} |", "",
+          f"**B1** hidden t3 − shown t3: {f(r['B1_hidden_t3_minus_shown_t3'])}.",
+          f"**B2** covered at t1, hidden t3 − shown t1: {f(r['B2_covered_hidden_t3_minus_shown_t1'])} (bar ≥ {LOSS_BAR}).",
+          f"**B3** not covered at t1, hidden t3 − shown t3: {f(r['B3_uncovered_hidden_t3_minus_shown_t3'])} (bar ≥ {LOSS_BAR}).",
+          f"Hidden t1 − shown t1: {f(r['hidden_t1_minus_shown_t1'])}. Hidden t3 − t1: {f(r['hidden_t3_minus_t1'])} → "
+          f"{r['hidden_t3_minus_t1']['verdict']}. Covered at t1, t3 − t1: hidden {f(r['hidden_covered_t3_minus_t1'])}, "
+          f"shown {f(r['shown_covered_t3_minus_t1'])}.",
+          "By seed, t3 hidden − shown: " + ", ".join(f"s{k} {v:+.2f}" for k, v in r["by_seed_t3_hidden_minus_shown"].items())
+          + f". Words at t3: shown {r['words_t3']['shown']:.2f}, hidden {r['words_t3']['hidden']:.2f}.",
+          f"→ **{r['verdict']}**; 0f uses the {r['view_for_0f']} view.", ""]
+    return out, md

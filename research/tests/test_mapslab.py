@@ -324,3 +324,31 @@ def test_adaptive_rules():
     # F1 here does not depend on which question searches more, so matched random ties adaptive -> not adopted
     assert not r["rules"]["D5 beats matched random (95% lo > 0)"] and not r["adopted"]
     assert s["adaptive"]["mean_llm_calls"] > s["adaptive"]["mean_extra_searches"] + 1
+
+
+def _s0b_data(h_add, seed=3, n=300):
+    from research.mapslab import stage0 as S
+    rng = np.random.default_rng(seed)
+    sh, hi = [], []
+    for b in (3000, 4000):
+        for i in range(n):
+            base, cov = rng.uniform(0, .7), bool(i % 2)
+            for t in (1, 3):
+                for k in range(3):
+                    common = {"block": b, "id": f"q{b}_{i}", "t": t, "gold_covered": cov, "pred_words": 2}
+                    s = base + (.03 if t == 3 and not cov else 0) + rng.normal(0, .02)
+                    sh.append({**common, "reader": S.SHOWN[k], "view": "shown", "f1": float(np.clip(s, 0, 1))})
+                    hi.append({**common, "reader": S.HIDDEN[k], "view": "hidden",
+                               "f1": float(np.clip(s + h_add + rng.normal(0, .02), 0, 1))})
+    return pd.DataFrame(sh), pd.DataFrame(hi)
+
+
+def test_stage0b_rules():
+    from research.mapslab import stage0 as S
+    r, md = S.analyse(*_s0b_data(.03))
+    assert r["S0B"]["verdict"] == "ADOPT hiding" and r["S0B"]["view_for_0f"] == "hidden"
+    assert r["S0B"]["covered_at_t1_agree_with_step15_pct"] == 100.0
+    r, _ = S.analyse(*_s0b_data(-.03))
+    assert r["S0B"]["verdict"] == "REJECT hiding" and r["S0B"]["view_for_0f"] == "shown"
+    r, _ = S.analyse(*_s0b_data(0.0))
+    assert r["S0B"]["verdict"] == "NOT ADOPTED"
