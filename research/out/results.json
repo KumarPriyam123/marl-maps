@@ -1,5 +1,5 @@
 {
- "commit": "d1e550c",
+ "commit": "5e2ca5d",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -5173,6 +5173,174 @@
     "EM": 62.67,
     "words": 2.03
    }
+  }
+ },
+ "S0E": {
+  "2wiki": {
+   "t1": {
+    "F1": {
+     "sft_on_grpo_pools": 45.11,
+     "grpo_on_grpo_pools": 41.21,
+     "sft_on_base_pools": 36.1,
+     "grpo_on_base_pools": 35.04
+    },
+    "grpo_minus_sft_reader": {
+     "n": 1000,
+     "mean": -3.9,
+     "ci95": [
+      -6.28,
+      -1.55
+     ],
+     "ci90": [
+      -5.9,
+      -1.96
+     ],
+     "by_block": {
+      "0": -7.17,
+      "500": -0.63
+     }
+    },
+    "query_gain_sft_reader": {
+     "n": 1000,
+     "mean": 9.01,
+     "ci95": [
+      6.55,
+      11.47
+     ],
+     "ci90": [
+      6.97,
+      11.09
+     ],
+     "by_block": {
+      "0": 7.24,
+      "500": 10.78
+     }
+    }
+   },
+   "t3": {
+    "F1": {
+     "sft_on_grpo_pools": 44.71,
+     "grpo_on_grpo_pools": 41.34,
+     "sft_on_base_pools": 39.03,
+     "grpo_on_base_pools": 37.18
+    },
+    "grpo_minus_sft_reader": {
+     "n": 1000,
+     "mean": -3.37,
+     "ci95": [
+      -5.75,
+      -1.06
+     ],
+     "ci90": [
+      -5.38,
+      -1.41
+     ],
+     "by_block": {
+      "0": -5.13,
+      "500": -1.61
+     }
+    },
+    "query_gain_sft_reader": {
+     "n": 1000,
+     "mean": 5.69,
+     "ci95": [
+      3.17,
+      8.14
+     ],
+     "ci90": [
+      3.6,
+      7.77
+     ],
+     "by_block": {
+      "0": 3.9,
+      "500": 7.47
+     }
+    }
+   },
+   "verdict": "HotpotQA rankings hold"
+  },
+  "musique": {
+   "t1": {
+    "F1": {
+     "sft_on_grpo_pools": 29.43,
+     "grpo_on_grpo_pools": 27.27,
+     "sft_on_base_pools": 25.01,
+     "grpo_on_base_pools": 24.45
+    },
+    "grpo_minus_sft_reader": {
+     "n": 1000,
+     "mean": -2.16,
+     "ci95": [
+      -4.03,
+      -0.3
+     ],
+     "ci90": [
+      -3.73,
+      -0.61
+     ],
+     "by_block": {
+      "0": -0.58,
+      "500": -3.73
+     }
+    },
+    "query_gain_sft_reader": {
+     "n": 1000,
+     "mean": 4.42,
+     "ci95": [
+      2.22,
+      6.6
+     ],
+     "ci90": [
+      2.56,
+      6.26
+     ],
+     "by_block": {
+      "0": 4.31,
+      "500": 4.52
+     }
+    }
+   },
+   "t3": {
+    "F1": {
+     "sft_on_grpo_pools": 29.22,
+     "grpo_on_grpo_pools": 26.86,
+     "sft_on_base_pools": 25.04,
+     "grpo_on_base_pools": 23.92
+    },
+    "grpo_minus_sft_reader": {
+     "n": 1000,
+     "mean": -2.37,
+     "ci95": [
+      -4.21,
+      -0.5
+     ],
+     "ci90": [
+      -3.89,
+      -0.81
+     ],
+     "by_block": {
+      "0": -1.55,
+      "500": -3.18
+     }
+    },
+    "query_gain_sft_reader": {
+     "n": 1000,
+     "mean": 4.19,
+     "ci95": [
+      1.9,
+      6.49
+     ],
+     "ci90": [
+      2.25,
+      6.1
+     ],
+     "by_block": {
+      "0": 6.29,
+      "500": 2.09
+     }
+    }
+   },
+   "verdict": "HotpotQA rankings hold"
   }
  },
  "S0F": {
