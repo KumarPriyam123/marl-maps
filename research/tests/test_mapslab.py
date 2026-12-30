@@ -385,3 +385,21 @@ def test_stage0c_rules():
     assert r["S0C"]["verdict"] == "SFT beats GRPO STANDS"
     r, _ = S.analyse_c(both, dapo(.015))
     assert r["S0C"]["verdict"] == "UNRESOLVED"
+
+
+def test_stage0e_rules():
+    from research.mapslab import stage0 as S
+    rng = np.random.default_rng(2)
+    rows = []
+    for dsn, g_add in (("musique", .05), ("2wiki", -.03)):
+        for b in (0, 500):
+            for i in range(250):
+                base = rng.uniform(0, .6)
+                for st, q_add in (("pools_grpo", .05), ("pools_base", 0)):
+                    for rd, r_add in (("1.5B_sft_s0", 0), ("1.5B_grpo_s0", g_add)):
+                        for t in (1, 3):
+                            rows.append({"dataset": dsn, "block": b, "id": f"{dsn}{b}_{i}", "set": st, "reader": rd, "t": t,
+                                         "gold_covered": True, "f1": float(np.clip(base + q_add + r_add + rng.normal(0, .02), 0, 1))})
+    r, md = S.analyse_e(pd.DataFrame(rows))
+    assert "reader ranking REVERSES" in r["S0E"]["musique"]["verdict"]
+    assert r["S0E"]["2wiki"]["verdict"] == "HotpotQA rankings hold"

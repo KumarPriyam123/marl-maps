@@ -220,3 +220,53 @@ def analyse_c(shown=None, dapo=None):
                    f"step {ds['mean_prompts_drawn']}, steps with 8 informative groups {ds['steps_full_8']}%."]
     md += ["", f"→ **{r['verdict']}** (rule at t1: ≥ 50% closed with DAPO − GRPO lower bound > 0 = starved; < 25% = SFT beats GRPO stands).", ""]
     return {"S0C": r}, md
+
+
+S21 = "step21_transfer_eval.csv"
+
+
+def _col(d, set_, reader, t):
+    x = d[(d.set == set_) & (d.reader == reader) & (d.t == t)].set_index(KEY).f1
+    return x.astype(float) * 100
+
+
+def s0e(ev):
+    out = {}
+    for dsn, d in ev.groupby("dataset"):
+        r = {}
+        for t in (1, 3):
+            sft, grpo = _col(d, "pools_grpo", "1.5B_sft_s0", t), _col(d, "pools_grpo", "1.5B_grpo_s0", t)
+            base = _col(d, "pools_base", "1.5B_sft_s0", t)
+            r[f"t{t}"] = {"F1": {"sft_on_grpo_pools": round(float(sft.mean()), 2), "grpo_on_grpo_pools": round(float(grpo.mean()), 2),
+                                 "sft_on_base_pools": round(float(base.mean()), 2),
+                                 "grpo_on_base_pools": round(float(_col(d, "pools_base", "1.5B_grpo_s0", t).mean()), 2)},
+                          "grpo_minus_sft_reader": _stat(grpo - sft), "query_gain_sft_reader": _stat(sft - base)}
+        rr, qq = r["t1"]["grpo_minus_sft_reader"], r["t1"]["query_gain_sft_reader"]
+        flags = []
+        if rr["ci95"][0] > 0:
+            flags.append("reader ranking REVERSES")
+        if qq["ci95"][1] < 0:
+            flags.append("query-agent gain REVERSES")
+        r["verdict"] = "; ".join(flags) + " → limit that conclusion to HotpotQA" if flags else "HotpotQA rankings hold"
+        out[dsn] = r
+    return out
+
+
+def analyse_e(ev=None):
+    if ev is None:
+        if not data.exists(S21):
+            return None, []
+        ev = _read(S21)
+    r = s0e(ev)
+    f = lambda x: f"{x['mean']:+.2f} [{x['ci95'][0]:+.2f}, {x['ci95'][1]:+.2f}]"
+    md = ["## S0E · Stage 0e: MuSiQue and 2WikiMultihopQA, zero-shot (Step 21)", "",
+          "1,000 dev questions each, 2 blocks of 500 with their own corpora; queries shown. Reader rows: original query "
+          "agent's pools; query gain: SFT reader, original − untrained query agent. Rules in research/PREREG_stage0.md.", "",
+          "| Dataset | t | SFT | GRPO | GRPO − SFT reader | SFT, untrained-query pools | query gain |", "|---|---|---|---|---|---|---|"]
+    for dsn, x in r.items():
+        for t in (1, 3):
+            y = x[f"t{t}"]
+            md.append(f"| {dsn} | {t} | {y['F1']['sft_on_grpo_pools']:.2f} | {y['F1']['grpo_on_grpo_pools']:.2f} | "
+                      f"{f(y['grpo_minus_sft_reader'])} | {y['F1']['sft_on_base_pools']:.2f} | {f(y['query_gain_sft_reader'])} |")
+    md += [""] + [f"**{dsn}** → {x['verdict']}." for dsn, x in r.items()] + [""]
+    return {"S0E": r}, md

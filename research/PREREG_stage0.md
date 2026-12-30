@@ -119,6 +119,15 @@ identical). S0F then uses the seed-avg of seeds 0-2 for F0 with the same rule; t
 - Gap closure G and the verdict as in the 0c section above, at t1, against Step 15's seed-avg SFT and GRPO readers;
   t3 descriptive. Run check: >= 95% of steps reach 8 informative groups.
 
+**2026-12-30, 0e design (before any Step 21 data exists).** Script `kaggle/step21_transfer_kaggle.py`, analysis
+`research/mapslab/stage0.py` section S0E. Run before 0c and 0d because Kaggle's weekly GPU quota ran out (0c waits for
+the reset; 0e is short enough for one Colab session).
+- MuSiQue-Ans dev from `dgslibisey/MuSiQue` (validation, answerable only), 2WikiMultihopQA dev from
+  `framolfese/2WikiMultihopQA` (validation, HotpotQA layout). 1,000 questions each by a seed-0 permutation, blocks
+  0-499 and 500-999; gold titles = supporting paragraphs (MuSiQue `is_supporting`, 2Wiki `supporting_facts`).
+- MuSiQue F1/EM take the max over the answer and its aliases (`f1_main` = answer only, descriptive).
+- The rule is applied at t1 (pre-registered above); t3 descriptive.
+
 ## Deviations
 
 (none yet)

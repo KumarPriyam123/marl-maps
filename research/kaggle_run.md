@@ -114,3 +114,8 @@ SFT, Step 15 pools read shown at t1/t3; about 3-4 h). Copy `step19_realpool_sft_
 then `SMOKE = False` (DAPO reader seed 0, 250 steps with dynamic sampling, then Step 15 pools read shown at t1/t3;
 about 5-7 h). Copy `step20_dapo_{eval,traj}.csv`, `_train_log.csv`, `_summary.json` into `results/` and
 `step20_dapo_seed0_adapter/` into `adapters/step20_dapo_seed0/`, run `python -m research.mapslab.run` (S0C).
+
+0e, Step 21, `kaggle/step21_transfer_kaggle.py`, kernel `USER/marl-maps-step21-transfer` or Colab (GPU runtime).
+Smoke (12 questions of the first block of each dataset), then `SMOKE = False` (1,000 MuSiQue + 1,000 2Wiki dev
+questions, two query agents, SFT and GRPO readers, t1/t3; about 2.5-3.5 h). Copy `step21_transfer_{eval,traj}.csv`,
+`_summary.json` into `results/`, run `python -m research.mapslab.run` (S0E).
