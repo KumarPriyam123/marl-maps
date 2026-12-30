@@ -47,7 +47,7 @@ LORA_R, LORA_ALPHA = 16, 32
 N_TRAIN_Q = 4000
 N_E1 = 300                                   # same held-out TRAIN questions as Step 6a
 N_E1_EVAL = 24 if SMOKE else N_E1
-SEEDS = (0,)                                         # seed 0 first (prereg); seeds 1, 2 before a claim
+SEEDS = (0,)                                         # seed 0 first (prereg); the runner sets (1, 2) for the second run
 LR = {"sft": 1e-4, "grpo": 3e-5}[METHOD]
 SEED0_E1 = {"sft": 71.53, "grpo": 67.93}[METHOD]
 G = 4
@@ -74,6 +74,7 @@ PARQUET = ("hf://datasets/hotpotqa/hotpot_qa@refs/convert/parquet/"
            "distractor/validation/0000.parquet")
 REPO = "KumarPriyam123/marl-maps"
 OUT = "/kaggle/working" if os.path.isdir("/kaggle/working") else "."
+RUN_TAG += "" if SEEDS == (0,) else "_s" + "".join(map(str, SEEDS))
 TAG = f"{RUN_TAG}{'_smoke' if SMOKE else ''}"
 random.seed(SEED); np.random.seed(SEED)
 print("SMOKE =", SMOKE, "| METHOD =", METHOD, "| lr:", LR, "| seeds:", SEEDS, "| steps:", N_STEPS)

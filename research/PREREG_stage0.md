@@ -104,6 +104,10 @@ Script `kaggle/step19_realpool_sft_kaggle.py`, analysis `research/mapslab/stage0
   95% lower bound > 0 (with seed 0 only, seeds 1 and 2 must run before any claim); NOT A CONTRIBUTION if 95% upper
   bound < +1.0; otherwise UNRESOLVED. Descriptive: real − shown at t1 and t3, real t3 − t1 (all; covered at t1).
 
+**2026-12-30, 0f seeds 1 and 2 (after seed 0 gave F0 +1.99 [+0.66, +3.33]).** As planned above, seeds 1 and 2 run
+with the same script (`SEEDS = (1, 2)`, output tag `step19_realpool_sft_s12`), same real pools (rebuilt, must be
+identical). S0F then uses the seed-avg of seeds 0-2 for F0 with the same rule; the claim stands only if that holds.
+
 ## Deviations
 
 (none yet)

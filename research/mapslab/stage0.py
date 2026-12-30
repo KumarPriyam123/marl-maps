@@ -107,7 +107,8 @@ def analyse(shown=None, hidden=None):
 
 
 S19 = "step19_realpool_sft_eval.csv"
-REALPOOL = ["1.5B_sft_realpool_s0"]
+S19B = "step19_realpool_sft_s12_eval.csv"          # seeds 1, 2 (second run)
+REALPOOL = [f"1.5B_sft_realpool_s{k}" for k in (0, 1, 2)]
 CONTRIB_BAR = 1.0
 
 
@@ -143,6 +144,8 @@ def analyse_f(shown=None, hidden=None, real=None):
         if not all(data.exists(x) for x in (S15, S18, S19)):
             return None, []
         shown, hidden, real = _read(S15), _read(S18), _read(S19)
+        if data.exists(S19B):
+            real = pd.concat([real, _read(S19B)], ignore_index=True)
     shown = shown[shown.view == "shown"] if "view" in shown else shown
     hidden = hidden[hidden.view == "hidden"] if "view" in hidden else hidden
     real = real[real.view == "shown"] if "view" in real else real
