@@ -332,8 +332,21 @@ def train_grpo(lr, seed):
     opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
     scaler = torch.amp.GradScaler("cuda", enabled=AMP)
     torch.manual_seed(seed)
-    log, t_run = [], time.time()
-    for step in range(N_STEPS):
+    log, t_run, start = [], time.time(), 0
+    CK = f"{OUT}/{TAG}_seed{seed}_ckpt.pt"                # mid-training checkpoint (Colab sessions can drop)
+    if os.path.exists(CK):
+        ck = torch.load(CK, map_location="cpu", weights_only=False)
+        set_peft_model_state_dict(model, ck["lora"], adapter_name="tuned")
+        for n, p in model.named_parameters():
+            if ".tuned." in n:
+                p.data = p.data.float()
+        opt.load_state_dict(ck["opt"]); scaler.load_state_dict(ck["scaler"])
+        log, start = ck["log"], ck["step"]
+        torch.set_rng_state(ck["torch_rng"])
+        if torch.cuda.is_available():
+            torch.cuda.set_rng_state(ck["cuda_rng"])
+        print(f"  resuming seed {seed} from step {start}")
+    for step in range(start, N_STEPS):
         t0 = time.time()
         rng = random.Random(seed * 100003 + step)        # first draw = Step 6a's batch and pools
         keep_seq, keep_att, keep_cm, keep_adv, keep_R = [], [], [], [], []
@@ -392,6 +405,10 @@ def train_grpo(lr, seed):
                     "first_draw_informative": int(sum(float(R_first.view(PROMPTS_PER_STEP, G)[g].std()) > 1e-6
                                                       for g in range(PROMPTS_PER_STEP))),
                     "loss": float("nan"), "clip_frac": clip_frac / max(n_mb, 1), "sec": round(time.time() - t0, 1)})
+        if (step + 1) % 25 == 0 and step + 1 < N_STEPS:
+            torch.save({"lora": get_peft_model_state_dict(model, adapter_name="tuned"), "opt": opt.state_dict(),
+                        "scaler": scaler.state_dict(), "log": log, "step": step + 1, "torch_rng": torch.get_rng_state(),
+                        "cuda_rng": torch.cuda.get_rng_state() if torch.cuda.is_available() else None}, CK)
         if step % 25 == 0 or step + 1 == N_STEPS:
             L_ = log[-25:]
             print(f"  seed {seed} step {step + 1}/{N_STEPS} | reward(last25)={np.mean([x['reward_mean'] for x in L_]):.3f}"
