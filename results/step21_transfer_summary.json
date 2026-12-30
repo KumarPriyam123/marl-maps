@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "run_tag": "step21_transfer",
+    "smoke": false,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapters": {
+      "query": "adapters/step6b/query",
+      "sft_s0": "adapters/step11_sft",
+      "grpo_s0": "adapters/step6a"
+    },
+    "datasets": {
+      "musique": [
+        "dgslibisey/MuSiQue",
+        "validation"
+      ],
+      "2wiki": [
+        "framolfese/2WikiMultihopQA",
+        "validation"
+      ]
+    },
+    "blocks": [
+      0,
+      500
+    ],
+    "block_size": 500,
+    "n_eval_per_block": 500,
+    "read_ts": [
+      1,
+      3
+    ],
+    "prereg": "research/PREREG_stage0.md",
+    "checks": {
+      "every question has 4 steps": true,
+      "every reader read every item": true,
+      "no empty answers (<5%)": true,
+      "the two readers differ": true,
+      "the two query agents differ at t3": true,
+      "gold titles found for every question": true,
+      "no prompt truncated (<32k tokens)": true
+    }
+  },
+  "results": {
+    "2wiki": {
+      "1.5B_grpo_s0": {
+        "pools_base": {
+          "1": 35.04,
+          "3": 37.18
+        },
+        "pools_grpo": {
+          "1": 41.21,
+          "3": 41.34
+        }
+      },
+      "1.5B_sft_s0": {
+        "pools_base": {
+          "1": 36.1,
+          "3": 39.03
+        },
+        "pools_grpo": {
+          "1": 45.11,
+          "3": 44.71
+        }
+      }
+    },
+    "musique": {
+      "1.5B_grpo_s0": {
+        "pools_base": {
+          "1": 24.45,
+          "3": 23.92
+        },
+        "pools_grpo": {
+          "1": 27.27,
+          "3": 26.86
+        }
+      },
+      "1.5B_sft_s0": {
+        "pools_base": {
+          "1": 25.01,
+          "3": 25.04
+        },
+        "pools_grpo": {
+          "1": 29.43,
+          "3": 29.22
+        }
+      }
+    }
+  },
+  "coverage_by_t": {
+    "2wiki/pools_base": {
+      "0": 23.9,
+      "1": 35.6,
+      "2": 40.3,
+      "3": 42.2
+    },
+    "2wiki/pools_grpo": {
+      "0": 23.9,
+      "1": 60.2,
+      "2": 71.3,
+      "3": 75.6
+    },
+    "musique/pools_base": {
+      "0": 12.3,
+      "1": 21.0,
+      "2": 24.9,
+      "3": 27.9
+    },
+    "musique/pools_grpo": {
+      "0": 12.3,
+      "1": 33.1,
+      "2": 39.8,
+      "3": 44.2
+    }
+  }
+}
