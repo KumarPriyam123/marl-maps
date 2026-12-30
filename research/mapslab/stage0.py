@@ -270,3 +270,62 @@ def analyse_e(ev=None):
                       f"{f(y['grpo_minus_sft_reader'])} | {y['F1']['sft_on_base_pools']:.2f} | {f(y['query_gain_sft_reader'])} |")
     md += [""] + [f"**{dsn}** → {x['verdict']}." for dsn, x in r.items()] + [""]
     return {"S0E": r}, md
+
+
+S22 = "step22_query_sft_eval.csv"
+S22T = "step22_query_sft_traj.csv"
+S15T = "step15_confirm_traj.csv"
+Q_BAR = 1.0
+
+
+def s0d(shown, qsft, traj15=None, traj22=None):
+    """GRPO query agent (Step 15 pools) vs best-of-8 SFT query agent (Step 22 pools), SFT reader seed 0, shown."""
+    out = {}
+    for t in (1, 3):
+        g = _col(shown, "pools_grpo", "1.5B_sft_s0", t)
+        q = _col(qsft, "pools_qsft", "1.5B_sft_s0", t)
+        idx = g.index.intersection(q.index)
+        out[f"t{t}"] = {"F1": {"grpo_query": round(float(g[idx].mean()), 2), "sft_query": round(float(q[idx].mean()), 2)},
+                        "grpo_minus_sft_query": _stat(g[idx] - q[idx])}
+    if traj15 is not None and traj22 is not None:
+        cov = lambda tr: {int(t): round(100 * float(x.gold_covered.astype(str).str.lower().eq("true").mean()), 2)
+                          for t, x in tr.groupby("t")}
+        out["coverage_by_t"] = {"grpo_query": cov(traj15[traj15.set == "pools_grpo"] if "set" in traj15 else traj15),
+                                "sft_query": cov(traj22)}
+    d = out["t1"]["grpo_minus_sft_query"]
+    if d["mean"] < Q_BAR:
+        out["verdict"] = "DROP the query-agent RL claim (a supervised best-of-8 agent does as well)"
+    elif d["ci95"][0] > 0:
+        out["verdict"] = "KEEP the query-agent RL claim"
+    else:
+        out["verdict"] = "UNRESOLVED"
+    return out
+
+
+def analyse_d(shown=None, qsft=None):
+    t15 = t22 = None
+    if shown is None:
+        if not (data.exists(S15) and data.exists(S22)):
+            return None, []
+        shown, qsft = _read(S15), _read(S22)
+        if data.exists(S15T) and data.exists(S22T):
+            t15 = pd.read_csv(data.path(S15T), dtype={"id": str}, keep_default_na=False, na_values=[""])
+            t22 = pd.read_csv(data.path(S22T), dtype={"id": str}, keep_default_na=False, na_values=[""])
+    shown = shown[shown.view == "shown"] if "view" in shown else shown
+    r = s0d(shown, qsft, t15, t22)
+    if data.exists("step22_query_sft_summary.json"):
+        with open(data.path("step22_query_sft_summary.json")) as fh:
+            js = json.load(fh)
+        r["E1_gold_gain"], r["best_of_8"], r["picked_lr"] = js.get("E1_gold_gain"), js.get("best_of_8"), js["meta"].get("picked_lr")
+    f = lambda x: f"{x['mean']:+.2f} [{x['ci95'][0]:+.2f}, {x['ci95'][1]:+.2f}] (n = {x['n']})"
+    md = ["## S0D · Stage 0d: query agent trained by SFT on its best-of-8 queries (Step 22), questions 3000-4999", "",
+          "SFT reader seed 0, queries shown. GRPO query agent = Step 15's pools; SFT query agent = Step 22's pools. "
+          "Rules in research/PREREG_stage0.md. Exploratory.", ""]
+    for t in (1, 3):
+        x = r[f"t{t}"]
+        md.append(f"t{t}: GRPO query {x['F1']['grpo_query']:.2f}, SFT query {x['F1']['sft_query']:.2f}; "
+                  f"GRPO − SFT {f(x['grpo_minus_sft_query'])}.")
+    if r.get("coverage_by_t"):
+        md.append("Coverage by t: " + "; ".join(f"{k} " + ", ".join(f"t{t} {v:.1f}" for t, v in c.items()) for k, c in r["coverage_by_t"].items()) + ".")
+    md += ["", f"→ **{r['verdict']}** (rule at t1: GRPO − SFT < {Q_BAR} = drop; ≥ {Q_BAR} with lower bound > 0 = keep).", ""]
+    return {"S0D": r}, md

@@ -26,11 +26,11 @@ def _commit():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 S0A S0B S0C S0E S0F NEW")
+    ap.add_argument("--only", nargs="*", default=None, help="P0 P2 P2c P3 P5 P8 A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 S0A S0B S0C S0D S0E S0F NEW")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args(argv)
     warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn C= deprecation in step4_policy
-    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "S0A", "S0B", "S0C", "S0E", "S0F", "NEW"])
+    want = set(a.only or ["P0", "P2", "P2c", "P3", "P5", "P8", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "S0A", "S0B", "S0C", "S0D", "S0E", "S0F", "NEW"])
 
     pipes = data.load_pipelines()
     res = {"commit": _commit(), "lambda": data.LAM,
@@ -125,6 +125,11 @@ def main(argv=None):
         rc0, m = stage0.analyse_c()
         if rc0 is not None:
             res.update(rc0)
+            md += m
+    if "S0D" in want:
+        rd0, m = stage0.analyse_d()
+        if rd0 is not None:
+            res.update(rd0)
             md += m
     if "S0E" in want:
         re0, m = stage0.analyse_e()

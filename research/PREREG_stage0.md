@@ -128,6 +128,17 @@ the reset; 0e is short enough for one Colab session).
 - MuSiQue F1/EM take the max over the answer and its aliases (`f1_main` = answer only, descriptive).
 - The rule is applied at t1 (pre-registered above); t3 descriptive.
 
+**2026-12-30, 0d design (before any Step 22 data exists).** Script `kaggle/step22_query_sft_kaggle.py`, analysis
+`research/mapslab/stage0.py` section S0D.
+- Matched to Step 6b: its TRAIN questions (2,000 after a Random(1) shuffle; first 200 = E1), its TRAIN corpus and
+  starting states (pool after the first retrieval, gold still missing), its 200 steps x 8 states in the same order,
+  8 sampled queries per state at temperature 1, and its reward (gold gain − 0.2 dup − 0.2 empty). The 8 queries come
+  once from the untrained agent; the best (ties: the first) is the SFT target; 1,600 pairs, 200 steps x 8, fresh LoRA.
+- LR from {3e-5, 1e-4, 3e-4} by the highest mean gold gain of the greedy query on Step 6b's E1 states.
+- Pools on 3000-4999 to t = 3 with the picked agent (Step 15 orchestration), read by the SFT reader seed 0 (shown) at
+  t1 and t3; compared with Step 15's GRPO-query pools read by the same reader. Rule at t1 as above; t3 and coverage
+  descriptive.
+
 ## Deviations
 
 (none yet)

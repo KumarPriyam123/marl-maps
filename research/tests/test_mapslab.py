@@ -403,3 +403,22 @@ def test_stage0e_rules():
     r, md = S.analyse_e(pd.DataFrame(rows))
     assert "reader ranking REVERSES" in r["S0E"]["musique"]["verdict"]
     assert r["S0E"]["2wiki"]["verdict"] == "HotpotQA rankings hold"
+
+
+def test_stage0d_rules():
+    from research.mapslab import stage0 as S
+    rng = np.random.default_rng(8)
+    def rows(set_, add):
+        out = []
+        for b in (3000, 4000):
+            for i in range(300):
+                base = (i * 7919 % 1000) / 1600
+                for t in (1, 3):
+                    out.append({"block": b, "id": f"q{b}_{i}", "set": set_, "reader": "1.5B_sft_s0", "t": t, "view": "shown",
+                                "gold_covered": True, "f1": float(np.clip(base + add + rng.normal(0, .01), 0, 1))})
+        return pd.DataFrame(out)
+    g = rows("pools_grpo", .03)
+    r, md = S.analyse_d(g, rows("pools_qsft", 0))
+    assert r["S0D"]["verdict"].startswith("KEEP")
+    r, _ = S.analyse_d(g, rows("pools_qsft", .03))
+    assert r["S0D"]["verdict"].startswith("DROP")

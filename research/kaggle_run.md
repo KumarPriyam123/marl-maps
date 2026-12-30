@@ -119,3 +119,9 @@ about 5-7 h). Copy `step20_dapo_{eval,traj}.csv`, `_train_log.csv`, `_summary.js
 Smoke (12 questions of the first block of each dataset), then `SMOKE = False` (1,000 MuSiQue + 1,000 2Wiki dev
 questions, two query agents, SFT and GRPO readers, t1/t3; about 2.5-3.5 h). Copy `step21_transfer_{eval,traj}.csv`,
 `_summary.json` into `results/`, run `python -m research.mapslab.run` (S0E).
+
+0d, Step 22, `kaggle/step22_query_sft_kaggle.py`, kernel `USER/marl-maps-step22-query-sft` or Colab (GPU runtime).
+Smoke (3 steps, 12 questions), then `SMOKE = False` (best-of-8 targets for 1,600 states, three query-SFT runs, pools
+on 3000-4999 read by the SFT reader; about 2.5-3.5 h). Copy `step22_query_sft_{eval,traj,targets}.csv`,
+`_train_log.csv`, `_summary.json` into `results/` and the picked `step22_query_sft_lr*_adapter/` into
+`adapters/step22_query_sft/`, run `python -m research.mapslab.run` (S0D).
