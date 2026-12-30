@@ -1,0 +1,1601 @@
+step,id,best,best_reward,best_gain,mean_reward,all_equal
+0,5ae65f5f5542996d980e7b26,Which organization does Margot Sanger Katz previously work,0.0,0.0,0.0,True
+0,5a738281554299623ed4abc4,What is the zip code that includes the,0.0,0.0,0.0,True
+0,5ac499ef5542997ea680ca94,In 2013 what was the population of Florence,1.0,1.0,0.375,False
+0,5ade05185542997545bbbe23,T F Powys won the Nobel Prize,1.0,1.0,0.125,False
+0,5a7719865542993569682cbb,Which 21 minute Halloween television special features Jessie,1.0,1.0,0.375,False
+0,5adc13785542996e685252c6,Which city hosted the 2013 NASCAR Sprint Cup,0.0,0.0,0.0,True
+0,5a77471255429972597f14e3,What famous astronaut advocated the Mars One organization's,1.0,1.0,0.75,False
+0,5a7720d65542993569682ce0,gaetano donizetti or alessandro scarlatti,1.0,1.0,0.125,False
+1,5a9088ef55429933b8a2053e,What bakery does Buddy Valastro the host of,1.0,1.0,0.25,False
+1,5a711b385542994082a3e594,What mall in Sacramento California USA is near,0.0,0.0,0.0,True
+1,5abe3a1a5542993f32c2a0a5,Which player was drafted by the Atlanta Falcons,0.0,0.0,0.0,True
+1,5a74fc365542993748c89779,What was the year of creation for the,0.0,0.0,0.0,True
+1,5a82a5ec55429954d2e2eb95,Who published books under the Badger Books imprint,0.0,0.0,0.0,True
+1,5a8f9a06554299458435d68f,The writer Glen Ballard for The Eddy is,1.0,1.0,0.125,False
+1,5a7e906a5542994959419a09,What was the focus on American automotive industry,1.0,1.0,0.125,False
+1,5a7e36c5554299495941992d,Port Adelaide Football Club home to South Australia's,0.0,0.0,0.0,True
+2,5ac3b8a9554299657fa29118,What are the types of Sparganium and Cyperaceae,1.0,1.0,0.8250000000000001,False
+2,5adecb2555429975fa854f95,Is Charles Stanley Graf and Carlos Reygadas famous,1.0,1.0,0.5,False
+2,5ab2af2955429929539467ef,Who presided over the Cannes Film Festival in,0.5,0.5,0.125,False
+2,5a7e529655429934daa2fc05,What state is the location of Little Neck,1.0,1.0,0.125,False
+2,5ac12aad5542994ab5c67caf,Which musician also a member of White Zombie,1.0,1.0,0.25,False
+2,5ab9b506554299743d22ebb7,What is the birthdate of Adam Hasselbaink,0.0,0.0,0.0,True
+2,5adf2bda5542993a75d26414,What year was Walt Disney's Cinderella animated film,1.0,1.0,0.25,False
+2,5a710cab5542994082a3e518,Which Warner Bros Looney Tunes character did Daffy,0.0,0.0,0.0,True
+3,5ae764205542991e8301cc7f,What year did Thomas Hughes the author of,1.0,1.0,0.125,False
+3,5ab9406e554299131ca422e3,What year was Cornelius Van Wyck Lawrence born,0.0,0.0,0.0,True
+3,5a84bfed5542992a431d1a99,Mike Scully and Al Jean both held the,0.0,0.0,0.0,True
+3,5ab373d6554299233954ff53,Is Ageratum and Lysichiton in the same family,1.0,1.0,0.6,False
+3,5a823c675542990a1d231f71,Dean Silvers was born in San Diego CA,1.0,1.0,0.25,False
+3,5a8bc89e5542997f31a41dc5,Arun Paudwal,1.0,1.0,0.225,False
+3,5ac0207f5542996f0d89cb2b,Who is the director of the horror comedy,0.0,0.0,0.0,True
+3,5a8be51d5542997f31a41def,Songs by Queen covered by Dwight Yoakam,0.0,0.0,0.0,True
+4,5ae0fbcd55429920d523425c,Which country is Hofstra University located in during,1.0,1.0,0.375,False
+4,5a7720d65542993569682ce0,Composer founded Neapolitan school of opera first Gaetano,1.0,1.0,0.125,False
+4,5a7ff1655542994857a76866,What position did the man who was Emeritus,0.0,0.0,0.0,True
+4,5ac037915542996f0d89cb65,Roderick H Cox was a teacher at Frank,0.0,0.0,-0.15000000000000002,False
+4,5ac2886a5542992f1f2b38ec,Year Ghost town of Times Beach was evacuated,1.0,1.0,0.125,False
+4,5ab5b65d554299637185c5e1,Opera by Vincenzo Bellini with an Italian libretto,0.5,0.5,0.25,False
+4,5ab86a2355429934fafe6dae,What river is the location of the 68th,0.0,0.0,-0.025,False
+4,5a8647e35542991e771815f5,Which county in Norway did the first female,1.0,1.0,0.125,False
+5,5ae11b1855429920d52342c7,What is the name of the area in,0.0,0.0,0.0,True
+5,5a90347055429933b8a20495,Death of a Soldier movie starring Ken Wahl,0.0,0.0,0.0,True
+5,5a7da83e5542995f4f4022a8,What Emperor established the Order of Saint Anastasia,1.0,1.0,1.0,True
+5,5adff9ff554299603e4183dc,Snoop Dogg's song Girl Like U that includes,1.0,1.0,0.125,False
+5,5ab284b0554299449642c8d9,What is the largest metropolitan area in the,0.0,0.0,-0.025,False
+5,5adf7de55542995534e8c7cc,Which character does Patrick Stewart portray in the,0.0,0.0,0.0,True
+5,5a77798e5542997042120a7f,Joey Cape or Scott Weiland as frontman of,1.0,1.0,0.125,False
+5,5ab624be55429953192ad26e,Which US state is associated with the Anaheim,1.0,1.0,0.125,False
+6,5ab875f555429934fafe6dd7,Glen Campbell's Twenty Golden Greats,0.0,0.0,0.0,True
+6,5ae113fc55429920d52342c2,What created the union of king of england,0.0,0.0,0.0,True
+6,5ab5cc96554299637185c61d,Jamie Foxx starred opposite Lanny Joon in Man,0.5,0.5,0.1875,False
+6,5a7b87e95542995eb53be94f,Nationality of the composer of Lento Malcolm Williamson,0.0,0.0,-0.05,False
+6,5adc229755429944faac2438,Which French director adapted D H Lawrence's John,1.0,1.0,0.125,False
+6,5ab75d3955429928e1fe3850,What was the population in Southbank Victoria in,1.0,1.0,0.25,False
+6,5ae136865542997b2ef7d130,What year did the botanist and antiquarian Constantine,1.0,1.0,0.25,False
+6,5a7d74535542990b8f503995,Oscar Wilde passed away in which year,1.0,1.0,0.125,False
+7,5a7a9cea5542990198eaf162,Who wrote the novel Atlas Shrugged film adaptation,1.0,1.0,0.30000000000000004,False
+7,5ac15df95542994d76dccded,Which actress played Kimberly Brooks in the Power,0.0,0.0,0.0,True
+7,5ac0e1875542997d64295a74,What global manufacturer later bought Mars Inc which,1.0,1.0,0.25,False
+7,5a7a1fdc5542990198eaf093,Who is Karim Benzema a French professional footballer,0.0,0.0,0.0,True
+7,5adf5fa85542993344016c62,What retailer owned cooperative is associated with the,0.0,0.0,0.0,True
+7,5ac5126355429924173fb594,Which film did John McTiernan direct that features,0.0,0.0,0.0,True
+7,5a7cd24e554299452d57ba7e,Birdland Original members consisted of vocalist Tom Meighan,1.0,1.0,0.625,False
+7,5ab5c0865542997d4ad1f1d8,Which countries include Wuxi and Yongchuan District,1.0,1.0,0.975,False
+8,5a83425b55429954d2e2ec70,What team represented the University of Missouri in,0.0,0.0,0.0,True
+8,5ab7b55255429928e1fe3898,Hans Fjellestad,0.0,0.0,0.0,True
+8,5adf89e65542995ec70e9033,Which country did Britain's ownership of Georgia acquire,1.0,1.0,0.125,False
+8,5abcf6de55429959677d6b7d,Prince Charles,0.0,0.0,0.0,True
+8,5ae4ab4f55429913cc2044c6,What British multinational owns the Holiday Inn properties,1.0,1.0,0.85,False
+8,5abf1bda5542997ec76fd3c5,President Andrew Jackson signed the Indian Removal Act,0.0,0.0,0.0,True
+8,5a8bac8f5542996e8ac889a7,Which Harry Potter character did Joey Richter play,1.0,1.0,0.625,False
+8,5abd9e7e55429924427fd06d,Bill Cullen,1.0,1.0,1.0,True
+9,5a7dcabb5542990b8f503aad,Who Killed Nelson Nutmeg starred the actress best,0.0,0.0,0.0,True
+9,5ae640875542995703ce8b47,Which college did Chris Harris the safety most,1.0,1.0,0.25,False
+9,5abc15e8554299700f9d77d6,Which city is the Italian eyewear conglomerate Luxottica,1.0,1.0,0.5,False
+9,5ae54ada55429908b63265cb,Fijenoord in Rotterdam built K XIII in a,1.0,1.0,0.125,False
+9,5a9094055542995651fb5197,What city did the 2011 WPA World Nine,0.0,0.0,-0.05,False
+9,5adf90cb554299025d62a2c1,Who directed La Roue and Napoleon,1.0,1.0,0.625,False
+9,5ae7f8205542994a481bbe53,Fountain Hill Pennsylvania census,1.0,1.0,0.25,False
+9,5a87ed9d5542993e715ac011,Which Gordon and Mildred Gordon novel Undercover Cat,0.5,0.5,0.1875,False
+10,5a90470e55429933b8a204c8,Are James Glickenhaus and Eric Red both directors,1.0,1.0,0.125,False
+10,5a9003f455429933b8a20467,What is the company that the William Morris,1.0,1.0,0.125,False
+10,5a8ce886554299585d9e3761,Which artist's fourth studio album featured guest vocals,0.0,0.0,0.0,True
+10,5a7ba8665542995eb53be982,When did the Battle of Arnhem occur for,1.0,1.0,0.625,False
+10,5a8c7cf6554299240d9c218e,Are Ludwig Manfred Lommel and Ruth Lommel both,0.0,0.0,-0.07500000000000001,False
+10,5ab965be5542996be20204c2,What was the population of Southbank Victoria Australia,0.0,0.0,0.0,True
+10,5ae3ff9b5542996836b02c0b,Dahlonega,1.0,1.0,0.125,False
+10,5a8c4559554299653c1aa011,What American actress and philanthropist stood in Meryl,1.0,1.0,0.25,False
+11,5a8113ca55429938b61422ab,What electron donor is crucial for anoxygenic photosynthesis,1.0,1.0,1.0,True
+11,5a8a4bdc55429930ff3c0d8c,Which is Janet Shamlian or Mia Tyler for,1.0,1.0,0.25,False
+11,5a77798e5542997042120a7f,Who is best known as the frontman of,0.0,0.0,0.0,True
+11,5ae5e8eb554299546bf82fbf,Amara Karan made her debut as the love,0.0,0.0,0.0,True
+11,5ade49585542997c77adedd0,What free online mixtape did Maya Arulpragasam's song,0.0,0.0,0.0,True
+11,5abc089f55429965836003f4,John Landis and Joe Dante are filmmakers known,1.0,1.0,0.775,False
+11,5a7e1ada5542995ed0d16697,Who was born in 1936 and committed the,0.0,0.0,0.0,True
+11,5ab820785542990e739ec834,Which Cathedral is the seat of the Bishop,0.0,0.0,0.0,True
+12,5a73c5a755429908901be334,Which character in the superhero comic book series,0.0,0.0,0.0,True
+12,5a8be67f5542995d1e6f1460,Who was Nancy Spungen's mother,0.0,0.0,-0.025,False
+12,5a7eb5025542994959419a5e,Brierley Hill Urban District is in what county,0.0,0.0,-0.07500000000000001,False
+12,5ab6bd6855429953192ad36c,What is the birth date of the woman,0.0,0.0,0.0,True
+12,5a7d9d2a5542995f4f40228e,Lynn McGruder attended college in Pullman,0.0,0.0,-0.15000000000000002,False
+12,5a8a30ad5542992d82986eec,What television series did Tommy Sands perform with,0.0,0.0,0.0,True
+12,5a879e055542996e4f308886,Which empire of Persia did the Persian conquer,1.0,1.0,0.125,False
+12,5ae2b8755542994d89d5b43d,Jonathan Kellerman influenced fewer authors of Spanish literature,1.0,1.0,0.25,False
+13,5ade05185542997545bbbe23,Which writer won the Nobel Prize Alice Munro,0.0,0.0,0.0,True
+13,5ab6eaa8554299710c8d1fb6,Which South Korean disaster film written and directed,1.0,1.0,0.375,False
+13,5a8a68575542992d82986f1d,What American animated science fiction comedy was aired,0.0,0.0,0.0,True
+13,5adff9ff554299603e4183dc,American singer and producer of the song Drop,1.0,1.0,0.375,False
+13,5add36fb5542992c1e3a2569,To find a German Finnish former Formula One,1.0,1.0,0.375,False
+13,5ae0524f55429942ec259c6f,Were James Lee Burke and DeLaun Michel from,1.0,1.0,0.25,False
+13,5adfec0455429925eb1afb32,Douglas Adams and P G Wodehouse what nationalities,0.8,1.0,0.4,False
+13,5adf3a195542995534e8c76e,Lucia di Lammermoor and The Bartered Bride are,1.0,1.0,0.875,False
+14,5add1591554299473435383a,2000 Summer Olympic Games held during which time,1.0,1.0,0.625,False
+14,5a72e73f5542992359bc31c8,What lake does Central Newspapers Inc headquartered in,0.0,0.0,0.0,True
+14,5adff9ff554299603e4183dc,American singer and producer of Snoop Dogg's song,0.0,0.0,0.0,True
+14,5a764a285542992d0ec0608e,Which post hardcore band is Puddle of Mudd,1.0,1.0,0.625,False
+14,5a78bfd75542990784727753,In which city did Duane Swank the scholar,0.0,0.0,0.0,True
+14,5a849e435542991dd0999d47,how did Virgil Widrich and Bernard Rose collaborate,1.0,1.0,0.325,False
+14,5a90347055429933b8a20495,In what city did the actor in the,0.0,0.0,0.0,True
+14,5ac4370e5542995c82c4acf1,What was the full name of the head,0.0,0.0,0.0,True
+15,5ac1314555429964131be16c,Which actress in The Fountain stars alongside Rachel,1.0,1.0,0.125,False
+15,5a8a67b555429970aeb702cf,What disease did Arthur Krigsman reportedly examine and,0.0,0.0,-0.025,False
+15,5ae65e115542996d980e7b1a,What award did a teenage actress from the,0.0,0.0,0.0,True
+15,5ae2759d5542996483e649af,Which movie starring Michael Sinelnikoff was directed by,0.0,0.0,-0.07500000000000001,False
+15,5abd8cca5542996e802b47be,What countries does Anthophila abhasica occur in particularly,0.0,0.0,-0.025,False
+15,5a803ad55542996402f6a48b,What Texas City has hosted a bowl game,1.0,1.0,0.5,False
+15,5a7f14fd55429934daa2fcc6,Who wrote the short story that The Devotions',0.0,0.0,0.0,True
+15,5a908dd65542995651fb518a,What Albanian citizen singer released hits in both,0.0,0.0,0.0,True
+16,5ac02a865542992a796decb7,When was Stand Watie born,1.0,1.0,0.625,False
+16,5ae73e0e5542997b22f6a62a,Who created the TV series Knightfall,0.0,0.0,0.0,True
+16,5ab682345542995eadef001a,Mabee House Schenectady County Historical Society establishment date,1.0,1.0,0.125,False
+16,5a90403b5542990a984935c2,Wade Dooley was known by Blackpool Tower inspired,1.0,1.0,0.25,False
+16,5a7cfd1055429907fabef091,Coleman Francis and Gabriel Pascal have what common,0.0,0.0,0.0,True
+16,5a83425b55429954d2e2ec70,Which team in the 2010 NCAA Division I,1.0,1.0,0.125,False
+16,5a771ef25542994aec3b71f7,Wonder Woman How many countries were involved in,1.0,1.0,0.875,False
+16,5a7b9890554299294a54aa10,Which actor played 1993 professional road racing cyclist,0.3,0.5,0.0375,False
+17,5a81e13255429903bc27b9fb,Which adventure film from 1935 depicts Sir Francis,0.0,0.0,0.0,True
+17,5ab3892355429969a97a8176,What was the character name for an Emmy,0.0,0.0,0.0,True
+17,5a7720d65542993569682ce0,Gaetano Donizetti or Alessandro Scarlatti,1.0,1.0,0.125,False
+17,5abff0f25542994516f4553c,Where did the genre of music injue which,0.0,0.0,0.0,True
+17,5a8357055542996488c2e41b,Who was Francis Key Hunt named after who,0.0,0.0,0.0,True
+17,5a83639a5542996488c2e433,Evison Matafale was the founder and leader of,0.0,0.0,0.0,True
+17,5a7d70345542990b8f503988,Which player from GNK Dinamo Zagreb Academy currently,0.0,0.0,0.0,True
+17,5ae07a4655429924de1b70d3,Which University did Marcus Jackson attend for his,0.0,0.0,-0.1,False
+18,5ae1c5e1554299234fd042f2,When was Walter Isaacson's book The Wise Men,1.0,1.0,0.125,False
+18,5a7a5ed75542996c55b2dd84,Who directed the 2007 film starring Jin Ji,0.0,0.0,-0.05,False
+18,5ae07a4655429924de1b70d3,What University did Marcus Jackson attend for his,0.0,0.0,-0.1,False
+18,5adfa82255429942ec259ada,When was the military branch for which Christian,0.0,0.0,0.0,True
+18,5a8ffd015542995651fb5095,British Mosquito fighter bomber served during and after,1.0,1.0,0.75,False
+18,5ae1da21554299422ee996a4,Where was Silver Rocket Sonic Youth song recorded,1.0,1.0,0.175,False
+18,5abb16a15542996cc5e49f9c,Which Pakistani channel first aired in 1964 was,1.0,1.0,0.125,False
+18,5ac270d15542990b17b15393,David J Pecker is the publisher of the,0.0,0.0,-0.125,False
+19,5ae32586554299495565db40,The Mauricio B ez Bridge is 40km east,0.0,0.0,0.0,True
+19,5ab2f57955429929539468cf,What year did Antoni Koper who helped rescue,0.0,0.0,-0.025,False
+19,5a8d23ee55429941ae14df87,film classification Dane William DeHaan Luc Besson Valerian,1.0,1.0,0.375,False
+19,5a7719865542993569682cbb,What 21 minute Halloween television special does Jessie,1.0,1.0,0.25,False
+19,5a722d8a55429971e9dc9332,Which band mate of Steven Tyler co wrote,1.0,1.0,0.25,False
+19,5a7da4215542990b8f5039ea,Peter Filkins held a residency at the artists',0.0,0.0,0.0,True
+19,5a8b42185542995d1e6f132b,When was Sophie McShera born,0.0,0.0,0.0,True
+19,5ab6bd6855429953192ad36c,13 September 1971,0.0,0.0,0.0,True
+20,5a8670555542994775f6075d,Query Which song from Taylor Swift's album 1989,0.0,0.0,0.0,True
+20,5ab2662e554299340b5254b3,Fernando Martin Forestieri plays as a striker for,0.0,0.0,0.0,True
+20,5a7175a85542994082a3e842,compact identifier 1996astro for Galaxy Fliament,0.0,0.0,-0.125,False
+20,5ae682445542996d980e7bb7,Query 1 Founder of MMR vaccine development who,1.0,1.0,0.25,False
+20,5a7aa74255429927d897beee,The MBTA Green Line E branch passes through,1.0,1.0,0.5,False
+20,5a88b0e955429938390d3faa,What sport do Future and Wayne Mark Rooney,1.0,1.0,0.625,False
+20,5ac12aad5542994ab5c67caf,Which musician performed at The Mason Jar and,0.0,0.0,0.0,True
+20,5a74bdbf5542996c70cfadc7,What did Lee Jun fan play as Kato,1.0,1.0,1.0,True
+21,5a760f2f55429976ec32bcf8,Timmy Time,0.0,0.0,0.0,True
+21,5abfb37a5542990832d3a1c3,Listen features collaborations with an Irish rock band,0.0,0.0,0.0,True
+21,5ac154465542994d76dccdd5,William Scott nominated the justice who wrote the,1.0,1.0,0.75,False
+21,5ae5e1d85542996de7b71a57,Russian rock band with Konstantin Kinchev,0.0,0.0,-0.025,False
+21,5adc9003554299438c868dfc,What was the population of Bronson Michigan at,0.0,0.0,0.0,True
+21,5ab93926554299743d22ea6d,Which Broadway show inspired by ABBA's songs did,1.0,1.0,0.125,False
+21,5ab276dc5542993be8fa9918,Bob Saget had a role on this Netflix,0.0,0.0,0.0,True
+21,5ae800e15542993210984026,expanded by the US bicameral legislature by the,1.0,1.0,0.375,False
+22,5a851f425542997175ce1f91,How to Survive a Plague includes footage of,0.0,0.0,0.0,True
+22,5abd3e265542996e802b4750,What is the actual first name of Woody,1.0,1.0,0.25,False
+22,5a8f53fc554299458435d5b5,Which year was the film A Millionaire's First,0.0,0.0,-0.025,False
+22,5ae640875542995703ce8b47,Which college did Chris Harris the safety most,1.0,1.0,0.75,False
+22,5ae353385542994393b9e68d,Overcast was the only Atmosphere album to feature,0.0,0.0,0.0,True
+22,5add55045542992ae4cec50e,James Garfield Durham an American baseball player was,0.0,0.0,0.0,True
+22,5ab264d65542993be8fa98fd,Is Clerodendrum and Bergenia related in botanical classification,1.0,1.0,0.9,False
+22,5ac1ac6d5542994ab5c67dca,Which painter was the father of sculpture,0.5,0.5,0.0625,False
+23,5a8357055542996488c2e41b,Who was the American poet whose poem The,0.0,0.0,0.0,True
+23,5a8af02355429950cd6afc16,Guiness Prize winner who wrote Goodbye Christopher Robin,1.0,1.0,0.125,False
+23,5a7f14fd55429934daa2fcc6,The Devotions released a song in 1961 about,0.0,0.0,0.0,True
+23,5ab812ca5542995dae37ea25,Is Lionel Barrymore a film director,1.0,1.0,0.25,False
+23,5ac1b90e5542994ab5c67ddf,Who created Sykes the 1960s tv series based,0.0,0.0,0.0,True
+23,5a8283d355429966c78a6a3d,Ladislao Vajda and Todd Graff both film directors,0.0,0.0,-0.025,False
+23,5a772aae5542994aec3b7203,KWKF MI is a local radio station covering,0.0,0.0,0.0,True
+23,5ab284b0554299449642c8d9,Which of the largest metropolitan areas in the,0.0,0.0,0.0,True
+24,5a89dc7c5542993b751ca9aa,Which genre does Cledus T Judd's album released,1.0,1.0,0.625,False
+24,5a84a6d95542997175ce1f12,Which former estate located in Honolulu Hawaii was,1.0,1.0,0.1,False
+24,5a74ab2455429916b01641b8,Who is Tom J Donohue,0.0,0.0,0.0,True
+24,5abc1c6e5542996583600425,Who has won more Academy Awards Robert Ellis,1.0,1.0,0.125,False
+24,5a7130205542994082a3e644,Aaron Guzikowski,1.0,1.0,0.375,False
+24,5ae289cc554299495565da9e,What is the traditional statewide Hawaiian celebration garland,1.0,1.0,0.375,False
+24,5ac12aad5542994ab5c67caf,Which musicians besides John Tempesta from White Zombie,1.0,1.0,0.125,False
+24,5adecb2555429975fa854f95,Lionel Barrymore Carlos Reygadas A Christmas Carol,0.0,0.0,0.0,True
+25,5ac1739a5542994d76dcce34,Where was Irving Berlin who wrote songs for,1.0,1.0,1.0,True
+25,5ab5ce2d554299488d4d9a32,What premiere date did the tv series Bhabi,1.0,1.0,0.1,False
+25,5a7ba998554299294a54aa75,Sebastian Gutierrez or Henry Jaglom,0.0,0.0,-0.07500000000000001,False
+25,5a8e89525542995085b37445,Royal Secretary,0.0,0.0,0.0,True
+25,5ae4ace95542995dadf243a2,Which university is located in Hunan Province Huaihua,1.0,1.0,0.875,False
+25,5a7e20d15542995ed0d166a1,Marcus T Reynolds,1.0,1.0,0.625,False
+25,5a7a5e9055429941d65f25e3,What year did the water company that now,1.0,1.0,0.475,False
+25,5a90347055429933b8a20495,In which city was Ken Wahl from the,0.0,0.0,0.0,True
+26,5ae4523b5542995dadf24320,What is the longest California highway associated with,1.0,1.0,0.875,False
+26,5abbbd0f55429931dba144d5,Maurice Hines and his brother were famous for,-0.2,0.0,-0.2,True
+26,5ab5ed575542997d4ad1f256,When was Donald E Tandy born,0.0,0.0,0.0,True
+26,5a8adfac5542992d82986fc4,What country's origin is the subject of The,0.0,0.0,0.0,True
+26,5ab6e5e75542991d322236c8,Which film does Richard Dawkins co author with,0.0,0.0,0.0,True
+26,5a84bfed5542992a431d1a99,What positions did Mike Scully and Al Jean,0.0,0.0,0.0,True
+26,5ac52e4c5542994611c8b3f7,Which single by Nicky Chinn and Mike Chapman,1.0,1.0,0.125,False
+26,5ab9bea855429970cfb8eb96,Which brand of Tennessee whiskey distilled in a,0.5,0.5,0.375,False
+27,5a8f55a65542992414482a5d,Do Waldsteinia and Obregonia have the same number,1.0,1.0,0.475,False
+27,5ab92df95542991b5579f11d,The star of From Paris with Love was,0.0,0.0,0.0,True
+27,5ab579c8554299494045efee,What is the population of Bundoora the suburb,1.0,1.0,0.125,False
+27,5ade2a075542997c77aded8c,Sergeant James B Bell received the Medal of,0.0,0.0,0.0,True
+27,5ae12773554299422ee99611,What is the capital of West Virginia,1.0,1.0,0.625,False
+27,5ae45e885542991a06ce9a4b,nationality of author of erotic romance grey fifty,1.0,1.0,0.125,False
+27,5a7356ce5542991f29ee2d8a,Who was the manager for both Leicester City,0.0,0.0,0.0,True
+27,5abed93d5542990832d3a0fe,Which book contains information about Deep Purple's debut,1.0,1.0,0.25,False
+28,5ac3d497554299076e296c98,Peter von Puttkamer,0.0,0.0,0.0,True
+28,5ab373d6554299233954ff53,Is Ageratum geus in the subfamily Orontioideae,1.0,1.0,0.625,False
+28,5ae02cc655429924de1b7046,Fern Park Florida,0.0,0.0,0.0,True
+28,5ae35bc85542992e3233c3b5,Are Hans Fallada and Julie Thacker both writers,1.0,1.0,0.475,False
+28,5ab45a495542991751b4d750,What two bands TV on the Radio and,1.0,1.0,0.25,False
+28,5a7f74da55429969796c1a60,Who played Will Mellor in Hollyoaks,1.0,1.0,0.125,False
+28,5abdb56655429965af743df7,Where can I find toy store dummy for,0.0,0.0,0.0,True
+28,5ae128d85542990adbacf720,Who owns and operates the South Point Hotel,1.0,1.0,0.1,False
+29,5a907daa5542995651fb516b,What is the meaning of the Irish mythological,1.0,1.0,0.75,False
+29,5a80e829554299260e20a1b6,What American actor starred in Home Again and,0.5,0.5,0.0625,False
+29,5ac4d1955542996feb3fe947,Which Australian Model co hosted the 1998 MTV,0.5,0.5,0.4375,False
+29,5ac3bbf2554299741d48a304,Rolf Magnus Joakim Larsson song number one countries,0.0,0.0,0.0,True
+29,5a710cab5542994082a3e518,Daffy Duck,0.5,0.5,0.25,False
+29,5ab1e461554299340b52541b,Are Doc Neeson and Tom Paxton musicians,1.0,1.0,0.35,False
+29,5abc9a455542993a06baf92c,What was the actual seating capacity of the,0.0,0.0,0.0,True
+29,5ae27db35542992decbdcd29,Due to company problems Diogo Eletelba da Silva,0.0,0.0,0.0,True
+30,5ac25f685542992f1f2b3889,What nationality was the co star in The,0.0,0.0,0.0,True
+30,5ae1d10e5542997f29b3c136,Who has a more diverse profession Tori Amos,0.0,0.0,-0.025,False
+30,5ab2c780554299194fa9351a,What is the name of the songwriter who,0.0,0.0,0.0,True
+30,5ae13ca4554299422ee99636,What date was Archduke Karl Ludwig of Austria,1.0,1.0,0.05,False
+30,5a845acb5542992ef85e23ca,Canadian alternative band Cowboy Junkies genre,1.0,1.0,0.75,False
+30,5ae2aba15542996483e64a32,What year did Tim Gaines exit the band,0.0,0.0,0.0,True
+30,5a8c9dae554299585d9e3700,How I Met Your Mother,1.0,1.0,0.125,False
+30,5ae10f9755429901ffe4ad3b,What was the position of Martin Jol in,1.0,1.0,0.1,False
+31,5a8c9579554299653c1aa0c8,Catherine Steadman,0.0,0.0,0.0,True
+31,5ae2aa9a554299492dc91c43,Is Apple Inc headquartered in Boston,1.0,1.0,0.875,False
+31,5ae0065455429942ec259bee,What equation is this Indian astrophysicist Vijay Kumar,1.0,1.0,0.375,False
+31,5a7db2d25542990b8f503a33,What 2007 British biographical film about the life,0.0,0.0,0.0,True
+31,5ae4608d5542996836b02c92,What two sitcoms featured appearances from Stephen McCole,0.0,0.0,0.0,True
+31,5ae32586554299495565db40,Country Dominican Republic,1.0,1.0,0.125,False
+31,5a74702455429974ef308bfc,What date did Kirby Buckets premiere,1.0,1.0,0.375,False
+31,5a849c925542991dd0999d42,What 2006 American romantic comedy film was directed,0.5,0.5,0.3125,False
+32,5ac3e1405542997ea680c973,Which Australian home of Sacred Heart College also,0.0,0.0,0.0,True
+32,5ae0804455429945ae959388,Who served on aircraft carriers Billy Gibbons or,1.0,1.0,0.125,False
+32,5adbf23a55429944faac23c5,What is the name of the Polynesian themed,0.0,0.0,0.0,True
+32,5a7fb43755429969796c1b2c,Which country artist has four singles charting in,1.0,1.0,0.125,False
+32,5ae764205542991e8301cc7f,What year did Thomas Hughes the author who,1.0,1.0,0.625,False
+32,5ac19a455542994ab5c67d8f,Which species name Anacampseros or Prostanthera describes a,0.0,0.0,0.0,True
+32,5abe78bf5542993f32c2a124,Which movie voice actor was Sterling Holloway associated,1.0,1.0,0.5,False
+32,5ab91fc155429919ba4e23ba,Which English stage and film actress born on,0.0,0.0,0.0,True
+33,5ab9672655429970cfb8eabd,Which industry do Richard Hawley from Chicago belong,0.5,0.5,0.1625,False
+33,5a7130205542994082a3e644,Which screen writer wrote Prisoners,1.0,1.0,0.375,False
+33,5abe3a3c5542993f32c2a0a7,Pl cido Domingo's vocal range lies between soprano,0.0,0.0,0.0,True
+33,5ae835885542997ec272776d,Who is Adnan Akmal's younger brother born 26,1.0,1.0,0.375,False
+33,5ab579c8554299494045efee,What is the population of the suburb of,0.0,0.0,0.0,True
+33,5ac2886a5542992f1f2b38ec,What year did Times Beach the former site,1.0,1.0,0.1,False
+33,5adff9ff554299603e4183dc,Snoop Dogg's song Drop It Like It's Hot,1.0,1.0,0.125,False
+33,5add40af5542995b365faada,Are John Gunther and Halld r Laxness from,1.0,1.0,0.2,False
+34,5ab6bd6855429953192ad36c,What is Stella McCartney's birth date,0.0,0.0,0.0,True
+34,5a78a952554299078472771a,How far is St Cyprian's Church from London,0.0,0.0,-0.05,False
+34,5abd9ead55429924427fd06e,Are Twilight Struggle and Evo both board games,0.8,1.0,0.0,False
+34,5abe38e45542993f32c2a098,What Major League Baseball team does Chase Field,1.0,1.0,0.75,False
+34,5ac02565554299012d1db5bc,In which year was this military base established,0.0,0.0,0.0,True
+34,5ae13ca4554299422ee99636,What is the birth date of Archduke Karl,1.0,1.0,0.35,False
+34,5adc64765542996e6852534c,Mountain Ridge and North Fork River,0.0,0.0,0.0,True
+34,5a7792435542995d831811e4,What Category 5 hurricane affected Sqannanoa River's flooding,0.0,0.0,0.0,True
+35,5a79151555429907847277aa,Which 2 29 meter player on the Houston,1.0,1.0,0.25,False
+35,5ae4a1a85542995ad6573dd3,How does Battle Born Studios located in an,0.0,0.0,-0.125,False
+35,5a8cd633554299441c6b9f1c,Universities where Robin Pingeton was the head women's,1.0,1.0,0.25,False
+35,5a7b86145542997c3ec971f2,Nell Sigland or Miki Berenyi was a member,1.0,1.0,0.25,False
+35,5ae2e27155429928c423952a,What is the length of the Powder River,1.0,1.0,0.25,False
+35,5ade2a075542997c77aded8c,Sergeant James B Bell received the Medal of,0.0,0.0,0.0,True
+35,5a8880cc5542993e715ac040,Arlette Roxburgh is best known for singing The,0.0,0.0,0.0,True
+35,5a79bad05542994bb9457044,What year was Museum Anthropology Review established by,0.0,0.0,0.0,True
+36,5a7f9c365542995d8a8ddec0,IN what city were stations WAAM TV and,0.0,0.0,0.0,True
+36,5a7cf1ea55429909bec768b5,The wife of Leonard Lenihan who was the,0.0,0.0,-0.025,False
+36,5abe775e55429965af743f16,Univ Kentucky University for which Julius Cherry Powell,1.0,1.0,0.125,False
+36,5a8b4ec855429950cd6afc94,What other genera in the Rubiaceae family are,0.0,0.0,0.0,True
+36,5ae3ea035542995dadf2424a,Which author besides Scott Speedman who appeared in,0.0,0.0,0.0,True
+36,5ab75d3955429928e1fe3850,In 2011 what was the population of Southbank,1.0,1.0,0.125,False
+36,5abbf2a955429931dba145dc,Which Amtrak service on the Northeast Corridor is,0.5,0.5,0.4,False
+36,5a8f7e7f554299458435d659,nationality of actress playing brittany in sexy,0.8,1.0,0.1,False
+37,5a73946355429978a71e9034,Who was born first Richard Z Kruspe or,1.0,1.0,1.0,True
+37,5adecb2555429975fa854f95,Is it true that Carlos Reygadas directed A,1.0,1.0,0.125,False
+37,5a8e0ac45542995085b373a9,Which actress who began her career in stand,0.0,0.0,0.0,True
+37,5ac1be9e5542994ab5c67df5,What was the director of the 1976 film,1.0,1.0,0.125,False
+37,5a7146df5542994082a3e74a,Film Produced By Ivan Reitman Which Includes The,0.0,0.0,0.0,True
+37,5a73e116554299623ed4ac82,Who was Ludwig Von Drake's uncle,1.0,1.0,0.125,False
+37,5a744fb155429974ef308bd1,Who is the actor starring in No Clue,1.0,1.0,0.125,False
+37,5a860e44554299211dda2a5b,Chu Mu yen's sport is characterized by Taekwondo,1.0,1.0,0.35,False
+38,5a84e2865542997b5ce3ff7e,Which grunge and punk singer appeared in Sid,0.0,0.0,0.0,True
+38,5ab53557554299637185c50b,What year did the writer Ted Hughes of,0.5,0.5,0.1875,False
+38,5a8ce886554299585d9e3761,Which artist's fourth studio album featured Anna Lotterud's,0.0,0.0,0.0,True
+38,5a7159c05542994082a3e7f3,What song did Aaliyah perform before her fatal,1.0,1.0,0.375,False
+38,5a864ef85542994775f60745,Who was the French composer that G nter,1.0,1.0,0.25,False
+38,5add7c535542992200553b3b,Which studio album by N Dubz featuring the,0.0,0.0,0.0,True
+38,5a7dcabb5542990b8f503aad,Harry Potter actress role in Nelson Nutmeg,1.0,1.0,0.125,False
+38,5a7508475542993748c897a1,Who was the corner back on the 1974,0.0,0.0,0.0,True
+39,5ae6cad15542991bbc976176,Which film a symbol of the French New,0.0,0.0,0.0,True
+39,5ae498a355429970de88d9c2,Football player who enlisted in the US Army,1.0,1.0,0.25,False
+39,5ae22af5554299495565da22,Singer songwriter and record producer James Blake,1.0,1.0,0.125,False
+39,5abea7a45542990832d3a067,Which year did F C Internazionale Milan debut,1.0,1.0,0.125,False
+39,5ab9e3ed554299232ef4a258,When was the Scottish historian born who coined,0.0,0.0,0.0,True
+39,5a8c8429554299585d9e36cc,What is the name of the radio station,0.0,0.0,-0.025,False
+39,5abc6e17554299700f9d78c2,Trey Parker co created South Park with Matt,1.0,1.0,0.125,False
+39,5a8b43a555429949d91db51b,What was the population in 2010 of the,0.0,0.0,0.0,True
+40,5adfd80455429906c02daa66,Hardenbergia or loropetalum origin,1.0,1.0,0.675,False
+40,5ae3d1f25542994393b9e778,Which year did The Hunters a science fiction,0.0,0.0,0.0,True
+40,5adf3f845542993a75d2644a,Which state is the Moores School of Music,0.0,0.0,0.0,True
+40,5ab9791a5542996be2020514,When was the announcement for Everton's participation in,0.0,0.0,0.0,True
+40,5ab27a29554299449642c8ba,Who directed the 2014 science fiction film that,0.0,0.0,0.0,True
+40,5adf5ca65542993344016c5e,Vladimir Georrievich Epifantsev and Dmitri Viktorovich Khar,0.0,0.0,0.0,True
+40,5adea84b55429975fa854f54,What album did the American hip hop recording,0.0,0.0,0.0,True
+40,5ae3ff9b5542996836b02c0b,Dahlonega,1.0,1.0,0.25,False
+41,5ae62edf5542996de7b71b7d,Which bottled water is Voss,1.0,1.0,0.375,False
+41,5ae780e85542997ec2727672,What agency did James Risen and Siobhan Gorman,1.0,1.0,0.125,False
+41,5add36fb5542992c1e3a2569,What date did Nico Rosberg win The 2014,1.0,1.0,0.25,False
+41,5ab345db55429969a97a8122,Which state does the drug stores of which,1.0,1.0,0.75,False
+41,5ae22af5554299495565da22,Who is the singer songwriter and record producer,0.0,0.0,0.0,True
+41,5a8c7cf6554299240d9c218e,Are Mel Brooks and Ulli Lommel both known,0.0,0.0,-0.07500000000000001,False
+41,5ae3b38a5542992e3233c44e,What steel helmet replaced the Brodie helmet during,0.5,0.5,0.1875,False
+41,5ab67cbe5542995eadef0006,Who created Dr Krieger on Archer as voiced,0.0,0.0,-0.025,False
+42,5a84e2865542997b5ce3ff7e,Sid and Nancy Which grunge and punk singer,0.0,0.0,0.0,True
+42,5ab54d395542997d4ad1f0ee,Which brand of chocolate confection originating in Switzerland,1.0,1.0,0.75,False
+42,5a80449a554299485f5985ae,What city does Michael Fitzpatrick the vocal co,0.0,0.0,0.0,True
+42,5a74e48d5542996c70cfae2b,Which late Western Roman Empire leadership of Dalmatia,1.0,1.0,0.125,False
+42,5ae656eb55429908198fa5a0,Who is the publisher of the American comic,0.0,0.0,-0.025,False
+42,5abbb5125542992ccd8e7f78,What is the origin novel for the film,0.0,0.0,0.0,True
+42,5ae3c3695542991a06ce9a1e,Which college did Wil Lutz the New Orleans,0.0,0.0,0.0,True
+42,5a78d482554299029c4b5ead,What artist did Lucas Vorsterman collaborate with during,0.0,0.0,0.0,True
+43,5ab91fc155429919ba4e23ba,Battle of the Sexes film Which English stage,0.0,0.0,0.0,True
+43,5ade2a075542997c77aded8c,Sergeant James B Bell received the Medal of,0.0,0.0,0.0,True
+43,5add64205542992ae4cec543,Alex Cox and Jacques Tourneur have what mutual,0.0,0.0,-0.025,False
+43,5a8c4559554299653c1aa011,Which American actress and philanthropist starred alongside Cher,0.0,0.0,0.0,True
+43,5a823c675542990a1d231f71,Which American director Dean Silvers or Juan Escobedo,1.0,1.0,0.25,False
+43,5a82a90a55429954d2e2eb9f,Which musician retired from touring and became a,0.0,0.0,0.0,True
+43,5ae62e6e5542992ae0d16267,Aristotle an ancient Greek philosopher and scientist born,1.0,1.0,0.5,False
+43,5ae2aa5e5542996483e64a26,Which continent does the mountain range containing Diakhandara,1.0,1.0,-0.02500000000000001,False
+44,5a8928a3554299669944a4d4,Victoria Square Adelaide,1.0,1.0,0.375,False
+44,5ab2f57955429929539468cf,The composer of A Survivor from Warsaw Antoni,0.0,0.0,0.0,True
+44,5a7e35295542997cc2c47533,What is the city where Innsbruck is the,1.0,1.0,0.625,False
+44,5ab227f955429970612095bc,Which grouo among those releasing the album Pale,0.0,0.0,0.0,True
+44,5a82a49055429966c78a6a6f,Which game show hosted by Mike O'Malley featured,0.0,0.0,0.0,True
+44,5a8cb17a554299240d9c21e0,Who directed the 2004 film based on Lemony,1.0,1.0,0.375,False
+44,5adfec0455429925eb1afb32,Douglas Adams and P G Wodehouse origin,1.0,1.0,0.75,False
+44,5a8357055542996488c2e41b,Who wrote the poem The Defence of Fort,0.0,0.0,0.0,True
+45,5ae62dc855429929b0807aed,When did the show starring Shannon Sharpe who,1.0,1.0,0.375,False
+45,5ae532b25542990ba0bbb207,William Malone,0.0,0.0,0.0,True
+45,5abba32c554299642a094ae9,What is the number of wins and losses,0.0,0.0,0.0,True
+45,5a74765e55429974ef308c04,Which one of Gareth Evans and Michael Winner,0.0,0.0,-0.1,False
+45,5a875044554299211dda2be0,Were The Black Cauldron and D3 The Mighty,1.0,1.0,0.75,False
+45,5a7fb43755429969796c1b2c,Who was the artist behind the song Blue,0.0,0.0,0.0,True
+45,5a8144c355429938b614231c,What is the Italian American director and writer,1.0,1.0,0.125,False
+45,5a74b41955429929fddd84bf,Which actress from The Andy Griffith Show appeared,1.0,1.0,0.875,False
+46,5a7a75545542990783324f51,What academic disciplines do Vanderbilt University and University,0.0,0.0,0.0,True
+46,5ab7b2e75542991d3222379e,German speaking philosopher born in Belarus in 1775,1.0,1.0,0.125,False
+46,5a7ef6645542994959419a93,When did Richard Fisk first appear in a,1.0,1.0,0.25,False
+46,5ab7c4da5542991d322237b9,Barscobe Castle used stone taken from Threave Castle,1.0,1.0,0.475,False
+46,5ae3f48b5542995ad6573ce6,How many teams are in the Danish ice,1.0,1.0,0.5,False
+46,5a8f53735542992414482a4f,Where does the NFL team with Cory Procter,0.0,0.0,0.0,True
+46,5ac1be9e5542994ab5c67df5,Who directed the 1976 film Stay Hungry in,0.0,0.0,0.0,True
+46,5a7d27785542995ed0d1660a,Nashua High School New Hampshire location,0.5,0.5,0.35,False
+47,5a75db325542994ccc91863e,Which professional football club known as the Red,1.0,1.0,0.625,False
+47,5ababc6455429966062415f2,Who among Bae Suzy and Peter T gtgren,0.5,0.5,0.375,False
+47,5ae21e4f5542994d89d5b35b,Miami Vice film set,0.5,0.5,0.1875,False
+47,5a7c323e5542996dd594b8c3,To whom did John Cusack direct a 2003,0.0,0.0,0.0,True
+47,5ab901df55429934fafe6e43,Which boy group does Suho the lead singer,1.0,1.0,0.125,False
+47,5ab9672655429970cfb8eabd,Richard Hawley is associated with the music industry,0.5,0.5,0.15,False
+47,5a7d80de5542997cc2c47459,What genre do Richard Ashcroft and Galaxie 500,1.0,1.0,0.5,False
+47,5a74765e55429974ef308c04,Gareth Evans occupation Gareth Evans profession Michael Winner,0.0,0.0,-0.17500000000000002,False
+48,5a907daa5542995651fb516b,What does the Banshee the mythological figure and,1.0,1.0,0.875,False
+48,5ac272f05542992f1f2b38d2,What other titles did Anton n Dvo k,1.0,1.0,0.5,False
+48,5a8488665542992ef85e241c,Did Philip Larkin use a pseudonym,0.0,0.0,0.0,True
+48,5adf84605542995ec70e9028,Gregg Rolie and Rob Tyner are a vocalist,1.0,1.0,0.55,False
+48,5ac12fc25542992a796dee0b,Echinacea and bamboo are plants known for their,1.0,1.0,0.95,False
+48,5a8e26f1554299068b959e6f,Which American anthology horror drama television series starring,1.0,1.0,0.375,False
+48,5ae145e7554299422ee99656,What was the end date of Queen Mary,1.0,1.0,0.25,False
+48,5a7b291655429927d897bf4b,What opera by Francesco Gasparini an Italian Baroque,1.0,1.0,0.125,False
+49,5a8647e35542991e771815f5,Which county in Norway did the first female,1.0,1.0,0.125,False
+49,5ab7432a554299110f219ae6,Is Blaise Cendrars British or Lebanese,0.0,0.0,0.0,True
+49,5a89e0345542992e4fca8419,What company distributed the comic strip Li'l Abner,1.0,1.0,0.25,False
+49,5ac4bfd05542997ea680caab,WNP 3 was constructed by the agency formed,0.0,0.0,0.0,True
+49,5a76608c5542992db947377a,Who owns the sister publication of Wired,1.0,1.0,0.5,False
+49,5abf7fe55542994516f454b8,Which airport is located in North Dakota Grand,0.0,0.0,0.0,True
+49,5a7719865542993569682cbb,Which 21 minute Halloween television special did Jessie,1.0,1.0,0.5,False
+49,5addc18a5542995b365fab78,Eldridge Haynes founded the company for which Estocolmo,0.0,0.0,-0.025,False
+50,5ab4102a55429969a97a8233,What film did Gigantic premier with the actress,1.0,1.0,0.25,False
+50,5a863c0755429960ec39b655,What specific role did this Australian actor play,0.0,0.0,0.0,True
+50,5a8454a8554299123d8c220d,Hank Azaria,0.0,0.0,0.0,True
+50,5ac123015542992a796dee03,What is the French name of the bay,1.0,1.0,1.0,True
+50,5abd3e265542996e802b4750,Which actual first name director of Hollywood Ending,0.0,0.0,0.0,True
+50,5a7e20d15542995ed0d166a1,What state was Marcus T Reynolds from the,1.0,1.0,0.75,False
+50,5ae68fb55542996d980e7c00,Steve Roland Pre Prefontaine,1.0,1.0,0.125,False
+50,5a8bac8f5542996e8ac889a7,What Harry Potter character did Joey Richter co,1.0,1.0,0.75,False
+51,5ade301e554299728e26c671,Brian Furchtgott directing the 2006 drama thriller film,0.0,0.0,0.0,True
+51,5ae7bffe554299540e5a5652,Country of Fr d ric Chopin,1.0,1.0,0.07500000000000001,False
+51,5ab2ccf8554299545a2cfa90,Who was Laura Fermi's Nobel Prize winning husband,1.0,1.0,0.125,False
+51,5adc2cd25542994650320c9c,U S state of the Dragonlance DL series,0.0,0.0,0.0,True
+51,5ae4881355429913cc20448f,Who was the composer Johann Christian Fischer known,1.0,1.0,0.75,False
+51,5a792ab2554299029c4b5f15,What X Men movie does Boyd Holbrook star,1.0,1.0,0.525,False
+51,5a90347055429933b8a20495,In what city was Eddie Leonski the star,1.0,1.0,0.125,False
+51,5ac16f6b5542996f0d89cc80,Region of birth for Eddy Mazzoleni is Bergamo,1.0,1.0,0.3,False
+52,5a902c415542995651fb50d9,Jeremy Bates or Daniela Hantuchov who achieved high,1.0,1.0,0.125,False
+52,5a827b2355429954d2e2eb56,Verna is the fourth season's episode featuring Jan,0.0,0.0,0.0,True
+52,5ae800e15542993210984026,What was the expansion by the US bicameral,1.0,1.0,0.125,False
+52,5a7f965b5542995d8a8ddeac,Who is Cassius Marcellus Clay Sr the father,1.0,1.0,0.125,False
+52,5ac545755542994611c8b483,Chris Simms played for the New York Jets,1.0,1.0,0.625,False
+52,5a90bbd755429933b8a205cb,Frank's primary affiliation and ongoing conflict during the,0.0,0.0,0.0,True
+52,5a8122295542995ce29dcbbe,Which Lithuanian painter and writer is the M,1.0,1.0,0.375,False
+52,5a851f425542997175ce1f91,How to Survive a Plague includes footage of,0.0,0.0,-0.025,False
+53,5a75e02155429976ec32bc5d,What team did Colin Milburn play for before,0.0,0.0,0.0,True
+53,5ab93926554299743d22ea6d,Expanded Query Broadway show based on ABBA songs,1.0,1.0,0.25,False
+53,5a8dd4f8554299068b959dfb,Who starred in the 2014 British gangster film,0.0,0.0,0.0,True
+53,5ae7bffe554299540e5a5652,What was the original country of the composer,0.0,0.0,-0.1,False
+53,5a7ba8665542995eb53be982,When did the battle occur for which Lykele,1.0,1.0,0.5,False
+53,5a80f9b7554299260e20a1e7,Michael Landon portrayed Pa in the Little House,1.0,1.0,0.125,False
+53,5abbd7f75542993f40c73bde,Documentary filmmaker Andy Capper's magazine and website which,0.0,0.0,0.0,True
+53,5ade542a5542992fa25da74e,East Germany's national team was last coached by,0.0,0.0,0.0,True
+54,5adc26065542994650320c90,What is the nationality of the actor who,0.0,0.0,0.0,True
+54,5aba4fef55429939ce03dc8d,Allan McKay visual effects supervisor 2012 movie airline,1.0,1.0,0.125,False
+54,5ae7fa2c5542994a481bbe5a,When was the Indian track and field athlete,1.0,1.0,0.625,False
+54,5a803bc35542996402f6a48e,Which actor from The Ghazi Attack secured the,0.5,0.5,0.375,False
+54,5adc956a5542990d50227caf,Axl Rotten an American professional wrestler featured in,1.0,1.0,0.125,False
+54,5a89ef595542992e4fca8494,Who is the author of The Amen Corner,0.5,0.5,0.1875,False
+54,5ae20ccf5542997283cd2375,Which division does the 2015 Miami Dolphins team,1.0,1.0,0.25,False
+54,5ae8378d5542997ec2727776,What followed the album Who You Are is,0.5,0.5,0.1,False
+55,5a89d1bd55429946c8d6e9cb,What is the total number of volcanic islands,1.0,1.0,0.625,False
+55,5ae615875542996de7b71b3c,When was Major Ronald Ferguson born,0.0,0.0,0.0,True
+55,5a87108855429960ec39b721,What industry does Kimberly Brooks who is known,0.5,0.5,0.4375,False
+55,5a8e26f1554299068b959e6f,What American anthology horror drama television series starring,1.0,1.0,0.125,False
+55,5a7d318d55429907fabef0c9,Which British former Formula One racing driver turned,1.0,1.0,0.125,False
+55,5a903c3155429933b8a204b3,What year was Goofy the character paired with,1.0,1.0,0.25,False
+55,5a8fb4f95542997ba9cb32f4,Which drama film did Jonathan Freeman work on,0.0,0.0,-0.05,False
+55,5ac11e84554299294b2190aa,Query Who is the singer of Mamo known,0.5,0.5,0.125,False
+56,5a8a4bdc55429930ff3c0d8c,Which is a correspondent for NBC Janet Shamlian,0.0,0.0,0.0,True
+56,5a8a67b555429970aeb702cf,What was the disease that Kyle Broflovski was,0.0,0.0,-0.05,False
+56,5ac0207f5542996f0d89cb2b,Who directed the 2005 film Good Luck Chuck,0.0,0.0,0.0,True
+56,5a78cbb6554299029c4b5e98,Which film dramatizing the manhunt for Osama bin,0.0,0.0,0.0,True
+56,5abbc3f55542992ccd8e7f90,Nationality of Peter Falk who played Lieutenant Columbo,1.0,1.0,0.1,False
+56,5a8166655542995ce29dcbf9,What country is Jack Johnson from based on,0.0,0.0,0.0,True
+56,5adeb1ea5542992fa25da807,What American sitcom series did Jesse Frederick James,1.0,1.0,0.25,False
+56,5a738281554299623ed4abc4,What is the zip code associated with the,0.0,0.0,0.0,True
+57,5ae415d955429970de88d8ef,Which county seat is in Owsley County Kentucky,1.0,1.0,0.375,False
+57,5adf905d5542993344016d12,Who was the director of the 1956 western,0.0,0.0,0.0,True
+57,5a83436155429954d2e2ec73,How many countries does Envoy Air fly to,0.0,0.0,0.0,True
+57,5a80b42c554299260e20a131,What was the nationality of the English physicist,0.0,0.0,-0.025,False
+57,5ae127dd5542997b2ef7d10e,What college football bowl game did the 2015,1.0,1.0,0.25,False
+57,5a7d542f5542990b8f50397d,Which famous member of Judas Priest known for,1.0,1.0,0.125,False
+57,5ae2cd835542996483e64a6e,Question When was the general of the American,1.0,1.0,0.125,False
+57,5addfecc5542992200553bd7,Who had the only animated film voice role,0.0,0.0,0.0,True
+58,5ab326d4554299194fa9357f,What album was the song Gentleman in American,0.0,0.0,-0.05,False
+58,5a81285f55429903bc27b936,What profession is practiced by both Craig Serling,1.0,1.0,0.875,False
+58,5ab84ce355429916710eb024,Which song from Jessica Mauboy's album Beautiful reached,0.0,0.0,0.0,True
+58,5adbc4495542996e68525226,Which electric utility headquartered in Atlanta Georgia operating,0.0,0.0,0.0,True
+58,5abf9a015542990832d3a164,Da'Sean Butler was drafted 42nd overall by the,1.0,1.0,0.5,False
+58,5a72acc15542994cef4bc3cd,Who played the mother of Anne Kirkbride in,1.0,1.0,0.225,False
+58,5a7b291655429927d897bf4b,An operatic comedia in three acts performed where,0.0,0.0,0.0,True
+58,5a7e906a5542994959419a09,New Query What is the local news outlet,0.0,0.0,0.0,True
+59,5a75493a55429916b01642de,Which country is Rua Santos Minho located in,0.0,0.0,0.0,True
+59,5ab2af2955429929539467ef,President of the Jury for the Cannes Film,0.5,0.5,0.1875,False
+59,5a8afb7355429971feec45c1,Robyn Karney used to be a critic for,0.0,0.0,0.0,True
+59,5ab7f8d2554299366779407a,In addition to her role in ATL what,1.0,1.0,0.25,False
+59,5ac43d345542997ea680ca38,Mauritius,1.0,1.0,0.225,False
+59,5ac5174355429924173fb59f,What NHL team does Evander Kane play for,0.0,0.0,0.0,True
+59,5ab1ea1a5542993be8fa987d,Michael Leunig,0.0,0.0,0.0,True
+59,5ac4f4255542996feb3fe99d,Which women's lifestyle magazine is published six times,1.0,1.0,0.25,False
+60,5a84b9ab5542997b5ce3ff33,Do Joseph O'Connor and Ernest Moerman share the,1.0,1.0,0.125,False
+60,5ae3b38a5542992e3233c44e,What helmet associated with the Prussian Army typically,0.5,0.5,0.0625,False
+60,5a8c7cf6554299240d9c218e,Are Ulli Lommel and Ludwig Manfred Lommel both,0.0,0.0,-0.07500000000000001,False
+60,5ae2e27155429928c423952a,What is the length of the Powder River,1.0,1.0,0.2,False
+60,5ae601985542996de7b71ae8,When was the French singer songwriter musician actress,1.0,1.0,0.625,False
+60,5ae4117355429970de88d8dc,In what year was Rudyard Kipling born,1.0,1.0,0.625,False
+60,5a7f965b5542995d8a8ddeac,Cassius Marcellus Clay Sr,0.0,0.0,0.0,True
+60,5a763fa95542992d0ec06069,What Attorney General born in 1880 in Massachusetts,0.0,0.0,0.0,True
+61,5ae47eb15542995ad6573d58,What were the numbers of electors chosen by,1.0,1.0,0.5,False
+61,5ae0dd57554299603e418482,Where is Electric Six from Detroit Michigan,1.0,1.0,0.475,False
+61,5adf84605542995ec70e9028,Gregg Rolie and Rob Tyner are musician bands,1.0,1.0,0.7,False
+61,5a7c947f5542990527d554d6,Which American Top 40 host on American Idol,1.0,1.0,0.25,False
+61,5add34045542995b365faaaf,What hospital did Major Masood Sharif Khan Khattak,0.5,0.5,0.25,False
+61,5a85d8705542994c784ddb8a,U S state bordered by the Mississippi River,0.0,0.0,0.0,True
+61,5addfecc5542992200553bd7,UPA production studio 1962 animated musical film Judy,1.0,1.0,0.25,False
+61,5abe38e45542993f32c2a098,Geoff Blum played for the Arizona Diamondbacks who,1.0,1.0,0.875,False
+62,5ac12d1a5542994d76dccd9b,British Grand Prix 3rd place driver nationality,0.0,0.0,0.0,True
+62,5adf9d8b554299025d62a2e4,During what movie was Evan Rachel Wood approximately,0.0,0.0,0.0,True
+62,5a7356ce5542991f29ee2d8a,Who managed both Leicester City and Bolton Wanderers,1.0,1.0,0.125,False
+62,5ae764205542991e8301cc7f,What year did Thomas Hughes the author of,1.0,1.0,0.125,False
+62,5a74ef455542993748c8973d,What is the name of the 135th episode,0.0,0.0,0.0,True
+62,5a8e1e78554299068b959e64,Did both the Grand Bleu de Gascogne and,1.0,1.0,0.75,False
+62,5abff3cc5542997ec76fd47f,Animator type of animation used in the show,0.0,0.0,0.0,True
+62,5a8edaa955429917b4a5bde3,What TV show did Bill Murray a Canadian,0.0,0.0,0.0,True
+63,5a90280c5542995651fb50cd,What other people group besides Celtic Britons and,0.0,0.0,0.0,True
+63,5a7311615542994cef4bc438,What actress plays Amber Gates in Spooks,1.0,1.0,0.125,False
+63,5a773d5c55429966f1a36cc3,Which member of the 3rdeyegirl trio including Hannah,1.0,1.0,0.125,False
+63,5a7c5ff655429935c91b517e,P,0.0,0.0,0.0,True
+63,5a776ab0554299373536026a,What is released first The Anderson Platoon or,1.0,1.0,0.375,False
+63,5abd9feb5542992ac4f382e0,Frank Freshwaters pled guilty to voluntary manslaughter and,0.0,0.0,0.0,True
+63,5a8dfa0c5542995085b37368,What other play did Orson Welles co direct,1.0,1.0,0.25,False
+63,5a764234554299109176e6e6,id Software developed Doom which features the weapon,1.0,1.0,0.25,False
+64,5a873d2255429960ec39b771,Jeffrey Bushell's film Beverly Hills Chihuahua was produced,1.0,1.0,0.375,False
+64,5ab818fc5542990e739ec81e,Who founded Pavel Sukhoi whose design team operated,1.0,1.0,1.0,True
+64,5ac277b855429963665199cb,What was the film producer of The Wrestler,1.0,1.0,0.25,False
+64,5ae640875542995703ce8b47,Which college did the safety Chris Harris who,1.0,1.0,0.25,False
+64,5a8fa235554299458435d6a2,real name of the welsh electronic music producer,0.0,0.0,0.0,True
+64,5a7c8e0355429935c91b5219,What was the name of the cornerback re,1.0,1.0,0.125,False
+64,5a7f14fd55429934daa2fcc6,Who wrote the short story featured in the,0.0,0.0,0.0,True
+64,5adc917f5542994ed6169b92,When was Gerard Greene born,0.0,0.0,0.0,True
+65,5adc231c5542994650320c8a,Does Jack and Coke use lemon rind as,1.0,1.0,0.25,False
+65,5ab1e461554299340b52541b,Are Doc Neeson and John Feldmann performers,1.0,1.0,0.44999999999999996,False
+65,5ae1225755429901ffe4adba,What year did Queen Elizabeth II begin appointing,1.0,1.0,0.125,False
+65,5ac2758155429921a00aaf7e,What person wrote the limited series Rocket Raccoon,1.0,1.0,0.25,False
+65,5a8f99e7554299458435d68e,Which African American writer awarded the PAN Open,1.0,1.0,0.125,False
+65,5a8c0cf25542995e66a4753f,What notable guest appearances did Anthony Warde have,0.0,0.0,0.0,True
+65,5a75fb0555429976ec32bcdb,Robert Walser and Ira Levin are both novelists,1.0,1.0,0.35,False
+65,5ae50b395542993aec5ec11d,In what year was the actor Jamie Kennedy,0.0,0.0,0.0,True
+66,5adfbbb355429942ec259b25,Where was the main campus of Anna University,1.0,1.0,0.125,False
+66,5ab58ae15542992aa134a357,Which topic in the Dear America series took,0.0,0.0,0.0,True
+66,5abc0c9c5542996583600410,What private research university in Pittsburgh Pennsylvania does,1.0,1.0,0.25,False
+66,5a8b50ce55429950cd6afc9a,Who formed the American rock band Hot Hot,1.0,1.0,0.125,False
+66,5a7bd02d554299683c1c62bb,Scott Ditzenberger directs Out of Place,1.0,1.0,0.125,False
+66,5a773d5c55429966f1a36cc3,Which member of 3rdeyegirl including Hannah Welton Donna,1.0,1.0,0.125,False
+66,5ae80b50554299540e5a5701,Marion Ohio is approximately 50 mi north of,1.0,1.0,0.25,False
+66,5ac2ec3d5542990b17b154af,When was the gun invented that chambered the,1.0,1.0,0.875,False
+67,5a7b81b35542997c3ec971d6,James Al Khalili presenter of Chemistry A Volatile,1.0,1.0,0.125,False
+67,5ade025e5542997dc790711e,Which American football game did Malcolm Smith the,0.0,0.0,0.0,True
+67,5a8928a3554299669944a4d4,Victoria Square Adelaide,1.0,1.0,0.5,False
+67,5ae0e2a05542990adbacf6b0,Byron Maxwell a player from the Seattle Seahawks,1.0,1.0,0.375,False
+67,5add21c85542990d50227dfc,Who authored the Only Fools and Horses television,1.0,1.0,0.25,False
+67,5ae233da5542992decbdcc55,In New York City what is the name,0.0,0.0,0.0,True
+67,5ae5408055429908b63265b0,What inter city rival team does Real Sociedad,1.0,1.0,1.0,True
+67,5ac1b00655429963665198ed,What is the population of the town where,0.0,0.0,0.0,True
+68,5ac270615542992f1f2b38c8,Kevin Atherton,0.0,0.0,0.0,True
+68,5a8488c25542992a431d1a46,Who helped found McMenamins one of the top,1.0,1.0,1.0,True
+68,5a74dafe5542996c70cfae1a,Which institution did Robert Flaherty found which was,0.0,0.0,0.0,True
+68,5ae60ec35542996de7b71b12,Argentina player Sergio Ag ero was given the,1.0,1.0,0.125,False
+68,5ab7062e5542992aa3b8c775,Were the Apple I and the TRS 80,1.0,1.0,0.475,False
+68,5ade301e554299728e26c671,Who directed the 2006 drama thriller film in,0.0,0.0,0.0,True
+68,5a8880cc5542993e715ac040,What poem does the national anthem The Star,1.0,1.0,0.25,False
+68,5ae73e0e5542997b22f6a62a,Who created the TV series Wayne Knight plays,0.0,0.0,-0.025,False
+69,5ae7415a5542997b22f6a643,Terry Cunningham,0.0,0.0,-0.05,False
+69,5ab9f60e55429901930fa753,Dr Donald John Pinkava a botanist specializing in,0.0,0.0,0.0,True
+69,5ab2817f554299722f9b4d56,What company produced the first computer Matra or,1.0,1.0,0.875,False
+69,5a8647e35542991e771815f5,Which county in Norway did the first female,1.0,1.0,0.125,False
+69,5a80b42c554299260e20a131,What was the nationality of the English physicist,0.0,0.0,0.0,True
+69,5ab7432a554299110f219ae6,Inblaze Cendrars and Julian Barnes share nationality,1.0,1.0,0.2,False
+69,5a76a59a5542993569682c72,Who was the original executive producer of Sesame,0.5,0.5,0.1875,False
+69,5a8282b155429940e5e1a8e2,Nexus and Girlfriends are both clothing,1.0,1.0,0.35,False
+70,5a830b6f55429940e5e1a94c,Who was the wife of Jean Jacques Favier,0.0,0.0,0.0,True
+70,5a773d5c55429966f1a36cc3,Which drummer from Louisville Kentucky was with 3RDEYEGIRL,1.0,1.0,0.25,False
+70,5add0c405542990d50227da6,Which year did the philosopher A J Ayer,1.0,1.0,0.125,False
+70,5ae0868c5542993d6555eb95,The Big Moo includes an essay by the,0.0,0.0,0.0,True
+70,5ae614205542996de7b71b2c,My Son starred the actor who began his,0.0,0.0,0.0,True
+70,5a7da50b5542995ed0d16650,Which half brother did Thomas Danneberg not dub,1.0,1.0,0.125,False
+70,5add1591554299473435383a,Which time span includes the 2000 Summer Olympic,1.0,1.0,0.625,False
+70,5ae52f835542992663a4f143,What base is located west of West Cracroft,0.0,0.0,-0.07500000000000001,False
+71,5a7a9cea5542990198eaf162,Who wrote the novel Atlas Shrugged by Tom,1.0,1.0,0.2,False
+71,5ae4c0af5542995dadf243d8,E J Singler plays for the Canadian G,0.0,0.0,0.0,True
+71,5a7486ae55429979e2882975,Stephen Mear directed White Noise and was the,0.5,0.5,0.4375,False
+71,5ae72441554299572ea54728,Who released the album Innovative Life The Anthology,0.0,0.0,0.0,True
+71,5adc0f05554299438c868d18,Which Boston based rock band features the song,1.0,1.0,0.075,False
+71,5ab5b65d554299637185c5e1,Who wrote the libretto for Vincenzo Bellini's opera,0.5,0.5,0.1875,False
+71,5a722d8a55429971e9dc9332,Which band mate of Steven Tyler co wrote,1.0,1.0,0.25,False
+71,5ade69dd55429975fa854ec4,Red Hot Chili Peppers,1.0,1.0,0.375,False
+72,5a73abd6554299623ed4ac12,What actor also appeared in My Super Ex,0.0,0.0,0.0,True
+72,5a87d7f45542997e5c09a576,Debbie Harry was American while Kim Tae yeon,1.0,1.0,0.125,False
+72,5adf90cb554299025d62a2c1,Who directed La Roue and Napoleon films,1.0,1.0,0.5,False
+72,5a775f735542994aec3b72b9,Based on the Marvel Studios film directed by,0.5,0.5,0.0625,False
+72,5a84bfed5542992a431d1a99,Mike Scully Al Jean position Simpsons,0.0,0.0,0.0,True
+72,5a7486ae55429979e2882975,Stephen Mear directed White Noise and was the,0.5,0.5,0.1875,False
+72,5a7ccd2255429909bec76812,How many member growers does the cooperative Steve,1.0,1.0,0.625,False
+72,5ac1b90e5542994ab5c67ddf,Who created the series Sykes that Eric Sykes,0.0,0.0,0.0,True
+73,5a77785f5542997042120a75,Which Iowa State University wrestling coach coached Elmadi,1.0,1.0,0.875,False
+73,5abff1be5542994516f45540,Where did the Battle of Saint Gotthard take,1.0,1.0,0.5,False
+73,5ae7bffe554299540e5a5652,Country from which Fr d ric Chopin created,1.0,1.0,0.024999999999999994,False
+73,5abfcb795542993fe9a41e73,who was born when cal ripken jr became,0.0,0.0,0.0,True
+73,5abe3e4055429976d4830a9f,Who originally set the revised version of Theseus,0.0,0.0,-0.025,False
+73,5a88fd3a5542997e5c09a6e7,What country was Fiona Shaw from in Mind,1.0,1.0,0.125,False
+73,5adf67685542992d7e9f9337,Christopher Nolan born in which year,1.0,1.0,0.25,False
+73,5ac01a8a5542992a796dec89,What is the population of American glamour model,0.0,0.0,0.0,True
+74,5a87441355429960ec39b780,What film did Mordecai Lawner star in which,0.0,0.0,0.0,True
+74,5ae527ff5542993aec5ec16a,Who edited Grand Canyon A Different View featuring,0.0,0.0,0.0,True
+74,5a8ddf625542995085b3733d,To whom was US Airways Shuttle sold under,1.0,1.0,0.25,False
+74,5ade8e835542992fa25da7c5,What magazine did Funk Wagnalls merge with Public,1.0,1.0,0.125,False
+74,5a8d23ee55429941ae14df87,What genre was Luc Besson's film Valerian and,1.0,1.0,0.25,False
+74,5a8e162355429917b4a5bd15,When did the Pauley Pavilion first venue of,0.0,0.0,0.0,True
+74,5ae0dd57554299603e418482,Where is Electric Six based,1.0,1.0,0.325,False
+74,5a7c947f5542990527d554d6,Which host of American Top 40 referred to,0.0,0.0,0.0,True
+75,5abb0c3e5542996cc5e49f7f,Birthdate of English television radio and stage actress,1.0,1.0,0.125,False
+75,5a8132bb55429926c1cdad0d,Fernando Casado Arambillet starred in a film that,0.0,0.0,0.0,True
+75,5ae3f7c55542995ad6573cfa,In what year was the actor or actress,0.0,0.0,0.0,True
+75,5a7cefaa554299452d57baa9,When was the Nothing More album that had,1.0,1.0,0.25,False
+75,5a8949835542993b751ca924,Who released their debut album first The Operation,1.0,1.0,0.125,False
+75,5ae2cd835542996483e64a6e,When was General Frederick Townsend Adjutant General of,1.0,1.0,0.125,False
+75,5adf4cd95542995ec70e8fba,Collect information about Grace Jones model who authored,1.0,1.0,0.25,False
+75,5abc4c3d55429959677d6a7d,Which flying ace from the German World War,0.5,0.5,0.1875,False
+76,5ab7b55255429928e1fe3898,Hans Fjellestad,0.0,0.0,0.0,True
+76,5a7dcabb5542990b8f503aad,Who is Bonnie Wright best known for in,1.0,1.0,0.125,False
+76,5ae780d555429952e35ea94b,Nick was the younger brother of Peter and,1.0,1.0,0.25,False
+76,5a7cfc9955429909bec768de,Who was born first Richard Whorf or Anand,0.0,0.0,-0.025,False
+76,5abed8335542997ec76fd37e,What is the name of the U S,0.0,0.0,0.0,True
+76,5ae56810554299546bf82ed2,What international sporting achievement did Thara Kalyan Surbali,1.0,1.0,0.25,False
+76,5abfb37a5542990832d3a1c3,Nationality Listen features collaborations with an Irish rock,0.0,0.0,0.0,True
+76,5ae3cb655542992f92d82371,Which actress was married to John Travolta in,0.0,0.0,0.0,True
+77,5ade89835542992fa25da7b4,What album did Dido release an internationally successful,1.0,1.0,0.25,False
+77,5a89f5fe55429970aeb701b3,Who released an EP on April 20 1962,0.0,0.0,0.0,True
+77,5a7cee9e554299683c1c63e4,What Is Property,1.0,1.0,0.875,False
+77,5ae02082554299025d62a419,What was Colin Murray's title at the 2007,1.0,1.0,0.25,False
+77,5ae4ab4f55429913cc2044c6,What British multinational owns Holiday Inn in New,1.0,1.0,0.625,False
+77,5a7317fe5542994cef4bc454,Which of the Visions cast members was born,0.0,0.0,-0.07500000000000001,False
+77,5a8c78795542995e66a4760a,National Institute of Standards and Technology is located,0.0,0.0,0.0,True
+77,5a873d2255429960ec39b771,Who produced the film Beverly Hills Chihuahua based,1.0,1.0,0.25,False
+78,5ae22e1d554299234fd04417,Langley Virginia,1.0,1.0,0.85,False
+78,5ab9f60e55429901930fa753,Dr Donald John Pinkava as a botanist specializing,0.0,0.0,0.0,True
+78,5ab1ea1a5542993be8fa987d,Album Cover Art Author Michael Leunig,0.0,0.0,0.0,True
+78,5a74765e55429974ef308c04,Gareth Evans and Michael Winner both worked as,1.0,1.0,0.15000000000000002,False
+78,5a9022085542990a98493593,Werner Baumbach designed the German bomber whichused the,1.0,1.0,0.25,False
+78,5a8122295542995ce29dcbbe,Which Lithuanian painter and writer is the source,1.0,1.0,0.25,False
+78,5ae752955542991e8301cc61,Castle Location Forfar Angus Scotland,0.0,0.0,0.0,True
+78,5ae0524f55429942ec259c6f,William Faulkner was from Oxford Mississippi while James,0.0,0.0,0.0,True
+79,5a9048fe5542995651fb5106,Who was the chief executive of Chase Manhattan,0.0,0.0,0.0,True
+79,5a7af85655429927d897bf24,Daniele Negroni born in 1995 was the female,0.0,0.0,0.0,True
+79,5a89ede15542992e4fca848a,Where was David Gates born,0.0,0.0,-0.07500000000000001,False
+79,5ab600d6554299110f2199b8,What movies did Holger Madsen and Tony Scott,1.0,1.0,0.125,False
+79,5ac02cbc5542996f0d89cb4d,Who directed Listen to Britain and what was,1.0,1.0,0.125,False
+79,5a8eff665542995b44241f1f,Civil parish Murton Eden District Cumbria England,1.0,1.0,0.375,False
+79,5ae4881355429913cc20448f,Who is Johann Christian Fischer a German composer,1.0,1.0,0.375,False
+79,5ae47eb15542995ad6573d58,What electors were chosen by citizens in the,1.0,1.0,0.5,False
+80,5ae62dc855429929b0807aed,When did the show starring Shannon Sharpe premiere,1.0,1.0,0.125,False
+80,5ae1805955429901ffe4aec7,Were Thomas Berger and H L Davis esteemed,1.0,1.0,0.625,False
+80,5a7e35295542997cc2c47533,What is the capital city of Innsbruck in,1.0,1.0,0.75,False
+80,5a738281554299623ed4abc4,Area code 904,0.0,0.0,0.0,True
+80,5adeacc455429939a52fe946,Which country does the longest numbered road the,1.0,1.0,1.0,True
+80,5adf81e15542995534e8c7d6,Dmitri Radchuk,0.0,0.0,0.0,True
+80,5ab36f5f55429976abd1bca6,Johnny Mathis,0.0,0.0,0.0,True
+80,5a72253555429971e9dc92e3,Which film starring Breckin Meyer also directed by,0.0,0.0,0.0,True
+81,5ae23bcd5542992decbdcc98,In which country was Kartam Joga a political,0.0,0.0,0.0,True
+81,5ae62e6e5542992ae0d16267,Aristotle ancient Greek philosopher and scientist born in,1.0,1.0,0.625,False
+81,5a87ed9d5542993e715ac011,Mildred Gordon Undercover Cat,0.5,0.5,0.125,False
+81,5ab856dd55429934fafe6d6e,What is the name of Warner Bros animation,1.0,1.0,0.5,False
+81,5ae1e7ab5542997f29b3c191,AL Central team Joey Gathright played for,0.0,0.0,0.0,True
+81,5adcd29a5542992c1e3a241d,What year was Russell Wilson born for the,1.0,1.0,0.375,False
+81,5ac2886a5542992f1f2b38ec,What year did Times Beach Missouri town located,1.0,1.0,0.25,False
+81,5a7fb5805542992e7d278d2c,Title Antonie van Leeuwenhoek,1.0,1.0,0.325,False
+82,5adbf23a55429944faac23c5,Terry Fator headlines at Wynn Las Vegas resort,1.0,1.0,0.125,False
+82,5a7ca6b6554299683c1c6326,Which award did Andrei Tarkovsky's 3rd film win,0.0,0.0,0.0,True
+82,5ae145e7554299422ee99656,Queen of Scots,1.0,1.0,0.625,False
+82,5a8c78795542995e66a4760a,National Institute of Standards and Technology United States,0.0,0.0,0.0,True
+82,5ae1904a554299492dc91b42,Queen who launched Dannebrog also a queen for,1.0,1.0,0.875,False
+82,5ab2817f554299722f9b4d56,Which computer was developed first the Matra or,1.0,1.0,0.625,False
+82,5a8007e95542992e7d278de6,What music venue distinct from Gerde's Folk City,0.0,0.0,0.0,True
+82,5ab690f5554299710c8d1ed2,Which university did Timothy Gerard Grunhard serve as,0.0,0.0,0.0,True
+83,5ac19a455542994ab5c67d8f,Which genus of plant is native to Southern,0.0,0.0,0.0,True
+83,5ab7f8d2554299366779407a,In addition to her role in ATL what,1.0,1.0,0.5,False
+83,5ac11e84554299294b2190aa,Who is the singer of 'Mamo' known for,0.5,0.5,0.1375,False
+83,5adbfe3755429947ff1738a2,2013 Pacific typhoon season had how many Category,0.0,0.0,0.0,True
+83,5ade00a15542997545bbbdf5,Florida county where Lynn D Stewart opened the,0.0,0.0,0.0,True
+83,5adbff7755429947ff1738a8,Ghost town Lost Cove location river distance,0.0,0.0,0.0,True
+83,5ae76cd555429952e35ea911,What year did Mark Wahlburg star in The,1.0,1.0,0.625,False
+83,5a8a377c5542992d82986f01,What man found Namesys in 2004 that was,1.0,1.0,0.25,False
+84,5ae3b38a5542992e3233c44e,Helmet typically associated with the Prussian Army replaced,1.0,1.0,0.125,False
+84,5ae7415a5542997b22f6a643,Who directed the movie for which Wicked Games,0.0,0.0,-0.1,False
+84,5ab2ba535542991669774076,What film studio produced both The Love Bug,1.0,1.0,0.125,False
+84,5a754e5b55429916b01642f0,What occupation are Dan Bejar and Stacey McClean,1.0,1.0,0.625,False
+84,5ae00cc5554299025d62a3c7,Johnny Harris Psylocke film Jawbone,0.0,0.0,0.0,True
+84,5ae07a4655429924de1b70d3,Which university did Marcus Jackson attend for his,0.0,0.0,-0.1,False
+84,5a85f8a85542997b5ce4003d,What Canadian film producer along with Rob and,1.0,1.0,0.125,False
+84,5ae12773554299422ee99611,What is the capital of West Virginia,1.0,1.0,0.625,False
+85,5a722d8a55429971e9dc9332,Which band mate of Steven Tyler co wrote,1.0,1.0,0.125,False
+85,5ade503655429939a52fe87e,Given Cindy Williams' role as an award winning,0.0,0.0,0.0,True
+85,5a7a21c25542990198eaf098,Jenga vs 30 Seconds,1.0,1.0,0.375,False
+85,5addfecc5542992200553bd7,1962 film musical Gay Purr ee Judy Garland,0.0,0.0,0.0,True
+85,5ac550fb5542993e66e82302,How many tropical storms were in the 2014,1.0,1.0,0.5,False
+85,5a89cfa35542993b751ca99d,Who did Friedrich Schiller write Maria Stuarda based,0.0,0.0,0.0,True
+85,5adf67685542992d7e9f9337,Christopher Nolan director born in which year,1.0,1.0,0.25,False
+85,5ac4d1955542996feb3fe947,Which Australian Model was the co host for,0.5,0.5,0.4375,False
+86,5adfa691554299025d62a323,Who has more solo albums Scott Stapp or,0.0,0.0,0.0,True
+86,5ae09f015542993d6555ebc5,What Japanese manga series title Kingdom Hearts featured,0.0,0.0,-0.1,False
+86,5add3aef5542995b365faac9,What year was the documentary 'Apollo 13' directed,0.0,0.0,0.0,True
+86,5ae5ac64554299546bf82f1b,When was the American television sportscaster known for,1.0,1.0,0.125,False
+86,5ab8360755429934fafe6d16,Who is the author of the children's book,0.0,0.0,0.0,True
+86,5ae7bffe554299540e5a5652,Country of origin for Fr d ric Chopin's,1.0,1.0,0.02500000000000001,False
+86,5ae29566554299495565dad4,Parody of French novelist Gabrielle Suzanne Barbot de,0.5,0.5,0.125,False
+86,5a7720d65542993569682ce0,Which composer is considered the founder of the,0.0,0.0,0.0,True
+87,5ae136865542997b2ef7d130,In what year did Constantine Samuel Rafinesque settle,1.0,1.0,0.125,False
+87,5a7f6fc75542995d8a8dde6c,Common industry shared by Larry Clamage and George,1.0,1.0,0.35,False
+87,5ae2e660554299492dc91c7e,Who produced the 1983 American war comedy film,0.0,0.0,0.0,True
+87,5a78d482554299029c4b5ead,Which prominent English courtier collaborated with Lucas Vorsterman,0.0,0.0,0.0,True
+87,5a77af5f55429967ab10522c,Who was nicknamed Sergio because his signature style,1.0,1.0,0.125,False
+87,5ae4a1a85542995ad6573dd3,What county contains the unincorporated town where Battle,0.0,0.0,-0.1,False
+87,5a83772e5542993344746015,Which well known Major League Baseball player set,0.0,0.0,0.0,True
+87,5aba635155429939ce03dcba,Barley wine is a style of dark beer,1.0,1.0,0.5,False
+88,5a8f57ba554299458435d5c6,What other occupations did Jane Campion hold,0.0,0.0,0.0,True
+88,5a7e1ada5542995ed0d16697,Frank H Reid,0.0,0.0,0.0,True
+88,5adea2c85542997c77adee94,Which American jazz blues soul and gospel singer,0.0,0.0,0.0,True
+88,5ab820785542990e739ec834,Which Cathedral is the seat of the Bishop,0.0,0.0,0.0,True
+88,5a8be51d5542997f31a41def,What are the cover songs performed by Dwight,0.0,0.0,0.0,True
+88,5abb08105542996cc5e49f58,What is the name of the American telecommunications,0.0,0.0,0.0,True
+88,5abd348955429924427fcf43,Which film is a spoof on The Blue,0.0,0.0,0.0,True
+88,5a866f3755429960ec39b6a4,United States War When Midewin National Tallgrass Prairie's,0.0,0.0,0.0,True
+89,5a8c4b72554299240d9c2108,Which countries share borders with the Finnish Party,1.0,1.0,0.375,False
+89,5ae60ec35542996de7b71b12,What was the date range for the 2007,0.0,0.0,0.0,True
+89,5ade05185542997545bbbe23,Which writer Alice Munro or T F Powys,1.0,1.0,0.125,False
+89,5a851f425542997175ce1f91,How to Survive a Plague includes footage of,0.0,0.0,0.0,True
+89,5ab7432a554299110f219ae6,Blaise Cendrars Julian Barnes nationality difference,1.0,1.0,0.225,False
+89,5ab2c086554299545a2cfa55,What American actor played Isaiah Mustafa in the,1.0,1.0,0.125,False
+89,5abd664b55429933744ab7b1,What Disney produced show appeared on ABC and,0.0,0.0,0.0,True
+89,5ab431e8554299753aec5a62,Who created The Chronicles of Riddick,0.0,0.0,0.0,True
+90,5a8dba01554299068b959ddf,What country of origin do Patrick Brice and,0.0,0.0,0.0,True
+90,5a8a02585542992d82986e4c,What is the release date for One More,1.0,1.0,0.375,False
+90,5a7cc3ad55429909bec767f8,Title Rain,1.0,1.0,0.225,False
+90,5abbbd0f55429931dba144d5,What was Maurice Hines known for,0.0,0.0,-0.125,False
+90,5ab1e4ca5542993be8fa9873,Which game Mall Madness or Halma has more,1.0,1.0,0.25,False
+90,5ade4b7f55429939a52fe877,Which 2004 American black comedy thriller film directed,0.0,0.0,0.0,True
+90,5a8e1e78554299068b959e64,Did both Grand Bleu de Gascogne and Norwegian,1.0,1.0,0.25,False
+90,5ac1be9e5542994ab5c67df5,Return the title of the 1976 film in,1.0,1.0,0.125,False
+91,5a8af02355429950cd6afc16,What is the Guardian Prize winner associated with,1.0,1.0,0.25,False
+91,5a83473055429954d2e2ec7c,Based on the 1983 to 1995 background provided,0.0,0.0,0.0,True
+91,5adf199a5542995534e8c74b,Timothy Edward Howard held the office of Indiana,1.0,1.0,0.375,False
+91,5aba5b28554299232ef4a2ac,School founded by John Incent in which year,0.0,0.0,-0.1,False
+91,5abc593f554299700f9d7884,Martin Jol's previous team before joining AFC Wimbledon,1.0,1.0,0.125,False
+91,5adfd80455429906c02daa66,Which genus originates from Australia Loropetalum or Hardenbergia,1.0,1.0,0.55,False
+91,5a7a41055542990783324edf,Which organization produced Movin' featuring Brandon Caskey an,1.0,1.0,0.75,False
+91,5a77798e5542997042120a7f,Who is best known as the frontman of,0.0,0.0,0.0,True
+92,5ab53557554299637185c50b,What was Ted Hughes' year of becoming Poet,0.5,0.5,0.0625,False
+92,5ac178375542994ab5c67d59,Robert Altman or Vittorio De Sica who was,1.0,1.0,0.875,False
+92,5a7d077e55429907fabef0ad,Bob Dylan authored the American folk song on,0.0,0.0,0.0,True
+92,5ab48b455542991779162cd2,University of Wisconsin Madison campus acreage,1.0,1.0,0.125,False
+92,5adccbae5542990d50227d26,Which actress starred in the film Signs besides,1.0,1.0,0.1,False
+92,5ab7c4da5542991d322237b9,Barscobe Castle used stone from Threave Castle which,1.0,1.0,0.225,False
+92,5ab417e75542996a3a969f2d,What single was featured on by JP Cooper,0.5,0.5,0.125,False
+92,5a78ff4e55429974737f793d,What is the name of the 1986 film,0.0,0.0,0.0,True
+93,5ae47eb15542995ad6573d58,Citizens chose how many electors who pledged to,1.0,1.0,0.375,False
+93,5a714fe25542994082a3e7b5,Which musical romantic comedy featured Julie Andrews and,0.5,0.5,0.4375,False
+93,5abc1afd5542993a06baf883,DICE Los Angeles,0.0,0.0,0.0,True
+93,5a8ddf625542995085b3733d,To whom was the operational US Airways Shuttle,1.0,1.0,0.5,False
+93,5add52965542990dbb2f7e2b,What year did progressive rock band Rush form,1.0,1.0,0.225,False
+93,5ab58f39554299488d4d99d9,What is the name of the professional racing,0.0,0.0,0.0,True
+93,5a7453a255429974ef308bd7,What brand name devised by Lexicon Branding has,0.0,0.0,0.0,True
+93,5adf199a5542995534e8c74b,Query 1 Tim Edward Howard Indiana State Senate,1.0,1.0,0.375,False
+94,5a82308f5542995ce29dccd1,Supertramp Ramport Studios Sin After Sin Judas Priest,1.0,1.0,0.125,False
+94,5a74ab2455429916b01641b8,Which presidential officer serves as the chief executive,0.0,0.0,0.0,True
+94,5a7524635542996c70cfae98,What 2005 French psychological thriller features Belgian actress,0.0,0.0,0.0,True
+94,5a77785f5542997042120a75,Which college wrestling coach from the National Wrestling,1.0,1.0,1.0,True
+94,5a8e26f1554299068b959e6f,Alfonso Poncho Herrera starred in American Horror Story,0.0,0.0,0.0,True
+94,5a81cc0355429926c1cdad7c,Are these both Istanbul landmarks,1.0,1.0,0.125,False
+94,5a7f14fd55429934daa2fcc6,The Devotions released a song in 1961 about,0.0,0.0,-0.025,False
+94,5a732a3555429901807daf9d,Query When was Eric Whitacre composed of Lux,1.0,1.0,0.07500000000000001,False
+95,5ac1c74f554299636651990b,Who was Ray Bradbury the American author and,1.0,1.0,0.25,False
+95,5ae2cd835542996483e64a6e,Query When was the General of the American,1.0,1.0,0.125,False
+95,5ac25f685542992f1f2b3889,Nationality of Lana Turner's co star in The,0.0,0.0,0.0,True
+95,5adbfe3755429947ff1738a2,In the 1997 Pacific typhoon season how many,1.0,1.0,0.125,False
+95,5a851daf5542994c784ddb00,Who does Lerman play in american history x,0.0,0.0,0.0,True
+95,5a883eb55542994846c1ce5d,Do Sydney Freeland and Genndy Tartakovsky engage in,1.0,1.0,0.375,False
+95,5ae3c3695542991a06ce9a1e,Which college did Wil Lutz from the New,0.0,0.0,0.0,True
+95,5ae697095542996d980e7c27,What was the population at the 2010 census,0.0,0.0,0.0,True
+96,5ab7b55255429928e1fe3898,Hans Fjellestad produced the documentary film Moog in,0.0,0.0,0.0,True
+96,5ae32d535542990afbd1e0c2,Year of birth for Bruce Geller executive producer,1.0,1.0,0.125,False
+96,5ac037915542996f0d89cb65,Frank W Cox High School is a secondary,0.0,0.0,-0.1,False
+96,5ab84ce355429916710eb024,Song from Jessica Mauboy's album Beautiful promoted at,0.0,0.0,0.0,True
+96,5ab9f60e55429901930fa753,Dr Donald John Pinkava occupying what position within,0.0,0.0,0.0,True
+96,5a8f9b2b5542997ba9cb32e4,Steve Cram won how many Olympic medals during,1.0,1.0,0.125,False
+96,5a8c75085542996e8ac88ab5,Query When did the composer of Alzira Giuseppe,1.0,1.0,0.3,False
+96,5a74b41955429929fddd84bf,Which actress from The Andy Griffith Show also,1.0,1.0,0.875,False
+97,5a811cea55429903bc27b92e,Miss Guatemala 2015 contestants compete against others for,1.0,1.0,0.125,False
+97,5a8ce886554299585d9e3761,Which artist's fourth studio album included the guest,0.0,0.0,-0.025,False
+97,5ab7aeec5542992aa3b8c833,Composer of letter on ability to perform C,0.0,0.0,0.0,True
+97,5ae12a0e5542990adbacf724,Mortal Engines,0.0,0.0,0.0,True
+97,5ab1e4ca5542993be8fa9873,Which game among Mall Madness and Halma has,1.0,1.0,0.375,False
+97,5adee8685542993344016bb7,Neighborhood of Upper Manhattan New York City nearest,0.5,0.5,0.25,False
+97,5ab856dd55429934fafe6d6e,What is the name of this animation division,1.0,1.0,0.625,False
+97,5a8949835542993b751ca924,Who released their debut album first The Operation,1.0,1.0,0.375,False
+98,5ab9928e554299743d22eb7a,The debut single by the Knack which Eldrtich,1.0,1.0,0.625,False
+98,5ac4f6075542995c82c4ad87,Carson's and Roses Discount Store features anchor stores,1.0,1.0,0.125,False
+98,5ae32586554299495565db40,Country Dominican Republic,1.0,1.0,0.125,False
+98,5ab3ac2d554299753aec5981,What other prominent member of the American Bison,0.0,0.0,0.0,True
+98,5abfb37a5542990832d3a1c3,Listen features collaborations with an Irish rock band,0.0,0.0,0.0,True
+98,5abd199f55429933744ab722,Chicago's Second City comedy club,1.0,1.0,0.125,False
+98,5a7e20d15542995ed0d166a1,In what state was the architect of the,1.0,1.0,0.75,False
+98,5ab705375542991d32223757,Vikram Nayanthara and Nithya Menen in Iru Mugan,1.0,1.0,0.125,False
+99,5a8fa235554299458435d6a2,What is Boaz van de Beatz's full name,0.0,0.0,0.0,True
+99,5ae20ccf5542997283cd2375,Which division do the Miami Dolphins play in,1.0,1.0,0.5,False
+99,5a7cfc9955429909bec768de,Who was born first Richard Whorf or Anand,0.0,0.0,0.0,True
+99,5ae2b3275542992decbdcd75,Content of Kath Pettingill,1.0,1.0,0.375,False
+99,5a7491be55429979e288298c,Who was the executive in charge of production,0.0,0.0,0.0,True
+99,5adc14cd554299438c868d47,Are Nikos Koundouros and Curtis Hanson both film,0.0,0.0,-0.05,False
+99,5a85b5fd5542994c784ddb58,Liran Shoshan,0.0,0.0,0.0,True
+99,5a7b762555429927d897bfd5,What year was the competition for Diver code,0.0,0.0,0.0,True
+100,5ae136865542997b2ef7d130,What year did Constantine Samuel Rafinesque settle in,1.0,1.0,0.25,False
+100,5ab7f8d2554299366779407a,In addition to her role in ATL what,1.0,1.0,0.125,False
+100,5ade542a5542992fa25da74e,Where was Eduard Geyer's last team coached by,0.0,0.0,0.0,True
+100,5a83639a5542996488c2e433,Annetenna,0.0,0.0,0.0,True
+100,5a7db2d25542990b8f503a33,Joe Anderson born 26 March 1982 is an,0.0,0.0,0.0,True
+100,5a7d9d2a5542995f4f40228e,Lynn McGruder attended college in Oklahoma,0.0,0.0,-0.125,False
+100,5ae5de5e554299546bf82fa7,What new policy suspended Rafael Palmeiro,1.0,1.0,0.5,False
+100,5a86596955429960ec39b66d,Favre Lake is in which Nevada county,0.0,0.0,-0.07500000000000001,False
+101,5ac2476755429951e9e68520,Did Yasushi Akutagawa son of Ryunosuke Akutagawa also,0.0,0.0,0.0,True
+101,5a811cea55429903bc27b92e,Miss Guatemala 2015 had 12 contestants compete for,1.0,1.0,0.25,False
+101,5ac25f685542992f1f2b3889,What was the nationality of the character actress,0.0,0.0,-0.05,False
+101,5a7da83e5542995f4f4022a8,What Emperor established the Order of Saint Anastasia,1.0,1.0,0.5,False
+101,5a763fa95542992d0ec06069,Franklin Pierce born in 1880 in Massachusetts served,1.0,1.0,0.25,False
+101,5ac38cea554299741d48a28c,What indoor arena facility will MGM Grand be,0.0,0.0,0.0,True
+101,5ab943ca554299743d22ea9a,Finding the location that was founded in 1950,0.0,0.0,0.0,True
+101,5adebcd0554299728e26c7a0,What is the number of full time undergraduate,0.0,0.0,0.0,True
+102,5ac25fc65542992f1f2b388c,Madiba Riddim appeared on the playlist More Life,1.0,1.0,0.1,False
+102,5a72e73f5542992359bc31c8,Lake Columbia Basin Herald,0.0,0.0,0.0,True
+102,5ae6024a5542996de7b71aec,Where is the current home of the artist,0.0,0.0,0.0,True
+102,5a8f97fd55429918e830d289,What distinction did U S Representative John Conyers,1.0,1.0,0.625,False
+102,5abf7fe55542994516f454b8,Which airport is located in North Dakota Grand,0.0,0.0,0.0,True
+102,5ab7f5c35542992aa3b8c892,Which Serbain footballer scored the winning goal in,1.0,1.0,0.875,False
+102,5a73946355429978a71e9034,Who was born first Richard Z Kruspe or,1.0,1.0,0.875,False
+102,5a74ab2455429916b01641b8,Tom J Donohue,0.0,0.0,0.0,True
+103,5a8dd4f8554299068b959dfb,Who starred in Gangster 2014 film which featured,0.0,0.0,0.0,True
+103,5a7d1aab5542990527d5554d,What is the birthdate of the Australian kickboxer,1.0,1.0,0.875,False
+103,5abbcebf554299642a094b4c,What is the name of the group that,0.0,0.0,0.0,True
+103,5a82f1b455429966c78a6aa6,Who served as the Science Advisor to the,0.0,0.0,0.0,True
+103,5ae706195542995703ce8bbe,Sidi Kaddour El Alamy founded the sufi zawiyya,0.0,0.0,0.0,True
+103,5a8922a855429938390d403b,Which Canadian born Australian politician served as a,0.0,0.0,0.0,True
+103,5ab9bd25554299753720f842,What language family does Ho Chunk belong to,1.0,1.0,0.42500000000000004,False
+103,5adf67685542992d7e9f9337,Christopher Nolan,1.0,1.0,0.75,False
+104,5ae72e005542991e8301cba4,King of the Jungle song was written by,0.0,0.0,0.0,True
+104,5abb16a15542996cc5e49f9c,Which Pakistani channel that first aired in what,1.0,1.0,0.125,False
+104,5ae3b4e25542990afbd1e1aa,What professor authored the book Fashionable Nonsense,1.0,1.0,0.575,False
+104,5ab572fd554299494045efd8,Michigan US Route 12 Benton Harbor,0.0,0.0,0.0,True
+104,5a78df4755429974737f78e8,Robert A Kindler's employer Morgan Stanley headquarters in,1.0,1.0,0.0,False
+104,5ae7f8205542994a481bbe53,What city's census includes Fountain Hill Pennsylvania as,1.0,1.0,0.25,False
+104,5a8253d6554299676cceb266,When does the recorder of Gene Watson's Got,1.0,1.0,0.125,False
+104,5a7f14fd55429934daa2fcc6,Which short story writer authored the poem referenced,0.0,0.0,0.0,True
+105,5a78f79e554299078472776f,What film directed by Quentin Tarantino was honored,1.0,1.0,0.125,False
+105,5ab93ee2554299131ca422df,State where the Hayden Geological Survey named Whistler,1.0,1.0,0.5,False
+105,5ab326d4554299194fa9357f,What album was the song Gentlemen on,0.0,0.0,0.0,True
+105,5a7ba146554299294a54aa3b,Cleveland Centennial half dollar,1.0,1.0,0.125,False
+105,5ab70d2f5542993667793f19,Query When was racquetball added to the Pan,1.0,1.0,0.375,False
+105,5ae7764d554299540e5a55ac,Which actress reprised her Peep Show role in,1.0,1.0,0.25,False
+105,5adf3f845542993a75d2644a,Texas,0.0,0.0,0.0,True
+105,5ab9672655429970cfb8eabd,Which industry do Richard Hawley and Chicago's Catherine,0.3,0.5,0.06249999999999999,False
+106,5adc9003554299438c868dfc,What was the population of Bronson Michigan in,0.0,0.0,0.0,True
+106,5a7f14fd55429934daa2fcc6,Who wrote the short story on which The,0.0,0.0,0.0,True
+106,5adec50555429975fa854f86,Are Donggang and Yan'an part of the same,1.0,1.0,0.475,False
+106,5a764a285542992d0ec0608e,Which post hardcore band is Puddle of Mudd,1.0,1.0,0.75,False
+106,5a873d2255429960ec39b771,WHAT Studio produced THE BEVERLY HILLS CHIHUAHUA,1.0,1.0,0.375,False
+106,5ac52e4c5542994611c8b3f7,What single from Desolation Boulevard was written and,0.0,0.0,0.0,True
+106,5ade05185542997545bbbe23,Which novelist Alice Munro or T F Powys,1.0,1.0,0.125,False
+106,5a7387ee55429908901be2e7,The producer of Non Stop starring Liam Neeson,1.0,1.0,0.25,False
+107,5a8b50ce55429950cd6afc9a,Which American rock band from New York City,0.0,0.0,0.0,True
+107,5a7486ae55429979e2882975,What choreographer directed White Noise and was the,0.5,0.5,0.3125,False
+107,5ac2476755429951e9e68520,Were Ry nosuke Akutagawa and Carl Sagan both,0.0,0.0,0.0,True
+107,5ae77b6f5542994a481bbd0f,Which airline merged with the company founded by,0.0,0.0,0.0,True
+107,5ae5cd4155429929b08079a0,Abdoulaye Fall Senegalese professional footballer plays for Spanish,0.0,0.0,0.0,True
+107,5a7ba8665542995eb53be982,When did the Battle of Arnhem occur for,1.0,1.0,0.25,False
+107,5a8c585d554299653c1aa044,What other female did Jeremy Brock direct in,0.0,0.0,0.0,True
+107,5ae49bf955429970de88d9d9,Sunvalley Shopping Center,0.0,0.0,0.0,True
+108,5ab373d6554299233954ff53,Is Ageratum geus related to Orontium in the,1.0,1.0,0.625,False
+108,5ab2af2955429929539467ef,President of the Jury for the Cannes Film,0.5,0.5,0.0625,False
+108,5a8a30a555429930ff3c0ceb,What common profession do Fred Guiol and Stuart,0.0,0.0,-0.1,False
+108,5ae65f5f5542996d980e7b26,What is Margot Sanger Katz's current employer before,0.0,0.0,0.0,True
+108,5a7f3fa355429934daa2fd48,Which 1990 psychological horror film inspired Escape from,0.0,0.0,0.0,True
+108,5a81564155429938b6142339,What American actress starred in the 1997 romantic,0.0,0.0,0.0,True
+108,5ae615875542996de7b71b3c,When was Tom Coburn the father of Sarah,1.0,1.0,0.25,False
+108,5ae113fc55429920d52342c2,What coat of arms did Charles II of,0.0,0.0,0.0,True
+109,5a7e928355429934daa2fc34,Query Which movie produced by Uri Singer stars,1.0,1.0,0.75,False
+109,5ac02565554299012d1db5bc,World War II established functioned as a World,0.0,0.0,0.0,True
+109,5add0c405542990d50227da6,The philosopher A J Ayer is born in,1.0,1.0,0.125,False
+109,5ae0868c5542993d6555eb95,The Big Moo includes an essay by the,0.0,0.0,0.0,True
+109,5a887799554299206df2b296,Which character in the TV series Doctor Who,1.0,1.0,0.125,False
+109,5ac159f55542991316484af4,What bird species within the Numididae family specifically,1.0,1.0,0.875,False
+109,5ae682445542996d980e7bb7,Who developed the MMR vaccine and was born,1.0,1.0,0.375,False
+109,5ae3b4e25542990afbd1e1aa,What professor of mathematics authored the book Fashionable,1.0,1.0,0.375,False
+110,5a7c34d35542996dd594b8d6,What group did Santander Group merge with,1.0,1.0,0.375,False
+110,5a7cb8585542996dd594b9ba,What team's name derived from the reputed skill,0.0,0.0,0.0,True
+110,5ab71062554299110f219aab,What is the nickname of Art Rooney founder,1.0,1.0,0.125,False
+110,5ac2843c5542992f1f2b38e6,Robert Grosvenor 1st Marquess of Westminster was the,0.0,0.0,-0.15000000000000002,False
+110,5adc887c554299438c868ddf,Which actor besides Ra l Juli in Rambo,0.0,0.0,-0.025,False
+110,5a7b6d2355429931da12caab,Based on the retrieved information Michael Quercio the,0.0,0.0,0.0,True
+110,5ae128d85542990adbacf720,Who owns and operates the hotel where events,0.0,0.0,0.0,True
+110,5a89011d55429938390d4028,Movie about three brothers starred Brad Pitt and,0.0,0.0,0.0,True
+111,5ac0220a5542996f0d89cb2e,Kate Lonergan darted on to television in 1989,0.0,0.0,0.0,True
+111,5ac28ce65542996773102584,Joseph Morgan best known for roll in CW,0.0,0.0,0.0,True
+111,5a851daf5542994c784ddb00,Which actor played Joseph Mazzello in the film,0.0,0.0,0.0,True
+111,5ae289cc554299495565da9e,Garland or wreath used in Hawaiian statewide celebration,0.8,1.0,0.1,False
+111,5a8f57ba554299458435d5c6,What other jobs did Neill Blomkamp hold besides,0.0,0.0,0.0,True
+111,5a7cfd1055429907fabef091,What are the common occupations of Coleman Francis,0.0,0.0,-0.025,False
+111,5a75e02155429976ec32bc5d,Marylebone Cricket Club MCC Colin Milburn team,1.0,1.0,0.25,False
+111,5a8f97fd55429918e830d289,What distinction did John Conyers hold for drawing,1.0,1.0,0.625,False
+112,5a7cc3ad55429909bec767f8,Title Rain,1.0,1.0,0.25,False
+112,5ab7062e5542992aa3b8c775,Apple I and TRS 80 released by Apple,1.0,1.0,0.475,False
+112,5a7486ae55429979e2882975,Which choreographer won the 2015 Laurence Olivier Award,0.5,0.5,0.25,False
+112,5a7338e95542994cef4bc4d9,What village on the Grantham to Lincoln Line,1.0,1.0,0.125,False
+112,5abdc87455429965af743e3d,After finishing Conquest the renowned British character actor,1.0,1.0,0.25,False
+112,5ab53557554299637185c50b,In what year did British poet Ted Hughes,0.5,0.5,0.1875,False
+112,5ae5c7325542996de7b71a17,What is the current manager of Fivemiletown United,0.0,0.0,0.0,True
+112,5a7ba80f554299294a54aa6b,Where was the opera Aida that Vladimir Galouzine,1.0,1.0,0.125,False
+113,5ab574ce554299488d4d998d,What Malaysian Australian screenwriter and producer was involved,1.0,1.0,0.5,False
+113,5a8395d05542992ef85e231c,What was the name of the third album,0.0,0.0,0.0,True
+113,5a84b7685542997b5ce3ff26,Which 1996 crime thriller with an ensemble cast,1.0,1.0,0.125,False
+113,5adde42c5542990dbb2f7ee4,Tanhaiyan Naye Silsilay is aired on ARY Digital,0.0,0.0,-0.15000000000000002,False
+113,5adcb9035542994734353780,Gaius Cassius Longinus was a Roman senator a,1.0,1.0,0.625,False
+113,5ab48b455542991779162cd2,University of Wisconsin Madison,1.0,1.0,0.125,False
+113,5a7a23bf5542996c55b2dd23,Herk Harvey or Jack Arnold who was born,0.0,0.0,0.0,True
+113,5ac17d0f5542996f0d89cc88,In war certain combatants are denied humanitarian protections,1.0,1.0,0.4375,False
+114,5a8eff665542995b44241f1f,Where is the council located in the Eden,1.0,1.0,0.375,False
+114,5a8b43a555429949d91db51b,What was the population in 2010 of the,0.0,0.0,0.0,True
+114,5a79b6d3554299029c4b5f6c,When was the Russian librettist Modest Ilyich Tchaikovsky,1.0,1.0,0.75,False
+114,5a8637725542991e771815c3,What 1959 American thriller directed by Alfred Hitchcock,1.0,1.0,0.5,False
+114,5ade301e554299728e26c671,Who directed the 2006 drama thriller film in,0.0,0.0,-0.025,False
+114,5ae4c0d155429960a22e01b2,What Formula One team did Sebastian Vettel drive,1.0,1.0,0.625,False
+114,5ae141c0554299422ee99647,What year did King Edward VIII officially open,1.0,1.0,0.5,False
+114,5ac1bfd85542994ab5c67dfb,Operation Epsilon German scientists Space race U S,1.0,1.0,0.125,False
+115,5ae3b38a5542992e3233c44e,Brodie helmet replaced by steel helmet during World,0.5,0.5,0.0625,False
+115,5a81285f55429903bc27b936,What profession is practiced by both Craig Serling,1.0,1.0,1.0,True
+115,5a8ddf625542995085b3733d,To which company did the shuttle service formerly,1.0,1.0,0.5,False
+115,5ac3e0a35542991943173889,Freddie Mercury led which rock band,0.0,0.0,-0.025,False
+115,5a86132c5542996432c5719d,Which actress did Eddie Fisher's first wife marry,1.0,1.0,0.125,False
+115,5a8ffd015542995651fb5095,What war did the British Mosquito fighter bombers,1.0,1.0,0.125,False
+115,5a8282b155429940e5e1a8e2,What are Nexus and Girlfriends both,0.8,1.0,0.30000000000000004,False
+115,5a8c78795542995e66a4760a,NIST measurement standards laboratory location in state of,0.0,0.0,0.0,True
+116,5ac2749755429921a00aaf7a,What is the largest city in Poland that,1.0,1.0,0.25,False
+116,5a88fe1a5542995153361234,Question Kong Skull Island starred the English actor,0.0,0.0,0.0,True
+116,5a803bc35542996402f6a48e,Which star from The Ghazi Attack won the,0.5,0.5,0.375,False
+116,5ae72441554299572ea54728,Which American rapper singer songwriter record producer and,0.0,0.0,0.0,True
+116,5a8e5ebb5542995a26add4d5,When was the Raleigh and Gaston Railroad opened,0.0,0.0,-0.025,False
+116,5ab264d65542993be8fa98fd,Family membership of Clerodendrum and Bergenia,1.0,1.0,0.625,False
+116,5a8488665542992ef85e241c,Did Philip Larkin have a pseudonym,0.0,0.0,0.0,True
+116,5ab682345542995eadef001a,Mabee House Schenectady County Historical Society founding date,1.0,1.0,0.125,False
+117,5abbf2475542993f40c73c25,Who is more likely to visit Alaska Portugal,0.0,0.0,0.0,True
+117,5ae1c5e1554299234fd042f2,When was Walter Isaacson's book The Wise Men,1.0,1.0,0.125,False
+117,5a71041c5542994082a3e4c5,Which canal supplies a power plant Edison Sault,1.0,1.0,0.625,False
+117,5ae6cad15542991bbc976176,Which French film is considered the first instance,0.0,0.0,0.0,True
+117,5ac38c75554299741d48a28a,Which specific city in Charlestown Clark County Indiana,1.0,1.0,0.125,False
+117,5abcf2c455429959677d6b64,The American security consultant Aaron Guzikowski portrayed on,0.0,0.0,0.0,True
+117,5adccbae5542990d50227d26,Which actress appeared in both Janie Jones and,0.0,0.0,0.0,True
+117,5a70f9b45542994082a3e471,What is the name of the plug in,0.5,0.5,0.375,False
+118,5abe3a3c5542993f32c2a0a7,Pl cido Domingo's vocal range falls between which,0.0,0.0,0.0,True
+118,5a74ab2455429916b01641b8,Who is the secretary of United States Chamber,1.0,1.0,0.125,False
+118,5ae7764d554299540e5a55ac,Sara Kingdom,0.0,0.0,0.0,True
+118,5a8bafbb5542996e8ac889ca,Which version of the Nissan NX was used,0.0,0.0,0.0,True
+118,5abfed4c5542994516f4552b,Which American film among The Country Bears and,1.0,1.0,1.0,True
+118,5ae12150554299422ee9960a,What anime was performed by Unscandal and is,0.0,0.0,0.0,True
+118,5adde42c5542990dbb2f7ee4,Which Pakistani television network aired Tanhaiyan Naye Silsilay,-0.2,0.0,-0.2,True
+118,5ab207e255429970612095b1,What type of dance music did the band,0.0,0.0,0.0,True
+119,5ade2a075542997c77aded8c,Sergeant James B Bell received the Medal of,0.0,0.0,0.0,True
+119,5ab560275542992aa134a2ea,What album was She's Leaving Home released from,0.0,0.0,-0.07500000000000001,False
+119,5a80043055429969796c1ba0,Who stars alongside Cha Tae hyun in the,1.0,1.0,0.125,False
+119,5a7c323e5542996dd594b8c3,Kevin Costner 1980 2003 crime drama director,0.0,0.0,0.0,True
+119,5ae0f0b75542990adbacf6e7,What films have both Helma Sanders Brahms and,0.0,0.0,0.0,True
+119,5a7ba146554299294a54aa3b,Who created the Cincinnati Musical Center half dollar,1.0,1.0,0.25,False
+119,5ae1050855429920d5234283,What year did J Andrew Drew Crompton serve,0.0,0.0,0.0,True
+119,5ac3da89554299204fd21ea5,Who directed more movies Vincent Sherman or David,0.0,0.0,0.0,True
+120,5a7146df5542994082a3e74a,What film produced by Ivan Reitman featured the,0.0,0.0,0.0,True
+120,5ab71062554299110f219aab,Who founded the J P Rooneys known as,1.0,1.0,0.125,False
+120,5a7b179b55429931da12c9bf,Who starred in the 2009 science fiction thriller,0.0,0.0,0.0,True
+120,5a7175a85542994082a3e842,Specifically what research details are associated with the,0.0,0.0,-0.15000000000000002,False
+120,5a83436155429954d2e2ec73,Envoy Air entirely owned by American Airlines flies,1.0,1.0,0.375,False
+120,5a8c4559554299653c1aa011,Meryl Streep,1.0,1.0,0.125,False
+120,5ae747da5542991e8301cc4f,Storm Large tours with a Portland based band,0.3,0.5,0.0375,False
+120,5ab9cbf555429955dce3ed83,What network airs the The Boondocks animated sitcom,1.0,1.0,0.125,False
+121,5a8dfa0c5542995085b37368,Who wrote the play Panic featuring Orson Welles,1.0,1.0,0.375,False
+121,5a8b763d5542995d1e6f13a0,How long is the route that connects Philadelphia,0.0,0.0,0.0,True
+121,5a7efe2555429930675135ee,What NBA team did the basketball analyst for,0.0,0.0,0.0,True
+121,5a8f57ba554299458435d5c6,What other occupations besides director held for the,0.0,0.0,0.0,True
+121,5a8be51d5542997f31a41def,What was the song initially written by Queen,1.0,1.0,0.25,False
+121,5a82a49055429966c78a6a6f,Which game show did Mike O'Malley host featuring,0.0,0.0,0.0,True
+121,5a8bac185542997f31a41d9f,Who directed Anastasia a 1997 American animated epic,0.0,0.0,0.0,True
+121,5abd8f075542996e802b47ce,What book did the author of The Bell,1.0,1.0,0.375,False
+122,5ab711e1554299110f219aae,What is the shopping centre in Nottingham England,1.0,1.0,0.625,False
+122,5a88e3a65542997e5c09a6c1,Who were the two families in the sitcom,0.0,0.0,0.0,True
+122,5abe35e75542993f32c2a08d,Are Lee Gi kwang and Chad Kroeger from,1.0,1.0,0.75,False
+122,5a8e26f1554299068b959e6f,Which American anthology horror drama television series starring,1.0,1.0,0.125,False
+122,5adfbbb355429942ec259b25,Government Engineering College Bilaspur,0.0,0.0,0.0,True
+122,5add7c535542992200553b3b,Which studio album did Smash Mouth release in,0.0,0.0,0.0,True
+122,5a8f99e7554299458435d68e,The Revolutionary Communist League was led by Amiri,0.0,0.0,0.0,True
+122,5a75fb0555429976ec32bcdb,Robert Walser and Ira Levin are both fictional,1.0,1.0,0.2,False
+123,5aba12e55542994dbf0198a8,John Faso ran against Alan Hevesi in the,1.0,1.0,0.75,False
+123,5ac385e8554299741d48a278,Which band besides Ratt featured Robbin Crosby,1.0,1.0,0.1,False
+123,5a8dfa0c5542995085b37368,Who wrote the play Panic featuring Orson Welles,1.0,1.0,0.125,False
+123,5ab769685542995dae37e916,What city does the group of Fifth Harmony,1.0,1.0,0.35,False
+123,5a863c0755429960ec39b655,What character did Australian actor Matt Turner play,0.0,0.0,0.0,True
+123,5a7a211f5542994f819ef136,How many different bachelor's degrees are offered at,0.0,0.0,0.0,True
+123,5ab91fc155429919ba4e23ba,Battle of the Sexes film actress born November,0.0,0.0,0.0,True
+123,5a772aae5542994aec3b7203,KWKQ FM covers the Northwest Angle and its,0.0,0.0,0.0,True
+124,5ae7f900554299540e5a56e1,What is the length of the river impounded,0.0,0.0,0.0,True
+124,5a907daa5542995651fb516b,What does the Banshee on the VMAQT 1,1.0,1.0,0.5,False
+124,5a7b9890554299294a54aa10,Breckin Meyer portrayed the 1993 professional road racing,0.0,0.0,0.0,True
+124,5ac3b628554299204fd21e11,Franklin Roosevelt,1.0,1.0,0.25,False
+124,5adc449455429944faac24a7,Katya Minasian McNulty's real name was the subject,0.0,0.0,0.0,True
+124,5ab431e8554299753aec5a62,Who created the House of Cards television series,1.0,1.0,0.125,False
+124,5a7e928355429934daa2fc34,Uri Singer produced Beetlejuice a Tim Burton film,1.0,1.0,1.0,True
+124,5a8454a8554299123d8c220d,Character Springfield resident Content After first appearance in,0.0,0.0,0.0,True
+125,5a7fc19155429969796c1b49,Which film did the director of TV film,0.0,0.0,0.0,True
+125,5a89cfa35542993b751ca99d,Friedrich Schiller's play Mary Stuart is based on,0.0,0.0,0.0,True
+125,5ae2aa5e5542996483e64a26,Continental continent where Diakhandara Glacier lies,0.0,0.0,-0.1,False
+125,5a8166655542995ce29dcbf9,United States,0.0,0.0,0.0,True
+125,5ab444ab5542991779162c47,Where was the TV series Spartacus produced,1.0,1.0,0.25,False
+125,5ae1c5e1554299234fd042f2,When was the American writer and journalist who,0.0,0.0,0.0,True
+125,5a7eb8375542994959419a67,Cory Booker served as mayor of Newark from,0.0,0.0,0.0,True
+125,5ac15df95542994d76dccded,Actress who played Kimberly Ann Hart part of,0.0,0.0,0.0,True
+126,5a7a0e125542996a35c170ad,What is the birth date of Domenico Cimarosa,0.0,0.0,0.0,True
+126,5a81b5cd5542990a1d231e75,What country did Robert Peary and Matthew Henson,1.0,1.0,0.875,False
+126,5a8c7cf6554299240d9c218e,Are Ulli Lommel and Ludwig Manfred Lommel both,0.0,0.0,-0.1,False
+126,5ab2cc6255429916697740e4,What epic high fantasy novel by J R,1.0,1.0,0.75,False
+126,5a8dd4f8554299068b959dfb,Who starred in the 2014 Malayalam gangster film,0.0,0.0,-0.025,False
+126,5a81eac1554299676cceb163,When did the amusement park where Jens Bukh,0.0,0.0,0.0,True
+126,5abdd7df5542991f66106068,Senior pastor Andy Stanley working with Browns Bridge,1.0,1.0,0.125,False
+126,5adc19cb554299438c868d58,Doug Didero's 14th place finish in the Delphi,0.0,0.0,0.0,True
+127,5a8396cd5542990548d0b1f3,What reality show did Kendall Jenner and Kylie,1.0,1.0,0.5,False
+127,5adcaf505542990d50227cf1,Pete Willis replaced whom from Def Leppard,1.0,1.0,0.5,False
+127,5addefc85542997dc79070cb,What are the occupations of the writer of,0.0,0.0,0.0,True
+127,5abe3e4055429976d4830a9f,Jean Baptiste Lully set the revised version of,1.0,1.0,0.125,False
+127,5a79b6d3554299029c4b5f6c,When was Modest Ilyich Tchaikovsky born,1.0,1.0,0.625,False
+127,5a8f53fc554299458435d5b5,What year was Spring Summer Fall Winter and,0.0,0.0,-0.025,False
+127,5ae13ca4554299422ee99636,Archduke Karl Ludwig of Austria's father was born,1.0,1.0,0.1,False
+127,5a902c415542995651fb50d9,Jeremy Bates or Daniela Hantuchov who achieved a,1.0,1.0,0.25,False
+128,5ac288d65542996773102567,Who was the British cinematographer for the 2014,1.0,1.0,0.875,False
+128,5ab6d4a25542995eadef00b0,Who appeared in a 2010 horror film starring,0.0,0.0,0.0,True
+128,5a7719865542993569682cbb,Which 21 minute Halloween television special did Jessie,1.0,1.0,0.625,False
+128,5a8454a8554299123d8c220d,Hank Azaria,0.0,0.0,0.0,True
+128,5a85fa215542994775f606d7,What occupation did both Carole Penny Marshall and,0.0,0.0,-0.025,False
+128,5adc956a5542990d50227caf,When was the American professional wrestler who co,0.0,0.0,0.0,True
+128,5a883eb55542994846c1ce5d,Are Sydney Freeland and Genndy Tartakovsky involved in,1.0,1.0,0.375,False
+128,5ae2e27155429928c423952a,What is the length of the River that,0.0,0.0,-0.025,False
+129,5ade4b7f55429939a52fe877,What 2004 American black comedy thriller film directed,0.0,0.0,0.0,True
+129,5ab2f57955429929539468cf,What year did Antoni Koper the Polish emigrant,0.0,0.0,-0.05,False
+129,5ae62dc855429929b0807aed,When did The X Factor premier with Shannon,0.0,0.0,0.0,True
+129,5a8c75085542996e8ac88ab5,Query In what year did the composer of,0.0,0.0,-0.15000000000000002,False
+129,5a7507f05542996c70cfae7d,Part 1 Wall Street Tower Part 2 The,1.0,1.0,0.75,False
+129,5a744fb155429974ef308bd1,David Koechner is a dark comedy starring actor,0.0,0.0,0.0,True
+129,5a7d542f5542990b8f50397d,Which person on the Angel of Retribution album,0.0,0.0,0.0,True
+129,5a80b71b5542992bc0c4a7cf,Jack Lemmon starred in a 1996 American comedy,0.0,0.0,0.0,True
+130,5ab5be1d5542997d4ad1f1d1,Country of origin for Blue in the Face,0.0,0.0,0.0,True
+130,5ab4e9fc55429942dd415f9f,Query Band Soda Stereo country Band Alanis Morissette,1.0,1.0,0.375,False
+130,5a851c0f5542994c784ddafe,Peng Shuai and Peter Fleming were both tennis,1.0,1.0,0.0,False
+130,5ab3aefc5542992ade7c6e27,Chef Tetsu was conceived by Masa Takayama born,1.0,1.0,0.024999999999999994,False
+130,5a7a41055542990783324edf,From which organization did the American rapper Brandon,1.0,1.0,0.375,False
+130,5a7a79075542990783324f5a,What is the American actress who played Barbara,0.0,0.0,0.0,True
+130,5adfd80455429906c02daa66,Which of these Loropetalum or Hardenbergia originates from,1.0,1.0,0.375,False
+130,5a74b41955429929fddd84bf,Which actress from The Andy Griffith Show starred,1.0,1.0,0.875,False
+131,5ac272f05542992f1f2b38d2,Job or title of Anton n Dvo k,1.0,1.0,0.5,False
+131,5a7bf94d5542990527d55438,Which Australian writer reporter entertainer and Melbourne radio,1.0,1.0,0.75,False
+131,5ade49585542997c77adedd0,The artist Mathangi Maya arulpragasm's song Bad Girls,0.0,0.0,0.0,True
+131,5ae3fffd5542995dadf242b5,Which character voiced by Michael Dobson who was,0.5,0.5,0.1875,False
+131,5a7db2d25542990b8f503a33,What 2007 British biographical film about the life,0.0,0.0,0.0,True
+131,5a8e29175542990e94052a81,Philip Kay is the editor and founding member,0.0,0.0,0.0,True
+131,5a7f14fd55429934daa2fcc6,Rudyard Kipling,0.0,0.0,0.0,True
+131,5a820edc5542990a1d231f2f,What organization does 20th Century Fox Television belong,1.0,1.0,0.375,False
+132,5adffe3055429925eb1afbcb,Yuliya Snigir,1.0,1.0,0.25,False
+132,5ae717ec5542995703ce8bd0,Name the mother of Edward Stafford 4th Baron,0.0,0.0,0.0,True
+132,5ab6740855429954757d32c2,What was the relationship between Dolours Price and,1.0,1.0,0.125,False
+132,5a7f88385542992097ad2f97,Which American actor known for roles in Wise,0.0,0.0,0.0,True
+132,5a8edaa955429917b4a5bde3,Ray Parker Jr was the original member of,0.0,0.0,0.0,True
+132,5a72acc15542994cef4bc3cd,What award winning character did Anne Kirkbride play,1.0,1.0,0.75,False
+132,5ac1b90e5542994ab5c67ddf,Who created the 1960's tv series that inspired,0.0,0.0,0.0,True
+132,5abff1be5542994516f45540,Where was the Battle of Saint Gotthard fought,1.0,1.0,0.125,False
+133,5a851daf5542994c784ddb00,Which actor starred in the Peter Stark Program's,0.0,0.0,0.0,True
+133,5adf9a995542995534e8c809,What actor from Eight is Enough was cast,1.0,1.0,0.125,False
+133,5adc887c554299438c868ddf,Which actor stared in Dawn of the Dead,0.0,0.0,0.0,True
+133,5a819fc05542990a1d231e22,Development located in Price George's County along the,0.0,0.0,-0.025,False
+133,5abd68f75542993062266c79,When was the band that made De RigueurMortis,0.0,0.0,0.0,True
+133,5a8144c355429938b614231c,What Italian American film director and writer born,1.0,1.0,0.125,False
+133,5a73910555429905862fe05f,National Stadium Tokyo also hosted the World Cup,0.0,0.0,0.0,True
+133,5ae78d235542994a481bbd9a,Which sparsely populated region in South America located,1.0,1.0,0.75,False
+134,5a776ab0554299373536026a,What was released first The Anderson Platoon or,1.0,1.0,0.5,False
+134,5abbc3f55542992ccd8e7f90,Nationality of Peter Falk who played Detective Columbo,1.0,1.0,0.1,False
+134,5ae2689a554299495565da62,Which BAFTA Fellowship winner starred in the 1971,0.5,0.5,0.0625,False
+134,5a8cf00b554299441c6b9f8c,Where was Anggun born,1.0,1.0,0.125,False
+134,5ae128d85542990adbacf720,Who owned and operated the South Point Hotel,1.0,1.0,0.1,False
+134,5ae49b755542995dadf24371,When did The Look of Silence win the,1.0,1.0,0.125,False
+134,5a74bdbf5542996c70cfadc7,What character did Bruce Lee play in The,1.0,1.0,0.75,False
+134,5ae752955542991e8301cc61,What is the location of Finavon Castle,0.0,0.0,-0.025,False
+135,5a7246ab5542990c210a409b,What Football player for the USC Trojans was,0.0,0.0,0.0,True
+135,5ae0c92d55429945ae959450,Tonsley Park's adjacent Adelaide suburbs and their respective,0.0,0.0,-0.1,False
+135,5add5f435542997545bbbd47,From which city did the producer behind Hear,0.0,0.0,0.0,True
+135,5a84a6d95542997175ce1f12,Venue Honolulu International Center,1.0,1.0,0.07500000000000001,False
+135,5adf5a8e5542995ec70e8fce,Ivo Andri Eldridge Cleaver shared occupation novelist,1.0,1.0,0.05000000000000001,False
+135,5abba32c554299642a094ae9,Jim Molinari's coaching team has how many wins,0.0,0.0,0.0,True
+135,5ae12150554299422ee9960a,What anime did Jin Kobayashi's band UNSCANDAL perform,0.0,0.0,0.0,True
+135,5a8d23ee55429941ae14df87,film type in Valerian and the City of,1.0,1.0,0.375,False
+136,5ae0765c5542993d6555eb63,Fourth International Posadist Personal Vision,1.0,1.0,0.25,False
+136,5a8ce886554299585d9e3761,Which artist's fourth studio album featured Anna Lotterud,0.0,0.0,0.0,True
+136,5a763d6a5542994ccc918734,Who wrote One More Time in Playful Kiss,0.0,0.0,0.0,True
+136,5ae06349554299603e418410,Who is the Russian mixed martial artist fighting,1.0,1.0,0.375,False
+136,5ae5de5e554299546bf82fa7,What new policy suspended Rafael Palmeiro while he,1.0,1.0,1.0,True
+136,5a8f9a06554299458435d68f,Which production company did Glen Ballard write original,1.0,1.0,0.375,False
+136,5a7de5865542995f4f4022f3,what was the year when Lee Corso coached,1.0,1.0,0.375,False
+136,5ac147be5542994ab5c67cd6,Who designed the aircraft for Steve Fossett's circumnavigation,1.0,1.0,0.25,False
+137,5ac5126355429924173fb594,Which film directed by John Milius portrays Bruce,0.0,0.0,0.0,True
+137,5ae1c5e1554299234fd042f2,When was Walter Isaacson and Evan Thomas's The,1.0,1.0,0.25,False
+137,5a8e2de85542995085b373c5,Which king died in 1936 who was Rev,1.0,1.0,0.1,False
+137,5ae1aed6554299234fd042c3,Who was the creator of the American comedy,0.0,0.0,0.0,True
+137,5a7b291655429927d897bf4b,Where was Il trionfo dell'onore by Alessandro Scarlatti,1.0,1.0,0.25,False
+137,5add36fb5542992c1e3a2569,A German Finnish former Formula One racing driver,1.0,1.0,0.25,False
+137,5a8a01bf55429970aeb701f4,Gamal Abdel Nasser,0.5,0.5,0.1875,False
+137,5ab93ee2554299131ca422df,Which state did the Hayden Geological Survey of,1.0,1.0,0.875,False
+138,5ae652b455429908198fa586,Name of the communities who lived without significant,1.0,1.0,0.375,False
+138,5ab9bd25554299753720f842,Language family Red Horn Ho Chunk,1.0,1.0,0.325,False
+138,5ae0868c5542993d6555eb95,The Big Moo includes an essay by the,0.0,0.0,0.0,True
+138,5adf69785542992d7e9f933e,Who manufactured the B 25 Mitchell bomber in,1.0,1.0,0.75,False
+138,5a7221c955429971e9dc92b7,Air Force Base named Tyndall Air Force Base,0.0,0.0,0.0,True
+138,5a81e13255429903bc27b9fb,Query Which year did the 1935 British adventure,0.0,0.0,0.0,True
+138,5abd0d2a5542996e802b46c5,St Michael's Church is in the village and,0.0,0.0,-0.025,False
+138,5ab71062554299110f219aab,What is the nickname for Art Rooney the,0.0,0.0,0.0,True
+139,5a88ad7e5542997e5c09a6a8,Which side of the Baltic Sea did the,1.0,1.0,0.25,False
+139,5a72e73f5542992359bc31c8,Central Newspapers Inc headquarters city borders what lake,0.0,0.0,0.0,True
+139,5a80043055429969796c1ba0,Who stars Victoria Song in My New Sassy,1.0,1.0,0.25,False
+139,5a73946355429978a71e9034,Who was born first Richard Z Kruspe or,1.0,1.0,0.625,False
+139,5adce4635542994d58a2f710,Nationality of the musician who wrote Calling All,0.0,0.0,0.0,True
+139,5a7720d65542993569682ce0,Composer founded Neapolitan school of opera Gaetano Donizetti,1.0,1.0,0.25,False
+139,5a887799554299206df2b296,Who did Sarah Gordy play in Doctor Who,1.0,1.0,0.5,False
+139,5abe07935542991f661060b0,Who directed the episode Modern Family 2013 that,1.0,1.0,0.625,False
+140,5a8ba349554299240d9c204d,Are Jan Bucquoy and Richard Linklater of the,0.0,0.0,0.0,True
+140,5ae13ca4554299422ee99636,What date was Archduke Karl Ludwig of Austria,1.0,1.0,0.075,False
+140,5ae233da5542992decbdcc55,What is the name of the regional transportation,0.0,0.0,0.0,True
+140,5ae167225542997b2ef7d1d6,Toby Sawyer's birthplace Wilmslow Cheshire England 11 miles,1.0,1.0,0.75,False
+140,5ae1e7ab5542997f29b3c191,AL Central team Joey Gathright played for,0.0,0.0,0.0,True
+140,5ae56810554299546bf82ed2,Subbalakshmi's daughter Thara Kalyan won a silver medal,1.0,1.0,0.625,False
+140,5a7f74da55429969796c1a60,What role did the winner of the first,0.0,0.0,0.0,True
+140,5ab965be5542996be20204c2,What was the population of Sydenham Damerel in,0.0,0.0,0.0,True
+141,5a77c45d55429967ab105275,Home Delivery Network,1.0,1.0,0.125,False
+141,5ae13ca4554299422ee99636,Archduke Karl Ludwig of Austria's birthdate,1.0,1.0,0.05,False
+141,5addefc85542997dc79070cb,Job of writer and Waka Flocka Flame in,0.0,0.0,0.0,True
+141,5ab276dc5542993be8fa9918,Who was Bob Saget's absence in the original,0.0,0.0,0.0,True
+141,5a8f1e9955429918e830d18f,Ashley Zukerman stars in the ABC political drama,0.0,0.0,0.0,True
+141,5ae2f84155429928c4239580,Who claimed responsibility for the hotel attack that,1.0,1.0,0.625,False
+141,5ae2b4a05542994d89d5b436,Query Who voices Mike Wazowski in the Monsters,1.0,1.0,0.55,False
+141,5a88ad7e5542997e5c09a6a8,Which year's Baltic Cup took place in Riga,1.0,1.0,0.375,False
+142,5a84a6d95542997175ce1f12,Aloha Stadium,0.0,0.0,-0.025,False
+142,5ae5fe995542996de7b71ac5,When did the King of England die based,1.0,1.0,0.625,False
+142,5a80e3f855429938b6142236,Juwan Howard beat the Detroit Pistons to win,1.0,1.0,0.125,False
+142,5ab6db105542995eadef00cc,Jeff Nielsen was born in Grand Rapids Minnesota,1.0,1.0,-0.05,False
+142,5adc13785542996e685252c6,Which city located in Texas and covered nearly,1.0,1.0,0.125,False
+142,5ae50ec855429908b63264fe,Which author's Sherlock Holmes television series was adapted,1.0,1.0,0.875,False
+142,5abc4c3d55429959677d6a7d,What flying ace had 188 victories during the,0.0,0.0,0.0,True
+142,5ab6e56c554299710c8d1fa0,What American luxury jewelry and specialty retailer worked,1.0,1.0,0.875,False
+143,5a903c3155429933b8a204b3,What year was Clarabelle Cow created in the,0.0,0.0,0.0,True
+143,5a750b6f5542993748c897a7,What is the given name of the founder,0.0,0.0,0.0,True
+143,5ae1cd7b5542997f29b3c111,Chris Obekpa transferred to UNLV after 3 years,0.0,0.0,0.0,True
+143,5a7f74da55429969796c1a60,What was the role of Will Mellor in,1.0,1.0,0.25,False
+143,5adf3b3a5542992d7e9f92f6,Which team did Jack Hoffman introduce Rex Burkhead,1.0,1.0,0.125,False
+143,5ac2428455429951e9e68503,Who directed the South Korean film The Isle,1.0,1.0,0.125,False
+143,5ac2c309554299218029db24,What city has News 12 New Jersey's headquarters,0.0,0.0,0.0,True
+143,5a77f88a5542995d8318133c,What was the population of Dibba Al Fujairah,1.0,1.0,0.375,False
+144,5ac300de554299657fa290d3,What is the real name of the star,0.0,0.0,0.0,True
+144,5a73e116554299623ed4ac82,The Spectrum Song was the signature song of,0.0,0.0,0.0,True
+144,5a7cefaa554299452d57baa9,When was the Nothing More album that featured,1.0,1.0,0.5,False
+144,5a8c4b72554299240d9c2108,Which countries share land borders with Finland where,1.0,1.0,0.5,False
+144,5a8f97fd55429918e830d289,What distinction does the John Conyers hold,1.0,1.0,0.75,False
+144,5a7720f055429966f1a36c8d,What former TVB host later starred in Love,0.0,0.0,0.0,True
+144,5ac11e84554299294b2190aa,Who is the singer of Mamo known for,0.3,0.5,0.12499999999999999,False
+144,5a77f88a5542995d8318133c,What was the 2013 population of Dibba Al,1.0,1.0,0.5,False
+145,5ac147be5542994ab5c67cd6,Who designed the aircraft for Steve Fossett's record,1.0,1.0,0.125,False
+145,5abbc3f55542992ccd8e7f90,nationality of Peter Falk,0.0,0.0,0.0,True
+145,5a88ad7e5542997e5c09a6a8,Which specific venue hosted the 2001 Baltic Cup,0.0,0.0,0.0,True
+145,5ae7ad53554299540e5a563a,What territory in southern Slavonia straddled the borderlands,1.0,1.0,0.125,False
+145,5ae623b55542995703ce8b24,Where was the docmentary television show Inked filmed,0.0,0.0,0.0,True
+145,5addfecc5542992200553bd7,Who did Sandra Krasa voice act in a,0.0,0.0,0.0,True
+145,5a8afb7355429971feec45c1,Robyn Karney used to be a critic for,0.0,0.0,0.0,True
+145,5ae2aa9a554299492dc91c43,Are the headquarters of Apple Inc located in,1.0,1.0,1.0,True
+146,5abae5385542996cc5e49eeb,When was the English poet born who introduced,1.0,1.0,0.125,False
+146,5a81eedd5542995ce29dcc8b,Which building at Loch Lomond Golf Club Glasgow,1.0,1.0,0.125,False
+146,5a8ffe2e5542995651fb5098,Are Glenn Cooper and Julie Thacker both writers,0.0,0.0,-0.025,False
+146,5a76c3d95542994aec3b716f,Teagan Croft is the fictional superheroine Starfire in,1.0,1.0,0.125,False
+146,5a7356ce5542991f29ee2d8a,Who was the manager for Leicester City Football,0.0,0.0,0.0,True
+146,5ab7b4e35542991d322237a0,Song released in 2008 by an English singer,0.0,0.0,0.0,True
+146,5a7d29f855429907fabef0c1,When did Dimebag Darrell the guitarist in Pantera,1.0,1.0,0.125,False
+146,5ab705375542991d32223757,Indian playback singer starring in Iru Mugan directed,1.0,1.0,0.5,False
+147,5a80b42c554299260e20a131,Henry Moseley English physicist inspired inventor of what,0.0,0.0,-0.05,False
+147,5a7cf32155429909bec768bc,Gina Rodriguez also starred as Jane Clark in,1.0,1.0,0.25,False
+147,5adc08585542994650320c56,When was Someone New from Hozier's album released,1.0,1.0,0.5,False
+147,5abf9ce85542997ec76fd402,Which mutual organization are Barnes v Glen Theatre,0.0,0.0,0.0,True
+147,5a7bae375542995eb53be992,Adam Smith died in 1790,1.0,1.0,0.125,False
+147,5adc1437554299438c868d44,When was the singer KT Tunstall born,1.0,1.0,0.125,False
+147,5ac300de554299657fa290d3,What was Jerry Lewis's real name,1.0,1.0,0.375,False
+147,5a81e12255429926c1cdadad,Canadian musician who has released how many albums,0.0,0.0,0.0,True
+148,5ac563105542993e66e823d6,When was Larry Clark's controversial teen film Kids,1.0,1.0,0.5,False
+148,5add1deb5542990d50227de9,How many applicants did the University of California,1.0,1.0,0.75,False
+148,5aba8dac554299232ef4a332,Which prince working with David Manning and The,0.5,0.5,0.1875,False
+148,5ac43910554299194317394b,What U S State border Lake Mohave next,0.0,0.0,0.0,True
+148,5a7d9d2a5542995f4f40228e,Lynn McGruder attended college in Oklahoma,0.0,0.0,-0.07500000000000001,False
+148,5ab99c055542996be202056e,Query Who among the contributors to Izzard optimized,0.0,0.0,0.0,True
+148,5ac38655554299741d48a27c,Which inner suburb of Port Phillip whose local,1.0,1.0,0.125,False
+148,5abece105542997719eab5d5,Texas based rival of Charles Watson's Energy Trading,1.0,1.0,0.125,False
+149,5adfbbb355429942ec259b25,Where is the main campus of Anna University,1.0,1.0,0.125,False
+149,5a79b6d3554299029c4b5f6c,When was Modest Ilyich Tchaikovsky born,1.0,1.0,0.25,False
+149,5adf2bda5542993a75d26414,1994,0.0,0.0,0.0,True
+149,5ac1739a5542994d76dcce34,Where was Irving Berlin born,1.0,1.0,0.875,False
+149,5a74702455429974ef308bfc,What date was Kirby Buckets Disney XD series,1.0,1.0,0.375,False
+149,5ab1f775554299449642c831,Who has received fewer Academy Awards Todd Field,1.0,1.0,0.25,False
+149,5a908dd65542995651fb518a,What Albanian singer performs both Italian and Spanish,0.0,0.0,0.0,True
+149,5a74b41955429929fddd84bf,Which actress from The Andy Griffith Show appeared,1.0,1.0,1.0,True
+150,5a7e332855429934daa2fbf2,What state did Joan Friedman work as a,0.0,0.0,0.0,True
+150,5a75d491554299109176e5a1,Actor who played both Harry Potter and Ginny,0.0,0.0,0.0,True
+150,5ae22e1d554299234fd04417,Langley Township British Columbia,1.0,1.0,0.625,False
+150,5a7b54475542995eb53be91b,What was the James Bond theme song released,1.0,1.0,0.375,False
+150,5ab207e255429970612095b1,What genre of dance music influenced the formation,0.0,0.0,0.0,True
+150,5adcb9035542994734353780,Who was the Roman politician and general that,1.0,1.0,0.5,False
+150,5a9048fe5542995651fb5106,Who was the younger brother of David Rockefeller,1.0,1.0,0.25,False
+150,5ac02cbc5542996f0d89cb4d,Which documentary film series includes shooting Who Killed,0.0,0.0,0.0,True
+151,5a77f88a5542995d8318133c,What was the population of Dibba Al Fujairah,1.0,1.0,0.375,False
+151,5a8723145542991e771816e1,Query In which month did the Battle of,0.0,0.0,0.0,True
+151,5ab93beb554299131ca422d6,What is the Hanja name for The Tunnel,0.0,0.0,-0.025,False
+151,5ab3ac2d554299753aec5981,What former Governor of New York George Bird,0.0,0.0,0.0,True
+151,5adf5ca65542993344016c5e,Vladimir Georrievich Epifantsev,0.0,0.0,0.0,True
+151,5a860e44554299211dda2a5b,Taekwondo,1.0,1.0,0.375,False
+151,5ab875f555429934fafe6dd7,Where did Glen Campbell's Twenty Golden Greats peak,0.0,0.0,0.0,True
+151,5ade025e5542997dc790711e,Which Super Bowl game featured Malcolm Smith being,1.0,1.0,0.25,False
+152,5ade9ccd5542997c77adee8e,Which American soprano was born 1 February 1922,1.0,1.0,0.15000000000000002,False
+152,5a746ba455429979e288294a,Gotham,0.5,0.5,0.25,False
+152,5a89cb35554299669944a5a4,Non Stop starred the English actress best known,1.0,1.0,0.25,False
+152,5ab9bd25554299753720f842,Red Horn Ho Chunk language family,0.8,1.0,0.2,False
+152,5a7cfc9955429909bec768de,Who was born first Richard Whorf or Anand,0.0,0.0,0.0,True
+152,5abc9a455542993a06baf92c,National Stadium Tokyo was the stadium that hosted,0.0,0.0,0.0,True
+152,5ab960c655429970cfb8ea9e,Village in Cheshire England railway station road A559,1.0,1.0,0.1875,False
+152,5a7fb5805542992e7d278d2c,What was the title given to the scientist,1.0,1.0,0.425,False
+153,5a88e32255429938390d3ff4,When is the cast in The Guardians born,0.0,0.0,0.0,True
+153,5a8ef4b355429918e830d166,When did the Adventure Time short series become,1.0,1.0,0.475,False
+153,5ae7415a5542997b22f6a643,Who directed the film for which Wicked Games,0.0,0.0,-0.07500000000000001,False
+153,5ab2662e554299340b5254b3,Which English club is known as Sheffield United,1.0,1.0,0.125,False
+153,5ab3892355429969a97a8176,Frances McDormand,0.0,0.0,0.0,True
+153,5a84a6d95542997175ce1f12,Aloha from Hawaii Via Satellite was hosted at,0.0,0.0,-0.025,False
+153,5a83a7075542990548d0b20e,To which town was the 1985 European Grand,0.0,0.0,-0.17500000000000002,False
+153,5ae35bc85542992e3233c3b5,Are Hans Fallada and Julie Thacker both writers,1.0,1.0,0.875,False
+154,5adc917f5542994ed6169b92,When was the Northern Irish professional snooker player,1.0,1.0,0.25,False
+154,5ab2702f554299449642c89f,When was F te galante a comedic opera,0.0,0.0,0.0,True
+154,5a81251f5542995ce29dcbc5,Which BMW project did Richard Kim contributed to,1.0,1.0,0.6,False
+154,5adce6725542992c1e3a2485,Westgate Resorts operated The Wild Wild West Gambling,0.0,0.0,0.0,True
+154,5a8c0cf25542995e66a4753f,Gary Busey the American actor from The Chain,1.0,1.0,0.25,False
+154,5ae4c0af5542995dadf243d8,E J Singler Canadian G League basketball in,1.0,1.0,0.125,False
+154,5a813fc9554299260e20a27c,fake problems monoral genre,1.0,1.0,0.5,False
+154,5a836d23554299123d8c2111,Sonic Chronicles What was lost or vanished in,1.0,1.0,0.375,False
+155,5ab326d4554299194fa9357f,Which album featured the song Gentleman,0.0,0.0,-0.025,False
+155,5abbf2a955429931dba145dc,which dedicated Amtrak service on the NEC is,0.5,0.5,0.45,False
+155,5ac25f685542992f1f2b3889,Which nationality was Lana Turner's co star in,0.0,0.0,-0.025,False
+155,5ae50ec855429908b63264fe,Who is the author of Sherlock a crime,1.0,1.0,0.375,False
+155,5ab431e8554299753aec5a62,Who created the web television series 'Major Dad',0.0,0.0,0.0,True
+155,5a7a3c725542990783324ed4,Which British actress and screenwriter co starred alongside,1.0,1.0,0.125,False
+155,5ac12fc25542992a796dee0b,What do Echinacea and Bamboo belong to taxonomically,1.0,1.0,0.8500000000000001,False
+155,5adc231c5542994650320c8a,Does Jack Coke use lemon rind as garnish,1.0,1.0,0.375,False
+156,5a89ef595542992e4fca8494,In what work are the essays of the,0.0,0.0,0.0,True
+156,5ae532b25542990ba0bbb207,William Malone,0.0,0.0,0.0,True
+156,5a81eac1554299676cceb163,When did Kennewick Washington amusement park open,1.0,1.0,0.25,False
+156,5ab6e56c554299710c8d1fa0,What American luxury jewelry and specialty retailer did,1.0,1.0,0.875,False
+156,5ab7cc2f55429928e1fe3907,How many students are at the college where,0.0,0.0,0.0,True
+156,5a8b6ccf55429950cd6afcf3,Where were the teams home games played in,0.0,0.0,0.0,True
+156,5ab1ebbd5542993be8fa9881,What shape was the fort that inspired the,1.0,1.0,0.375,False
+156,5ac5174355429924173fb59f,Which professional hockey team does Evander Kane currently,0.0,0.0,0.0,True
+157,5a874e99554299211dda2bd2,Which animated TV movie based on a Roald,0.5,0.5,0.0625,False
+157,5a8efa455542995a26add59f,What day was Field Marshal Gerd von Rundstedt,1.0,1.0,0.125,False
+157,5a7d542f5542990b8f50397d,Which specific individual from the Angel of Retribution,0.0,0.0,0.0,True
+157,5ae77c3e55429952e35ea93f,What American businessman's hand guided the character Epick,0.0,0.0,-0.025,False
+157,5abb92705542993f40c73b36,Did The American Home magazine coexist with Venus,1.0,1.0,0.95,False
+157,5a7a24f15542990783324e8f,What battle did James Underwood Crockett who hosted,0.0,0.0,-0.1,False
+157,5a89ede15542992e4fca848a,Where was Marvin Hamlisch born,1.0,1.0,0.05,False
+157,5ae5fd235542992663a4f235,What type of chemist was Robert L DuPont,0.0,0.0,0.0,True
+158,5a8c8429554299585d9e36cc,Local radio station featuring Larry the Duck personality,0.5,0.5,0.0375,False
+158,5a78d482554299029c4b5ead,What other artist besides Peter Paul Rubens Anthony,0.0,0.0,0.0,True
+158,5a81b5cd5542990a1d231e75,What country did Robert Peary and Matthew Henson,1.0,1.0,0.875,False
+158,5abfb37a5542990832d3a1c3,Listen features collaborations with an Irish rock band,0.0,0.0,0.0,True
+158,5a7d29f855429907fabef0c1,When was the drummer who played on the,0.0,0.0,0.0,True
+158,5a80b71b5542992bc0c4a7cf,Jack Lemmon starred in a 1996 American comedy,0.0,0.0,0.0,True
+158,5adcf28c5542994ed6169c30,What nationality was the pro basketball executive produced,1.0,1.0,0.07500000000000001,False
+158,5ae2b4a05542994d89d5b436,Actors providing voice of Mike Wazowski in Monsters,0.8,1.0,0.1,False
+159,5abf9ce85542997ec76fd402,What is the mutual organization involved in Barnes,0.0,0.0,0.0,True
+159,5a88d91a55429946c8d6e8bd,What genre are Turandot and Pomone,1.0,1.0,0.725,False
+159,5ac300de554299657fa290d3,What was Jerry Lewis' real name,1.0,1.0,0.125,False
+159,5ac2428455429951e9e68503,Who was the director of The Isle in,1.0,1.0,0.25,False
+159,5a73af0955429978a71e907d,Which English actor born in 1972 was part,0.0,0.0,0.0,True
+159,5a81285f55429903bc27b936,What profession do Craig Serling and Zhang Yimou,1.0,1.0,0.825,False
+159,5a8ffe2e5542995651fb5098,Are Glenn Cooper and Roger Zelazny both fiction,1.0,1.0,0.32499999999999996,False
+159,5ae289cc554299495565da9e,Which wreath or garland symbolizes Hawaii during statewide,1.0,1.0,0.125,False
+160,5abff1be5542994516f45540,Where did the Battle of Saint Gotthard occur,1.0,1.0,0.375,False
+160,5a89da82554299669944a5cb,What song was the notable musical departure from,0.0,0.0,0.0,True
+160,5ab6d9295542995eadef00c4,How many people died in the Malaysia Airlines,1.0,1.0,0.25,False
+160,5ac38c75554299741d48a28a,What was the population of Charlestown Clark County,1.0,1.0,0.07500000000000001,False
+160,5a83639a5542996488c2e433,Which band's 1968 single effectively named their genre,0.0,0.0,0.0,True
+160,5adce5455542992c1e3a247b,The Duchess of Malfy was composed by the,0.5,0.5,0.30000000000000004,False
+160,5adf8eba5542993344016d07,genre of Onyx and Game For Fame,1.0,1.0,1.0,True
+160,5abbc3f55542992ccd8e7f90,Nationality of Peter Falk actor famous for role,0.0,0.0,-0.125,False
+161,5ade5309554299728e26c6c8,Who created Andi Mack series,1.0,1.0,0.625,False
+161,5a7bad7b5542995eb53be991,Who wrote Rocket to the Morgue in 1942,0.0,0.0,0.0,True
+161,5a7d2fc95542995ed0d1662d,Hy Hollinger covered the entertainment industry for Home,0.0,0.0,0.0,True
+161,5ae770985542997b22f6a763,Which region is the lake found in Patagonia,0.0,0.0,-0.025,False
+161,5ae4117355429970de88d8dc,Rudyard Kipling the writer of Kidnapped in 188,1.0,1.0,0.25,False
+161,5adea84b55429975fa854f54,Which album did Angel Haze debut with in,0.0,0.0,0.0,True
+161,5a7a782855429941d65f2667,Which album by UMG Recordings features the song,0.0,0.0,0.0,True
+161,5ab92df95542991b5579f11d,What fragrance brand did the star of From,0.0,0.0,0.0,True
+162,5ae5f8ef5542996de7b71a94,Next movie that stars Anna Kendrick alongside Alexis,1.0,1.0,0.375,False
+162,5a746ba455429979e288294a,List of Gotham episodes,0.5,0.5,0.25,False
+162,5ab93beb554299131ca422d6,Hanja name for 2009 film role played by,0.0,0.0,0.0,True
+162,5a8498c15542991dd0999d39,Which painting by Vincent van Gogh depicts Marguerite,1.0,1.0,0.75,False
+162,5a83282b55429954d2e2ec38,Bill Archer co founded a store that was,0.0,0.0,0.0,True
+162,5a89d6ad554299669944a5bf,Albert Einstein lived on the second floor of,1.0,1.0,0.25,False
+162,5ac00222554299012d1db56a,The album Woman's World by Cher was released,1.0,1.0,0.5,False
+162,5ab2c780554299194fa9351a,Ringo Starr,1.0,1.0,0.5,False
+163,5a7d75535542990b8f503999,Country where Temple of the Night Hawk is,0.0,0.0,0.0,True
+163,5ade95c6554299728e26c744,Mike Viola is best known for his work,0.0,0.0,0.0,True
+163,5a8e35345542995085b373da,Which President of the African National Congress appointed,1.0,1.0,0.25,False
+163,5a7fd3c75542992e7d278dba,Which sports agent Marc Roberts would have represented,0.0,0.0,-0.05,False
+163,5adf9d8b554299025d62a2e4,What movie did Evan Rachel Wood appear in,0.0,0.0,0.0,True
+163,5a8607aa55429960ec39b60a,What league does Macclesfield Town play in,1.0,1.0,0.25,False
+163,5a90403b5542990a984935c2,Wade Dooley was known by Blackpool Tower inspired,1.0,1.0,0.125,False
+163,5a7c947f5542990527d554d6,Which host of American Top 40 referred to,0.0,0.0,0.0,True
+164,5a8e27a45542995a26add469,In a city where the strip is approximately,1.0,1.0,0.125,False
+164,5a8166655542995ce29dcbf9,United States,0.0,0.0,0.0,True
+164,5a90347055429933b8a20495,What city is associated with the storyline of,0.0,0.0,0.0,True
+164,5a7dcabb5542990b8f503aad,Who starred as Hermione Granger in the Harry,0.0,0.0,0.0,True
+164,5ac270d15542990b17b15393,National Enquirer is the supermarket tabloid published by,1.0,1.0,0.275,False
+164,5a80b42c554299260e20a131,What was the nationality of Robert Arthur Moog,0.0,0.0,0.0,True
+164,5a83de775542992ef85e237f,Who is Ashley M Smith an American rapper,0.0,0.0,0.0,True
+164,5a8d23ee55429941ae14df87,What type of film was Luc Besson's Valerian,1.0,1.0,0.375,False
+165,5a7f14fd55429934daa2fcc6,Who wrote the short story that inspired the,0.0,0.0,0.0,True
+165,5aba5a59554299232ef4a2a6,Who directed the 2004 superhero film in which,0.0,0.0,-0.07500000000000001,False
+165,5a81eb8a55429926c1cdadc2,What significant underreported theme does the band Hirsute,0.0,0.0,0.0,True
+165,5ae45e885542991a06ce9a4b,Nationality of E L James,1.0,1.0,0.25,False
+165,5a851daf5542994c784ddb00,What role did Logan Mazzello play,0.0,0.0,0.0,True
+165,5adc2fd55542994650320ca5,Which British aristocrat and politician born in 1945,0.0,0.0,0.0,True
+165,5a7ca7e0554299683c1c6329,Barbados dollar international rating agency standard poor's bbbs,1.0,1.0,0.125,False
+165,5ac1b00655429963665198ed,Population of the town where RBx Capital LP,0.3,0.5,0.0375,False
+166,5a7491be55429979e288298c,Who was the executive in charge of production,0.0,0.0,0.0,True
+166,5a8723145542991e771816e1,What month was the Irish Rebellion 1798 and,1.0,1.0,0.125,False
+166,5a8ce61555429941ae14df36,Who are Randal Kleiser and Kyle Schickner related,1.0,1.0,0.125,False
+166,5a90bbd755429933b8a205cb,Quantrill's Raiders were the best known of the,0.0,0.0,0.0,True
+166,5ac3da89554299204fd21ea5,Who directed more movies Vincent Sherman or David,0.0,0.0,0.0,True
+166,5ae5ac64554299546bf82f1b,What year was the American television sportscaster born,1.0,1.0,0.5,False
+166,5abaa1b355429939ce03dd3e,What was George Montgomery born in,0.0,0.0,0.0,True
+166,5ac2ce4d554299218029db64,1951 1959,0.0,0.0,0.0,True
+167,5a8f53735542992414482a4f,Where does the NFL team who Cory Procter,0.0,0.0,0.0,True
+167,5ae3fffd5542995dadf242b5,Which character did Michael Dobson voice as an,0.5,0.5,0.25,False
+167,5a76c3d95542994aec3b716f,Teagan Croft is which fictional superheroine based on,0.0,0.0,0.0,True
+167,5adea85b55429939a52fe92a,Paolo Posi,0.0,0.0,0.0,True
+167,5a76608c5542992db947377a,Who owns the sister publication of Wired,1.0,1.0,0.5,False
+167,5ac2c309554299218029db24,What city is the headquarters of the company,0.0,0.0,0.0,True
+167,5ab8e0345542991b5579f024,Who is Nicole Garcia,0.0,0.0,0.0,True
+167,5ab70d2f5542993667793f19,Query When was racquetball added to the Pan,1.0,1.0,0.25,False
+168,5a7317fe5542994cef4bc454,Which actress starred in Visions and was born,0.0,0.0,-0.1,False
+168,5a73af0955429978a71e907d,What English actor born in 1972 was involved,0.0,0.0,0.0,True
+168,5a860e44554299211dda2a5b,Taekwondo,1.0,1.0,0.5,False
+168,5a8cb17a554299240d9c21e0,Who directed the 2004 film Lemony Snicket's A,1.0,1.0,0.45,False
+168,5add55045542992ae4cec50e,James Garfield Durham baseball player played a minor,0.0,0.0,0.0,True
+168,5a7388c455429905862fe058,The fictional location featured in the children's novel,0.0,0.0,0.0,True
+168,5add40af5542995b365faada,Randall Franks is American,0.0,0.0,-0.025,False
+168,5abffc285542994516f45572,What historical fiction drama did Steven Hartley appear,0.0,0.0,0.0,True
+169,5a90347055429933b8a20495,In Melbourne death of a soldier star strangled,1.0,1.0,0.125,False
+169,5ab5be1d5542997d4ad1f1d1,Country of origin for Blue in the Face,0.0,0.0,0.0,True
+169,5ab960c655429970cfb8ea9e,Hemel Hempstead railway station is on the West,0.0,0.0,0.0,True
+169,5adc19cb554299438c868d58,Which state does Doug Didero come from,0.0,0.0,0.0,True
+169,5adec50555429975fa854f86,Is Yan'an in the same province as Donggang,1.0,1.0,0.25,False
+169,5ae27db35542992decbdcd29,Mundial de F tbol de 1990,1.0,1.0,0.25,False
+169,5a7a5ed75542996c55b2dd84,Who directed the 2007 film Hansel and Gretel,1.0,1.0,0.07500000000000001,False
+169,5ae1fb09554299234fd04382,Who casted the film directed by John G,0.0,0.0,0.0,True
+170,5a83047155429966c78a6aea,Meek Mill appeared in the 2015 tour of,1.0,1.0,0.125,False
+170,5ae3f48b5542995ad6573ce6,How many teams are in the Danish ice,1.0,1.0,0.5,False
+170,5a79113e554299029c4b5ef5,Who was born first Sherman Alexie or Adunis,0.0,0.0,0.0,True
+170,5ae32d535542990afbd1e0c2,Bruce Geller birth year,1.0,1.0,0.325,False
+170,5add52965542990dbb2f7e2b,What year did Rush form given Virtuality is,1.0,1.0,0.25,False
+170,5abd3e265542996e802b4750,First Name Woody,1.0,1.0,0.125,False
+170,5a89f5fe55429970aeb701b3,Who was Dave Carter the American folk singer,0.0,0.0,0.0,True
+170,5ae601985542996de7b71ae8,When was the French singer songwriter musician actress,1.0,1.0,0.875,False
+171,5ae07e8855429945ae959382,Who co wrote the comedy film About a,1.0,1.0,0.125,False
+171,5ab3e79a554299233954ffe6,Charles Townshend 2nd Viscount Townshend was appointed Secretary,0.5,0.5,0.375,False
+171,5ac38cc0554299741d48a28b,What year was the company which produced the,0.0,0.0,0.0,True
+171,5a82a5ec55429954d2e2eb95,Who published books in multiple genres including a,1.0,1.0,0.25,False
+171,5a7a782855429941d65f2667,Album Ultraviolence,1.0,1.0,0.25,False
+171,5ae2b4a05542994d89d5b436,Who provides the voice of Mike Wazowski in,1.0,1.0,0.2,False
+171,5a7cb77f554299683c1c634d,What genre of music did Underground an American,0.0,0.0,0.0,True
+171,5a81564155429938b6142339,Toy Story 3 starred Emily Hahn voicing Bonnie,0.5,0.5,0.0625,False
+172,5ab3ac2d554299753aec5981,What former governor of New York helped found,0.0,0.0,0.0,True
+172,5ae652b455429908198fa586,Name for uncontacted indigenous communities without significant global,1.0,1.0,0.375,False
+172,5a7ba998554299294a54aa75,Who is older Sebastian Gutierrez born 18 April,0.0,0.0,-0.1,False
+172,5ab410745542996a3a969f09,What number episode did Daniel Kaluuya portray Bing,1.0,1.0,0.375,False
+172,5ae76cd555429952e35ea911,What is the release year of The Departed,1.0,1.0,0.625,False
+172,5ab572fd554299494045efd8,Michigan US 12 St Joseph River,0.0,0.0,0.0,True
+172,5adf67685542992d7e9f9337,Who was Christopher Nolan's director when Matthew Tempest,1.0,1.0,0.625,False
+172,5ae07e8855429945ae959382,Gregory Jacobs,0.0,0.0,0.0,True
+173,5a7a9cea5542990198eaf162,Who wrote Atlas Shrugged film adaptations,1.0,1.0,0.04999999999999999,False
+173,5a80e3f855429938b6142236,Juwan Howard beat the Boston Celtics to win,0.0,0.0,0.0,True
+173,5ae4c0af5542995dadf243d8,E J Singler plays for the Canadian G,0.0,0.0,0.0,True
+173,5a87d7f45542997e5c09a576,Are Debbie Harry and Kim Tae yeon both,0.0,0.0,0.0,True
+173,5ae6539455429908198fa58d,Guitarist from MC5 legend Wayne Kramer produced the,1.0,1.0,0.125,False
+173,5ae656eb55429908198fa5a0,Who is the publisher of Batman fan films,1.0,1.0,0.125,False
+173,5a70f9b45542994082a3e471,Query Name of the plug in hybrid car,0.5,0.5,0.1875,False
+173,5ab75d3955429928e1fe3850,In 2011 what was the population of Clarendon,0.0,0.0,-0.025,False
+174,5a7b5f7a5542992d025e6831,Jose Ortiz the jockey who has been a,0.0,0.0,0.0,True
+174,5ab9257b554299753720f749,What was Richard Dawkins' contribution concerning the Boeing,0.0,0.0,0.0,True
+174,5abe78bf5542993f32c2a124,Which movie had Sterling Holloway voice acting role,1.0,1.0,0.25,False
+174,5ac19a455542994ab5c67d8f,Which of the plants Anacampseros or Prostanthera is,0.0,0.0,0.0,True
+174,5a84994e5542992a431d1a6e,Question When was the singer Paul Anka inducted,1.0,1.0,0.25,False
+174,5a7b2815554299042af8f71b,Airline owner companies of Japan's low cost Value,1.0,1.0,0.125,False
+174,5adfec0455429925eb1afb32,Douglas Adams and P G Wodehouse were they,1.0,1.0,0.75,False
+174,5a79addd5542994bb9457037,Where do Antanas Kavaliauskas's college basketball team Texas,1.0,1.0,0.125,False
+175,5a7311615542994cef4bc438,What actress plays Grace Gates in Footballers' Wives,0.0,0.0,0.0,True
+175,5ac14bf85542991316484add,John Roskos who was traded by the Padres,0.5,0.5,0.125,False
+175,5adbf9d855429947ff173882,What are the main topics discussed in both,0.0,0.0,-0.1,False
+175,5ae2f84155429928c4239580,Who claimed responsibility for the hotel attack in,1.0,1.0,0.5,False
+175,5abbf2a955429931dba145dc,Which Amtrak Northeast Corridor service is considered the,0.5,0.5,0.4125,False
+175,5ab9e3ed554299232ef4a258,When was Dauvit Broun born who coined Chimerica,0.5,0.5,0.0625,False
+175,5a74765e55429974ef308c04,Which occupation does Gareth Evans have in common,0.0,0.0,-0.1,False
+175,5a8b560855429950cd6afcba,Who wrote Facing Ali George Foreman was a,1.0,1.0,0.125,False
+176,5a7a24f15542990783324e8f,Victory Garden built to commemorate Battle of 1622etween,0.0,0.0,-0.17500000000000002,False
+176,5adf877b5542993344016cca,Who directed Thirst at the 2009 Sitges Film,1.0,1.0,0.5,False
+176,5abbb5125542992ccd8e7f78,What novel does The Lizzie Bennet Diaries web,0.0,0.0,0.0,True
+176,5a74dafe5542996c70cfae1a,Who founded the University of Toronto,1.0,1.0,0.125,False
+176,5ae65f5f5542996d980e7b26,Margot Sanger Katz currently works for the Timehernow,0.0,0.0,0.0,True
+176,5add1deb5542990d50227de9,How many applicants did the University of California,1.0,1.0,0.625,False
+176,5a86760b554299211dda2b46,What city did the American rapper born in,0.5,0.5,0.0625,False
+176,5a8f7e7f554299458435d659,Natality of actress playing Brittany in Sexy,1.0,1.0,0.225,False
+177,5a7c947f5542990527d554d6,Which American Top 40 host was in the,0.0,0.0,0.0,True
+177,5adbe882554299438c868cd8,What is the city where SIASUN UAV was,1.0,1.0,0.125,False
+177,5a7f2c035542994959419aaa,Leona Lewis achieved national recognition when she won,0.0,0.0,0.0,True
+177,5a84a6d95542997175ce1f12,Former Estate of Aloha from Hawaii Via Satellite,0.0,0.0,-0.025,False
+177,5a7b291655429927d897bf4b,Which opera by Alessandro Scarlatti was first performed,0.0,0.0,0.0,True
+177,5ac563105542993e66e823d6,When was Larry Clark's controversial teen film Kids,1.0,1.0,0.25,False
+177,5ae32586554299495565db40,What country is the Mauricio B ez Bridge,0.0,0.0,0.0,True
+177,5ae56fa5554299546bf82edc,Which British entertainment company created Portugal Tem Talento,0.0,0.0,0.0,True
+178,5ae0065455429942ec259bee,Indian astrophysicist best known for this equation,1.0,1.0,0.5,False
+178,5adf84605542995ec70e9028,Gregg Rolie and Rob Tyner are keyboardist guitarists,1.0,1.0,0.375,False
+178,5a876a9b5542996e4f3087e4,Where is Diageo based,1.0,1.0,0.375,False
+178,5a83772e5542993344746015,After growing up in Taylorsville Mississippi who had,1.0,1.0,0.125,False
+178,5a79addd5542994bb9457037,Home games of Antanas Kavaliauskas's college basketball team,0.0,0.0,0.0,True
+178,5a8637725542991e771815c3,What 1959 American thriller directed by Alfred Hitchcock,1.0,1.0,0.375,False
+178,5a776ab0554299373536026a,What was released first Plugged in Permanent or,0.0,0.0,0.0,True
+178,5ab99c055542996be202056e,Which artist contributed to Izzard and won the,0.0,0.0,0.0,True
+179,5abb16a15542996cc5e49f9c,Tariq Aziz TV channel launched in Pakistan in,1.0,1.0,0.25,False
+179,5ab818fc5542990e739ec81e,Sukhoi founded what team that later led the,1.0,1.0,0.75,False
+179,5ab2c086554299545a2cfa55,Who plays Old Spice commercials in 1974,1.0,1.0,0.125,False
+179,5a7cf1ea55429909bec768b5,J Michael Lenihan was an American politician,0.0,0.0,0.0,True
+179,5a73af0955429978a71e907d,What English actor born in 1972 was part,0.0,0.0,-0.025,False
+179,5a8dcf315542994ba4e3dd29,Original venue called EnergySolutions Arena prior to UFC,1.0,1.0,0.475,False
+179,5a7311615542994cef4bc438,What English actress plays Amber Gates in the,0.0,0.0,0.0,True
+179,5adf5fa85542993344016c62,What American retailer owned cooperative owns the Under,0.0,0.0,0.0,True
+180,5adce7d55542992c1e3a2496,Are Squirrel Nut Zippers and Kongos both rock,1.0,1.0,0.375,False
+180,5a7d318d55429907fabef0c9,What did David Coulthard win in the 2000,1.0,1.0,0.25,False
+180,5a8a67b555429970aeb702cf,What condition did Kyle Broflovski contract from the,0.0,0.0,-0.025,False
+180,5ab80d325542990e739ec807,What is the name of the pop band,0.0,0.0,0.0,True
+180,5adc0f05554299438c868d18,What is the Boston based rock band that,1.0,1.0,0.1,False
+180,5ae706195542995703ce8bbe,Abdelaziz al Tebaa was the founder of the,0.0,0.0,0.0,True
+180,5ab9406e554299131ca422e3,1791,0.0,0.0,0.0,True
+180,5ae23bcd5542992decbdcc98,Which country was citizen Kartam Joga from during,0.0,0.0,0.0,True
+181,5ab326d4554299194fa9357f,What album was the song Gentleman from,0.0,0.0,-0.025,False
+181,5a8a177e55429970aeb7024c,Which state features locations named after James Forrestal,1.0,1.0,0.5,False
+181,5a88323e5542997e5c09a5a0,What year did the Arizona Coyotes ice hockey,0.0,0.0,0.0,True
+181,5a8ffd015542995651fb5095,What war does the British Mosquito aircraft serve,1.0,1.0,0.125,False
+181,5abe963e55429965af743f39,Where was the World Junior Ice Hockey Championships,1.0,1.0,0.625,False
+181,5ac550fb5542993e66e82302,How many tropical storms were in the 2013,1.0,1.0,0.375,False
+181,5ae6fc09554299572ea54661,Album Charice,0.5,0.5,0.0625,False
+181,5ae780e85542997ec2727672,Diane Roark was wrongly suspected of leaking information,0.0,0.0,0.0,True
+182,5ae5e8eb554299546bf82fbf,Who directed the film where Amara Karan made,0.0,0.0,0.0,True
+182,5abc1afd5542993a06baf883,DICE Los Angeles founded in 2001,0.0,0.0,0.0,True
+182,5ab29bc4554299449642c930,Schnucks Fred Gottschalk Grocery Store,1.0,1.0,0.325,False
+182,5adebcec554299728e26c7a2,Which band Nada Surf or Shihad is an,1.0,1.0,0.325,False
+182,5a7134385542994082a3e663,Michael Monroe or Brett Anderson who released the,1.0,1.0,0.4375,False
+182,5ab99c055542996be202056e,Which contributor to Izzard won the 2016 Hugo,0.0,0.0,0.0,True
+182,5ac3e1405542997ea680c973,Which Australian home of Sacred Heart College is,0.0,0.0,0.0,True
+182,5ae233da5542992decbdcc55,What is the name of the regional transportation,0.0,0.0,0.0,True
+183,5add3ad75542997545bbbccb,To control this oil industry what oil magnate,1.0,1.0,0.5,False
+183,5ae747da5542991e8301cc4f,What year did Portland based band Storm Large,0.5,0.5,0.2625,False
+183,5a77f8f15542995d8318133d,When did the sixth season premiere of the,1.0,1.0,0.5,False
+183,5a78a952554299078472771a,How far is St Cyprian's Church from London,0.0,0.0,-0.07500000000000001,False
+183,5a8fb4f95542997ba9cb32f4,Who wrote the script for the drama film,0.0,0.0,-0.07500000000000001,False
+183,5abd23095542992ac4f381f0,Are Asparagus and Buddleja both types of shrubs,1.0,1.0,0.75,False
+183,5ae3fffd5542995dadf242b5,Echo Quality What character does Michael Dobson voice,0.5,0.5,0.1875,False
+183,5ab8e0345542991b5579f024,Who is Nicole Garcia an English actress who,0.0,0.0,0.0,True
+184,5adf5a8e5542995ec70e8fce,Who did both Ivo Andri and Eldridge Cleaver,1.0,1.0,0.125,False
+184,5abe07935542991f661060b0,Who wrote the 2013 episode of Modern Family,1.0,1.0,0.5,False
+184,5ae02082554299025d62a419,Query Who was named at the 2007 Sony,0.0,0.0,0.0,True
+184,5ab6f772554299110f219a80,What book series written by Cecily von Ziegesar,1.0,1.0,0.5,False
+184,5a8f9a24554299458435d690,remixes of the lady gaga studio album The,1.0,1.0,0.375,False
+184,5ae4094855429970de88d897,Yehudi Menuhin collaborated with Ravi Shankar on the,1.0,1.0,0.625,False
+184,5ab80d325542990e739ec807,Name of pop band founded by Palash Sen,1.0,1.0,0.125,False
+184,5ab36f5f55429976abd1bca6,What is the name of the American singer,0.0,0.0,0.0,True
+185,5ac3d497554299076e296c98,Arena chronicles which Canadian filmmaker's adventures,0.0,0.0,0.0,True
+185,5abd58f955429933744ab782,Query Where was the work La damnation de,1.0,1.0,0.375,False
+185,5ae52f835542992663a4f143,What is located west of Birdshit Island,0.0,0.0,-0.05,False
+185,5a7c30f85542996dd594b8ba,From what town is Zac Farro,0.0,0.0,-0.1,False
+185,5ab9406e554299131ca422e3,What year was Cornelius Lawrence born,0.0,0.0,0.0,True
+185,5ae3a4ef5542992f92d82321,Guitarist who collaborated with both Earl Slick and,0.0,0.0,-0.025,False
+185,5a873d2255429960ec39b771,What studio produced Jeffrey Jeff Bushell's film Beverly,1.0,1.0,0.375,False
+185,5a8034d9554299485f59858b,Which artist has more members State Radio or,1.0,1.0,0.25,False
+186,5ac3dfa05542997ea680c965,Which BBC Radio sitcom features Rita May Christopher,0.0,0.0,0.0,True
+186,5ab7f5c35542992aa3b8c892,Which Serbain footballer had a major role in,1.0,1.0,0.625,False
+186,5adc231c5542994650320c8a,Does Pink Gin or Jack and Coke use,1.0,1.0,0.25,False
+186,5a748b9f55429974ef308c20,Which was established first Gennaro Lombardi's or Valentino's,1.0,1.0,0.125,False
+186,5adfa82255429942ec259ada,When was Norway's military branch established,1.0,1.0,0.125,False
+186,5a7ba146554299294a54aa3b,Cleveland Centennial half dollar creator,1.0,1.0,0.25,False
+186,5adf4cd95542995ec70e8fba,Enid Crow,0.0,0.0,0.0,True
+186,5a8d23ee55429941ae14df87,What was Luc Besson's film in 2017 about,1.0,1.0,0.5,False
+187,5adf8eba5542993344016d07,Query Do Onyx and Game For Fame share,1.0,1.0,0.875,False
+187,5a8afa6c55429971feec45bb,Isla Fisher appeared in a 2008 romantic comedy,1.0,1.0,0.375,False
+187,5a78f826554299148911f9c1,What era was the Haskell Free Library and,1.0,1.0,0.625,False
+187,5abd1ba155429933744ab72b,What American indie rock band did Jenny Lewis,1.0,1.0,0.625,False
+187,5a7f99ac55429969796c1add,Which alcoholic drink does Justin Timberlake sing about,0.5,0.5,0.1875,False
+187,5abe78bf5542993f32c2a124,What movie did the voice actor Sterling Holloway,1.0,1.0,0.375,False
+187,5addefc85542997dc79070cb,What characterizes the professions of writer and rapper,0.0,0.0,0.0,True
+187,5a8282b155429940e5e1a8e2,Nexus and Girlfriends are both entertainment media,1.0,1.0,0.30000000000000004,False
+188,5a7388c455429905862fe058,Narnia,1.0,1.0,0.125,False
+188,5ae601985542996de7b71ae8,When was Vanessa Paradis born,1.0,1.0,0.75,False
+188,5a810fab554299260e20a228,Way Back into Love is a Pop song,0.0,0.0,0.0,True
+188,5a8adde35542992d82986fba,Who did the host of Nickelodeon's 1st Annual,0.5,0.5,0.0625,False
+188,5a75d7d0554299109176e5a5,Did Mikhail Glinka compose Kamarinskaya,0.0,0.0,0.0,True
+188,5a8be67f5542995d1e6f1460,Who followed the mother Barbara,0.0,0.0,-0.05,False
+188,5a7fd0ab5542992e7d278daf,were Jonathan Lynn a film director,0.5,0.5,0.125,False
+188,5a831d3f5542995ce29dcd34,School district overseeing the schools in the village,0.0,0.0,-0.025,False
+189,5a7f965b5542995d8a8ddeac,John the Baptist,0.0,0.0,0.0,True
+189,5a84b7685542997b5ce3ff26,Which 1996 crime thriller with an ensemble cast,1.0,1.0,0.375,False
+189,5a8a30ad5542992d82986eec,What television series did Thomas Tommi Ohrner starring,0.0,0.0,0.0,True
+189,5ae0765c5542993d6555eb63,Fourth International Posadist J Posadas,1.0,1.0,0.375,False
+189,5ab48b455542991779162cd2,What is the size in acres of the,0.0,0.0,0.0,True
+189,5ade025e5542997dc790711e,Which Super Bowl game did Malcolm Smith win,1.0,1.0,0.125,False
+189,5ac563105542993e66e823d6,When was Larry Clark's controversial teen film Kids,1.0,1.0,0.5,False
+189,5a7b9890554299294a54aa10,Which actor portrayed Breckin Meyer in the 2013,0.0,0.0,0.0,True
+190,5a84c4445542994c784dda34,How many copies of The Leopard books have,0.5,0.5,0.125,False
+190,5a79186f55429907847277b0,Who is older,0.0,0.0,0.0,True
+190,5ae4a1a85542995ad6573dd3,Corydon Indiana,0.0,0.0,-0.15000000000000002,False
+190,5a860e44554299211dda2a5b,Taekwondo,1.0,1.0,0.375,False
+190,5a7221c955429971e9dc92b7,Eastern Air Defense Sector Headquarters Location,1.0,1.0,0.125,False
+190,5a89cfa35542993b751ca99d,What is the name of the royal figure,0.0,0.0,0.0,True
+190,5adf4cd95542995ec70e8fba,Androgynous model also songwriter record producer known for,0.0,0.0,0.0,True
+190,5abf9ce85542997ec76fd402,Barnes v Glen Theatre Inc and Michigan v,0.0,0.0,0.0,True
+191,5ae0572855429945ae95931d,Which Colorado city is the MLB team Rafael,1.0,1.0,0.225,False
+191,5ab67cbe5542995eadef0006,Who created the spy sitcom that aired as,1.0,1.0,0.125,False
+191,5add68c55542992200553b00,Title Ducie River Content The Ducie River is,0.0,0.0,0.0,True
+191,5ae7bffe554299540e5a5652,Country of origin for Chopin's Allegro de concert,1.0,1.0,0.225,False
+191,5adbf23a55429944faac23c5,Terry Fator heads the Mirage Las Vegas,1.0,1.0,0.125,False
+191,5a73f2835542993a88ae2eaa,What 2011 American comedy film did Ludwig G,0.0,0.0,0.0,True
+191,5a84e2865542997b5ce3ff7e,Gary Oldman,0.0,0.0,0.0,True
+191,5adc9003554299438c868dfc,Based on the census data what was the,0.0,0.0,0.0,True
+192,5abc15e8554299700f9d77d6,In which city is the Italian eyewear conglomerate,1.0,1.0,0.5,False
+192,5ab410745542996a3a969f09,Which episode did Daniel Kaluuya appear in as,1.0,1.0,0.625,False
+192,5a8dfa0c5542995085b37368,Who wrote the play also featuring Orson Wells,1.0,1.0,0.125,False
+192,5ac270615542992f1f2b38c8,Which person besides Domhnall Gleeson and Rose Byrne,1.0,1.0,0.125,False
+192,5ac1b90e5542994ab5c67ddf,Who created Sykes a 1960's British sitcom starring,0.0,0.0,0.0,True
+192,5adea85b55429939a52fe92a,Which capital city of both the region of,1.0,1.0,0.25,False
+192,5add45915542997545bbbd0f,Scenestar was known to organise events at the,0.0,0.0,0.0,True
+192,5a8af4a355429971feec45b2,Which major property of Mandalay Resort Group has,0.0,0.0,0.0,True
+193,5ae07e8855429945ae959382,Martin Freeman co wrote About a Boy,1.0,1.0,0.25,False
+193,5ab50c095542990594ba9cee,Performance associated with dhrupad style by Abdul Rashid,1.0,1.0,0.35,False
+193,5adf9d8b554299025d62a2e4,During which movie did Evan Rachel Wood become,0.0,0.0,-0.025,False
+193,5abed8335542997ec76fd37e,Which Ukranian Canadian businessman holds both the position,0.0,0.0,0.0,True
+193,5adccbae5542990d50227d26,Which actress starred in the films Janie Jones,0.0,0.0,-0.07500000000000001,False
+193,5ab7cac955429928e1fe38f7,Who starred in Rajakumari Tamil Rajakumari Tamil,0.0,0.0,0.0,True
+193,5a762420554299109176e65c,What film did Spencer Fox star in under,0.5,0.5,0.125,False
+193,5a7f74da55429969796c1a60,Which TV series did Will Mellor from the,1.0,1.0,0.125,False
+194,5a82f1b455429966c78a6aa6,What president did the chairman of the Commission,0.0,0.0,0.0,True
+194,5a7ff66a5542992e7d278dce,Are both Pylon and Babes in Toyland from,1.0,1.0,0.325,False
+194,5ac2476755429951e9e68520,Were Ry nosuke Akutagawa and Carl Sagan both,0.0,0.0,0.0,True
+194,5a7df7d95542995f4f402357,What ocean does Moriches Bay connect to,1.0,1.0,0.125,False
+194,5ab3ac2d554299753aec5981,What prominent early conservationist and student of Native,0.0,0.0,0.0,True
+194,5a81f8e955429926c1cdadcb,The daughter of former Congressman Pat Williams co,0.0,0.0,0.0,True
+194,5adf2bda5542993a75d26414,Rhoda Williams had a voice as Drizella Tremaine,0.0,0.0,0.0,True
+194,5a75e760554299109176e5c4,For Those Who Think Young features Alan Young,0.5,0.5,0.3125,False
+195,5ab2cc6255429916697740e4,Which epic high fantasy novel by J R,1.0,1.0,1.0,True
+195,5abc6e17554299700f9d78c2,Trey Parker co created the character Stanley Marsh,1.0,1.0,0.125,False
+195,5a7a5e9055429941d65f25e3,What year did the water company that owns,1.0,1.0,0.25,False
+195,5a7a79075542990783324f5a,What American actress portrayed Barbara Barb Dutton Henrickson,0.0,0.0,0.0,True
+195,5a722d8a55429971e9dc9332,Which hard rock guitarist co wrote Monkey On,0.0,0.0,0.0,True
+195,5a7221c955429971e9dc92b7,Air Force base for eastern air defense sector,1.0,1.0,0.125,False
+195,5a8f57ba554299458435d5c6,What more past occupations did the film director,0.0,0.0,0.0,True
+195,5a7d318d55429907fabef0c9,What did David Coulthard win at the 2000,1.0,1.0,0.125,False
+196,5a8dd1e855429917b4a5bcbc,What team held the contract for Mat Bodie,1.0,1.0,0.125,False
+196,5a77f4f35542995d83181336,Who is Althea Currier and born in Lakeland,0.0,0.0,0.0,True
+196,5a8f55a65542992414482a5d,Do Waldsteinia and Obregonia have the same number,1.0,1.0,0.375,False
+196,5adf7de55542995534e8c7cc,What actor plays Wolverine in the film series,0.0,0.0,0.0,True
+196,5a714b135542994082a3e786,What is the year referenced in Georgia Tech's,0.5,0.5,0.1875,False
+196,5a8283d355429966c78a6a3d,Ladislao Vajda and Todd Graff both involved in,0.0,0.0,-0.025,False
+196,5abbbd0f55429931dba144d5,What infamous event occurred in 1988 involving Jos,0.0,0.0,-0.1,False
+196,5a710b585542994082a3e509,Nationality of the star of The Monster who,0.5,0.5,0.25,False
+197,5a7a3c725542990783324ed4,Who wrote the screenplay for the 1995 British,0.0,0.0,0.0,True
+197,5ab5ce2d554299488d4d9a32,What date did the TV series Bhabi Ji,1.0,1.0,0.25,False
+197,5abdb56655429965af743df7,Toy Story character model Shrek character model William,0.0,0.0,0.0,True
+197,5ac0bf0b5542992a796ded78,The Poet Laureate of the United Kingdom wrote,0.5,0.5,0.0625,False
+197,5ac24b8c55429951e9e68534,Street that crosses Tarntanyagga square Adelaide,1.0,1.0,0.125,False
+197,5ae22e1d554299234fd04417,Langley Township,1.0,1.0,0.6,False
+197,5a88eae4554299206df2b3a8,Who directed the 2013 Bollywood romance film produced,1.0,1.0,0.25,False
+197,5a84807c554299123d8c2277,Is Qwirkle or Evo a type of board,1.0,1.0,0.05,False
+198,5ae56810554299546bf82ed2,What award did Subbalakshmi's daughter Thara Kalyan win,1.0,1.0,0.375,False
+198,5a7a0e125542996a35c170ad,Domenico Cimarosa,0.0,0.0,0.0,True
+198,5ab682345542995eadef001a,Mabee House Schenectady County Historical Society established date,1.0,1.0,0.125,False
+198,5ac4e2155542995c82c4ad79,Where does Jon Fitch train,1.0,1.0,0.125,False
+198,5adcb9035542994734353780,Roman politician and general who played a critical,1.0,1.0,0.75,False
+198,5aba99cd55429901930fa852,Grant making body operated by Peter Thiel,1.0,1.0,0.125,False
+198,5ae1159b55429901ffe4ad66,Is Juliette and the Licks a rock band,1.0,1.0,0.25,False
+198,5ab6eaa8554299710c8d1fb6,Title of the disaster film directed by Kim,1.0,1.0,0.375,False
+199,5ab7432a554299110f219ae6,Blaise Cendrars Julian Barnes,1.0,1.0,0.45,False
+199,5a7da4215542990b8f5039ea,Peter Filkins held a residency at the artists',0.0,0.0,0.0,True
+199,5a7f3fa355429934daa2fd48,What 1990s psychological horror film inspired Escape from,0.0,0.0,0.0,True
+199,5a8c585d554299653c1aa044,Who else wrote and directed the 2011 drama,0.0,0.0,0.0,True
+199,5a8a67b555429970aeb702cf,What disease did Kyle Broflovski catch from one,0.0,0.0,-0.025,False
+199,5a739b0f5542992d56e7e373,Antron Brown' highest speed in drag racing championships,1.0,1.0,0.375,False
+199,5ae80e0f554299540e5a5713,Which American Canadian actress and poker player stars,1.0,1.0,0.5,False
+199,5a7d9d2a5542995f4f40228e,Lynn McGruder's college college education history,0.0,0.0,-0.15000000000000002,False

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "run_tag": "step22_query_sft",
+    "smoke": false,
+    "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+    ],
+    "picked_lr": 3e-05,
+    "q_steps": 200,
+    "blocks": [
+      3000,
+      4000
+    ],
+    "n_eval_per_block": 1000,
+    "view": "shown",
+    "prereg": "research/PREREG_stage0.md",
+    "checks": {
+      "every lr trained every step": true,
+      "no NaN in training log": true,
+      "loss falls (full run only)": true,
+      "1,600 best-of-8 targets (full run only)": true,
+      "Step 11 SFT reader reproduces its E1 71.53 (\u00b10.5)": true,
+      "reloaded query adapter reproduces its E1 gain (\u00b10.01)": true,
+      "every question has 4 steps": true,
+      "every reader read every item": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true,
+      "questions 3000-4999 only": true
+    }
+  },
+  "E1_gold_gain": {
+    "untrained": {
+      "gain": 0.2536,
+      "dup_pct": 6.52
+    },
+    "grpo_step6b": {
+      "gain": 0.5652,
+      "dup_pct": 1.45
+    },
+    "lr3e-05": {
+      "gain": 0.308,
+      "dup_pct": 3.62
+    },
+    "lr0.0001": {
+      "gain": 0.2754,
+      "dup_pct": 3.62
+    },
+    "lr0.0003": {
+      "gain": 0.279,
+      "dup_pct": 5.07
+    },
+    "picked_reloaded": {
+      "gain": 0.308,
+      "dup_pct": 3.62
+    }
+  },
+  "best_of_8": {
+    "mean_best_reward": 0.5114,
+    "mean_group_reward": 0.1795,
+    "best_gain_pos_pct": 53.87,
+    "all_equal_groups_pct": 39.62
+  },
+  "E1_step11_sft_shown_check": {
+    "F1": 71.53,
+    "EM": 63.33,
+    "words": 2.22
+  },
+  "F1_by_t": {
+    "1.5B_sft_s0": {
+      "1": 49.24,
+      "3": 49.58
+    }
+  },
+  "coverage_by_t": {
+    "0": 36.4,
+    "1": 51.65,
+    "2": 56.95,
+    "3": 60.0
+  }
+}
