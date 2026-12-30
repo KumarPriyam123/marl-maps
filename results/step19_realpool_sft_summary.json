@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "run_tag": "step19_realpool_sft",
+    "smoke": false,
+    "hide_train": false,
+    "lr": 0.0001,
+    "seeds": [
+      0
+    ],
+    "n_steps": 250,
+    "blocks": [
+      3000,
+      4000
+    ],
+    "n_eval_per_block": 1000,
+    "view": "shown",
+    "prereg": "research/PREREG_stage0.md",
+    "checks": {
+      "every seed trained every step": true,
+      "no NaN in training log": true,
+      "loss falls (full run only)": true,
+      "Step 11 SFT reader reproduces its E1 71.53 (\u00b10.5)": true,
+      "reloaded adapters reproduce their E1 (\u00b10.5)": true,
+      "seeds differ from each other": true,
+      "every question has 4 steps": true,
+      "every reader read every item": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true,
+      "Step 15 queries reproduced (>=98%)": true,
+      "questions 3000-4999 only": true,
+      "every TRAIN question has real pools at t1-t3": true,
+      "TRAIN pools never touch validation questions": true
+    }
+  },
+  "E1": {
+    "untrained": {
+      "F1": 54.9,
+      "EM": 45.0,
+      "words": 3.46
+    },
+    "seed0": {
+      "F1": 68.27,
+      "EM": 59.33,
+      "words": 2.14
+    }
+  },
+  "E1_step11_sft_shown_check": {
+    "F1": 71.53,
+    "EM": 63.33,
+    "words": 2.22
+  },
+  "F1_by_t": {
+    "1.5B_sft_realpool_s0": {
+      "1": 58.34,
+      "3": 61.85
+    }
+  },
+  "coverage_by_t": {
+    "0": 36.4,
+    "1": 71.1,
+    "2": 77.6,
+    "3": 81.4
+  },
+  "step15_query_identical_pct": 100.0,
+  "train_pool_coverage_by_t": {
+    "0": 37.38,
+    "1": 70.43,
+    "2": 78.3,
+    "3": 81.3
+  }
+}
