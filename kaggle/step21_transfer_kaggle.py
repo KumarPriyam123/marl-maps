@@ -356,8 +356,8 @@ checks = {
     "every reader read every item": all(len(d) == n_items for d in pr.values()),
     "no empty answers (<5%)": (allr.pred.str.strip() == "").mean() < 0.05,
     "the two readers differ": bool((pr["1.5B_sft_s0"].pred.values != pr["1.5B_grpo_s0"].pred.values).any()),
-    "the two query agents differ at t3": bool((traj[(traj.t == 3) & (traj.set == "pools_grpo")].sort_values(["dataset", "block", "id"]).query.values
-                                               != traj[(traj.t == 3) & (traj.set == "pools_base")].sort_values(["dataset", "block", "id"]).query.values).any()),
+    "the two query agents differ at t3": bool((traj[(traj.t == 3) & (traj.set == "pools_grpo")].sort_values(["dataset", "block", "id"])["query"].values
+                                               != traj[(traj.t == 3) & (traj.set == "pools_base")].sort_values(["dataset", "block", "id"])["query"].values).any()),
     "gold titles found for every question": bool(traj[traj.t == 0].groupby("dataset").size().min() > 0)
                                             and all(len(q["gold_titles"]) >= 1 for rows in QUESTIONS.values() for q in rows),
     "no prompt truncated (<32k tokens)": bool(allr.prompt_tokens.max() < 32000),
