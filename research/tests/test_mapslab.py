@@ -367,3 +367,21 @@ def test_stage0f_rules():
     assert r["S0F"]["control"] == "hidden" and r["S0F"]["verdict"].startswith("CONTRIBUTION")
     r, _ = S.analyse_f(sh, hi, real(.0))
     assert r["S0F"]["verdict"] == "NOT A CONTRIBUTION"
+
+
+def test_stage0c_rules():
+    from research.mapslab import stage0 as S
+    sh, _ = _s0b_data(0)
+    rng = np.random.default_rng(4)
+    g = sh.copy(); g["reader"] = g.reader.map(dict(zip(S.SHOWN, S.GRPO15))); g["f1"] = np.clip(g.f1 - .04, 0, 1)
+    both = pd.concat([sh, g], ignore_index=True)
+    def dapo(add):
+        d = g[g.reader == S.GRPO15[0]].copy(); d["reader"] = S.DAPO[0]
+        d["f1"] = np.clip(d.f1 + add + rng.normal(0, .01, len(d)), 0, 1)
+        return d
+    r, md = S.analyse_c(both, dapo(.035))
+    assert r["S0C"]["verdict"].startswith("STARVED")
+    r, _ = S.analyse_c(both, dapo(.0))
+    assert r["S0C"]["verdict"] == "SFT beats GRPO STANDS"
+    r, _ = S.analyse_c(both, dapo(.015))
+    assert r["S0C"]["verdict"] == "UNRESOLVED"

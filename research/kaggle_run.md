@@ -109,3 +109,8 @@ questions, 3 steps, 12 questions of block 3000), then `SMOKE = False` (real pool
 SFT, Step 15 pools read shown at t1/t3; about 3-4 h). Copy `step19_realpool_sft_{eval,traj,train_traj}.csv`,
 `_train_log.csv`, `_summary.json` into `results/` and `step19_realpool_sft_seed0_adapter/` into
 `adapters/step19_realpool_sft_seed0/`, run `python -m research.mapslab.run` (S0F).
+
+0c, Step 20, `kaggle/step20_dapo_kaggle.py`, kernel `USER/marl-maps-step20-dapo`. Smoke (3 steps, 12 questions),
+then `SMOKE = False` (DAPO reader seed 0, 250 steps with dynamic sampling, then Step 15 pools read shown at t1/t3;
+about 5-7 h). Copy `step20_dapo_{eval,traj}.csv`, `_train_log.csv`, `_summary.json` into `results/` and
+`step20_dapo_seed0_adapter/` into `adapters/step20_dapo_seed0/`, run `python -m research.mapslab.run` (S0C).

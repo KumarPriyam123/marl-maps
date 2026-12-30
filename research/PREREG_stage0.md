@@ -108,6 +108,17 @@ Script `kaggle/step19_realpool_sft_kaggle.py`, analysis `research/mapslab/stage0
 with the same script (`SEEDS = (1, 2)`, output tag `step19_realpool_sft_s12`), same real pools (rebuilt, must be
 identical). S0F then uses the seed-avg of seeds 0-2 for F0 with the same rule; the claim stands only if that holds.
 
+**2026-12-30, 0c design (before any Step 20 data exists).** Script `kaggle/step20_dapo_kaggle.py`, analysis
+`research/mapslab/stage0.py` section S0C.
+- Step 6a's GRPO loop (questions, synthetic pools, LoRA, 250 steps x 8 prompts, G 4, reward, lr 3e-5, temperature 1,
+  seed 0, fresh LoRA) with: dynamic sampling, refills raised from 4 to **9** (up to 80 prompts a step) because S0A
+  found only 22-23% of groups informative, so 4 refills (40 prompts) would leave about a third of steps short of 8;
+  token-level loss averaging over the batch; no KL term; the clip-higher surrogate (0.2 / 0.28). As in Step 6a there
+  is one policy update per batch, so the importance ratio is exactly 1 and the clip never binds: the clip is kept in
+  the code but has no effect, and this test is of dynamic sampling + token-level loss + no KL, not of clip-higher.
+- Gap closure G and the verdict as in the 0c section above, at t1, against Step 15's seed-avg SFT and GRPO readers;
+  t3 descriptive. Run check: >= 95% of steps reach 8 informative groups.
+
 ## Deviations
 
 (none yet)

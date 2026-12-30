@@ -162,3 +162,61 @@ def analyse_f(shown=None, hidden=None, real=None):
           f"Real-pool t3 − t1: {f(r['real_t3_minus_t1'])}; covered at t1 {f(r['real_covered_t3_minus_t1'])}.",
           f"→ **{r['verdict']}**.", ""]
     return {"S0F": r}, md
+
+
+S20 = "step20_dapo_eval.csv"
+GRPO15 = [f"1.5B_grpo_s{k}" for k in (0, 1, 2)]
+DAPO = [f"1.5B_dapo_s{k}" for k in (0, 1, 2)]
+
+
+def s0c(shown, dapo):
+    """shown: Step 15 rows (SFT and GRPO seeds 0-2, shown); dapo: Step 20 rows (shown)."""
+    readers = [r for r in DAPO if r in set(dapo.reader)]
+    out = {"dapo_seeds": readers}
+    for t in (1, 3):
+        S, Gr = _w(shown, SHOWN, t).mean(1), _w(shown, GRPO15, t).mean(1)
+        D = _w(dapo, readers, t).mean(1)
+        idx = S.index.intersection(D.index)
+        S, Gr, D = S[idx], Gr[idx], D[idx]
+        gap = float((S - Gr).mean())
+        out[f"t{t}"] = {"n": int(len(idx)), "F1": {"sft": round(float(S.mean()), 2), "grpo": round(float(Gr.mean()), 2),
+                                                   "dapo": round(float(D.mean()), 2)},
+                        "dapo_minus_grpo": _stat(D - Gr), "sft_minus_dapo": _stat(S - D),
+                        "gap_closure_pct": round(100 * float((D - Gr).mean()) / gap, 1) if abs(gap) > 1e-9 else None}
+    g, dg = out["t1"]["gap_closure_pct"], out["t1"]["dapo_minus_grpo"]
+    if g is not None and g >= 50 and dg["ci95"][0] > 0:
+        out["verdict"] = "STARVED by zero-variance groups" + ("" if len(readers) >= 3 else " (seed 0 only: run seeds 1, 2 before a claim)")
+    elif g is not None and g < 25:
+        out["verdict"] = "SFT beats GRPO STANDS"
+    else:
+        out["verdict"] = "UNRESOLVED"
+    return out
+
+
+def analyse_c(shown=None, dapo=None):
+    if shown is None:
+        if not (data.exists(S15) and data.exists(S20)):
+            return None, []
+        shown, dapo = _read(S15), _read(S20)
+    shown = shown[shown.view == "shown"] if "view" in shown else shown
+    dapo = dapo[dapo.view == "shown"] if "view" in dapo else dapo
+    r = s0c(shown, dapo)
+    if data.exists("step20_dapo_summary.json"):
+        with open(data.path("step20_dapo_summary.json")) as fh:
+            js = json.load(fh)
+        r["E1"], r["dynamic_sampling"] = js.get("E1"), js.get("dynamic_sampling")
+    f = lambda x: f"{x['mean']:+.2f} [{x['ci95'][0]:+.2f}, {x['ci95'][1]:+.2f}] (n = {x['n']})"
+    md = ["## S0C · Stage 0c: DAPO reader (Step 20), questions 3000-4999", "",
+          f"DAPO reader ({', '.join(x.replace('1.5B_', '') for x in r['dapo_seeds'])}) vs Step 15's seed-avg SFT and GRPO readers, "
+          "queries shown, same pools. Rules in research/PREREG_stage0.md. Exploratory.", "",
+          "| | SFT | GRPO | DAPO | DAPO − GRPO | gap closed |", "|---|---|---|---|---|---|"]
+    for t in (1, 3):
+        x = r[f"t{t}"]
+        md.append(f"| t{t} | {x['F1']['sft']:.2f} | {x['F1']['grpo']:.2f} | {x['F1']['dapo']:.2f} | {f(x['dapo_minus_grpo'])} | "
+                  f"{x['gap_closure_pct']}% |")
+    if r.get("dynamic_sampling"):
+        ds = r["dynamic_sampling"]
+        md += ["", f"Dynamic sampling: first-draw informative groups {ds['first_draw_informative_pct']}%, mean prompts drawn per "
+                   f"step {ds['mean_prompts_drawn']}, steps with 8 informative groups {ds['steps_full_8']}%."]
+    md += ["", f"→ **{r['verdict']}** (rule at t1: ≥ 50% closed with DAPO − GRPO lower bound > 0 = starved; < 25% = SFT beats GRPO stands).", ""]
+    return {"S0C": r}, md
