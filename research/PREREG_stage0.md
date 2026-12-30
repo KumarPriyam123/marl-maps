@@ -141,4 +141,6 @@ the reset; 0e is short enough for one Colab session).
 
 ## Deviations
 
-(none yet)
+- 2026-12-30, Step 21 (0e): the smoke run crashed in a run check (`.query` read pandas' method, not the column);
+  fixed in ef78622 before any full-run data. No analysis or rule change. Runs 0e and 0d go to Colab (CLI) because
+  Kaggle's weekly GPU quota ran out.
