@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "run_tag": "step20_dapo",
+    "smoke": false,
+    "hide_train": false,
+    "lr": 3e-05,
+    "seeds": [
+      0
+    ],
+    "n_steps": 250,
+    "blocks": [
+      3000,
+      4000
+    ],
+    "n_eval_per_block": 1000,
+    "view": "shown",
+    "prereg": "research/PREREG_stage0.md",
+    "checks": {
+      "every seed trained every step": true,
+      "no NaN rewards in training log": true,
+      "reward rises (full run only)": true,
+      "every step has 8 informative groups (>=95% of steps)": false,
+      "Step 11 SFT reader reproduces its E1 71.53 (\u00b10.5)": true,
+      "reloaded adapters reproduce their E1 (\u00b10.5)": true,
+      "seeds differ from each other": true,
+      "every question has 4 steps": true,
+      "every reader read every item": true,
+      "no empty answers (<5%)": true,
+      "no prompt truncated (<32k tokens)": true,
+      "Step 15 queries reproduced (>=98%)": true,
+      "questions 3000-4999 only": true
+    }
+  },
+  "E1": {
+    "untrained": {
+      "F1": 54.9,
+      "EM": 45.0,
+      "words": 3.46
+    },
+    "seed0": {
+      "F1": 69.43,
+      "EM": 61.67,
+      "words": 2.07
+    }
+  },
+  "E1_step11_sft_shown_check": {
+    "F1": 71.53,
+    "EM": 63.33,
+    "words": 2.22
+  },
+  "F1_by_t": {
+    "1.5B_dapo_s0": {
+      "1": 57.77,
+      "3": 57.56
+    }
+  },
+  "coverage_by_t": {
+    "0": 36.4,
+    "1": 71.1,
+    "2": 77.6,
+    "3": 81.4
+  },
+  "step15_query_identical_pct": 100.0,
+  "dynamic_sampling": {
+    "first_draw_informative_pct": 17.65,
+    "mean_prompts_drawn": 49.06,
+    "steps_full_8": 94.0
+  }
+}
