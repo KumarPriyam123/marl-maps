@@ -1,5 +1,5 @@
 {
- "commit": "b6fb3aa",
+ "commit": "9b4b742",
  "lambda": 0.05,
  "n_test_questions": 200,
  "P0": {
@@ -4198,6 +4198,8 @@
     "step19_realpool_sft_train_traj.csv",
     "step18_hidden_sft_traj.csv",
     "step19_realpool_sft_s12_eval.csv",
+    "step20_dapo_eval.csv",
+    "step20_dapo_traj.csv",
     "step15_confirm_eval.csv",
     "step17_adaptive_live.csv",
     "step19_realpool_sft_s12_traj.csv",
@@ -5175,6 +5177,111 @@
     "EM": 62.67,
     "words": 2.03
    }
+  }
+ },
+ "S0C": {
+  "dapo_seeds": [
+   "1.5B_dapo_s0"
+  ],
+  "t1": {
+   "n": 2000,
+   "F1": {
+    "sft": 57.16,
+    "grpo": 55.37,
+    "dapo": 57.77
+   },
+   "dapo_minus_grpo": {
+    "n": 2000,
+    "mean": 2.4,
+    "ci95": [
+     1.37,
+     3.41
+    ],
+    "ci90": [
+     1.54,
+     3.26
+    ],
+    "by_block": {
+     "3000": 2.36,
+     "4000": 2.43
+    }
+   },
+   "sft_minus_dapo": {
+    "n": 2000,
+    "mean": -0.6,
+    "ci95": [
+     -1.82,
+     0.62
+    ],
+    "ci90": [
+     -1.62,
+     0.41
+    ],
+    "by_block": {
+     "3000": -1.08,
+     "4000": -0.13
+    }
+   },
+   "gap_closure_pct": 133.7
+  },
+  "t3": {
+   "n": 2000,
+   "F1": {
+    "sft": 58.72,
+    "grpo": 55.59,
+    "dapo": 57.56
+   },
+   "dapo_minus_grpo": {
+    "n": 2000,
+    "mean": 1.97,
+    "ci95": [
+     0.88,
+     3.04
+    ],
+    "ci90": [
+     1.07,
+     2.87
+    ],
+    "by_block": {
+     "3000": 2.03,
+     "4000": 1.9
+    }
+   },
+   "sft_minus_dapo": {
+    "n": 2000,
+    "mean": 1.16,
+    "ci95": [
+     -0.05,
+     2.38
+    ],
+    "ci90": [
+     0.14,
+     2.19
+    ],
+    "by_block": {
+     "3000": 1.23,
+     "4000": 1.1
+    }
+   },
+   "gap_closure_pct": 62.8
+  },
+  "verdict": "STARVED by zero-variance groups (seed 0 only: run seeds 1, 2 before a claim)",
+  "E1": {
+   "untrained": {
+    "F1": 54.9,
+    "EM": 45.0,
+    "words": 3.46
+   },
+   "seed0": {
+    "F1": 69.43,
+    "EM": 61.67,
+    "words": 2.07
+   }
+  },
+  "dynamic_sampling": {
+   "first_draw_informative_pct": 17.65,
+   "mean_prompts_drawn": 49.06,
+   "steps_full_8": 94.0
   }
  },
  "S0D": {
