@@ -139,6 +139,14 @@ the reset; 0e is short enough for one Colab session).
   t1 and t3; compared with Step 15's GRPO-query pools read by the same reader. Rule at t1 as above; t3 and coverage
   descriptive.
 
+**2027-01-02, 0c seeds 1-2 (before any seed 1-2 data exists; Kumar chose to run them).** Seed 0 gave gap closure
+134% at t1 (DAPO − GRPO +2.40 [+1.37, +3.41]), so the rule needs seeds 1 and 2 before a claim. Same script
+(`kaggle/step20_dapo_kaggle.py`), unchanged training and evaluation; `STEP20_SEEDS=1` and `STEP20_SEEDS=2` run as two
+separate jobs with tags `step20_dapo_s1`, `step20_dapo_s2` (seed enters via `reinit(seed)`, `torch.manual_seed(seed)`
+and the per-step batch RNG `Random(seed*100003+step)`). S0C pools the seed files and applies the same rule to the
+3-seed mean DAPO reader at t1; t3 descriptive. Seed 0's run check (8 informative groups on >= 95% of steps) failed at
+94.0%; it is reported per seed and does not change the verdict rule.
+
 ## Deviations
 
 - 2026-12-30, Step 21 (0e): the smoke run crashed in a run check (`.query` read pandas' method, not the column);

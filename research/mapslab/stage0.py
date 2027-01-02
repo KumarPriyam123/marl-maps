@@ -165,6 +165,7 @@ def analyse_f(shown=None, hidden=None, real=None):
 
 
 S20 = "step20_dapo_eval.csv"
+S20B = ("step20_dapo_s1_eval.csv", "step20_dapo_s2_eval.csv")   # seeds 1, 2 (separate runs)
 GRPO15 = [f"1.5B_grpo_s{k}" for k in (0, 1, 2)]
 DAPO = [f"1.5B_dapo_s{k}" for k in (0, 1, 2)]
 
@@ -198,6 +199,9 @@ def analyse_c(shown=None, dapo=None):
         if not (data.exists(S15) and data.exists(S20)):
             return None, []
         shown, dapo = _read(S15), _read(S20)
+        extra = [_read(x) for x in S20B if data.exists(x)]      # seeds 1, 2 (2027-01-02 amendment)
+        if extra:
+            dapo = pd.concat([dapo, *extra], ignore_index=True)
     shown = shown[shown.view == "shown"] if "view" in shown else shown
     dapo = dapo[dapo.view == "shown"] if "view" in dapo else dapo
     r = s0c(shown, dapo)
